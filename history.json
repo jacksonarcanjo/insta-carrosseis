@@ -109,5 +109,26 @@
    "painel",
    "frase"
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "theme": "Você merece descanso",
+  "formato": "carta",
+  "tema": "oceano",
+  "layouts": [
+   "fantasma",
+   "painel",
+   "quadro",
+   "serie",
+   "painel",
+   "frase"
+  ],
+  "characters": [
+   "Shikamaru",
+   "Totoro",
+   "Frieren",
+   "Ginko"
+  ],
+  "permalink": "https://www.instagram.com/p/DgTPm9Zj31W/"
  }
 ]
