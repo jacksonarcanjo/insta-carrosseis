@@ -342,7 +342,7 @@ def main(d):
                        f'<div class="dots">{dots}</div>' + ('<div class="nx">→</div>' if i < nslides else '') + '</div>')
             rich_cls = ' rich' if s.get('body') else ''
             parts.append(f'<section class="slide" id="s{i}"><img class="bg photo" src="{img}">'
-                         + (f'<div class="scrim{" sb" if s.get("pos") == "bottom" else ""}"></div>' if (decor or s.get('body')) else '') +
+                         + (f'<div class="scrim{" sb" if s.get("pos") == "bottom" else ""}"></div>' if (decor or s.get('body') or s.get('scrim')) else '') +
                          f'<div class="sr {pos}{rich_cls}" data-pos="{s.get("pos", "top")}">{inner}</div>{fg}{dec}<div class="grain"></div></section>')
             continue
         if estilo == 'tarja':

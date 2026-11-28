@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T21:41:47+00:00",
+ "gerado_em": "2026-11-28T21:46:31+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -53,6 +53,12 @@
  },
  "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-11-29",
+   "quando": "28/11/2026 (rascunho)",
+   "status": "rascunho",
+   "mensagem": "Rascunho de 29/11 pronto e mostrado ao dono: Fé quando tudo parece silêncio (cristão, tema ocaso, 7 slides)"
+  },
   {
    "data": "2026-11-28",
    "quando": "28/11/2026 18:41",
@@ -143,17 +149,6 @@
  ],
  "fila": [
   {
-   "tema": "Fé quando tudo parece silêncio",
-   "personagens": [
-    "Frieren",
-    "Tanjiro",
-    "Violet Evergarden",
-    "Naruto",
-    "Luffy"
-   ],
-   "nota": "Post cristão de domingo (29/11): anime como ponte para falar de fé e esperança em Deus nos dias de silêncio. 1–2 versículos com referência exata e texto fiel (ex.: Salmos 46:10, Isaías 40:31). Tom acolhedor, sem polêmica. Hashtags #jesus #fé #deus #cristão + anime."
-  },
-  {
    "tema": "Medo de falhar",
    "personagens": [
     "Shoyo Hinata",
@@ -195,6 +190,21 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-11-29",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_06.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-29/slide_07.jpg"
+   ],
+   "legenda": "Tem fases em que você ora, espera, pergunta... e a única resposta é o silêncio 🕊️\n\nO silêncio cansa, porque a mente odeia o vazio e logo o preenche com medo: será que alguém me ouviu? Na psicologia, a espera sem resposta é uma das coisas mais difíceis de suportar, e é normal que ela pese 💭\n\nMas silêncio não quer dizer ausência. Salmos 23:4 diz: \"Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo.\" O texto não promete que o vale não existe. Promete que você não atravessa sozinho ✝️\n\nIsso não significa que duvidar seja falta de fé, nem que você precise estar bem para orar. Dá para ser sincero com Deus até no cansaço, no desânimo e na dúvida ❤️\n\nTalvez a resposta já esteja a caminho. Talvez ele só esteja te ensinando a esperar.\n\nA fé não acaba com o silêncio. Ela te sustenta dentro dele.\n\nEm qual fase você tem esperado? Se quiser, conta aqui, que alguém pode orar por você nos comentários.\nSalva para reler num dia difícil e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#jesus #fé #deus #cristão #anime #animes #animebrasil #frieren #demonslayer #vinlandsaga #violetevergarden #esperança",
+   "tema": "Fé quando tudo parece silêncio",
+   "publicado": null
+  },
   {
    "pasta": "2026-11-28",
    "slides": [

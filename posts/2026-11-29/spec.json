@@ -1,0 +1,70 @@
+{
+ "theme": "Fé quando tudo parece silêncio",
+ "formato": "personagem",
+ "estilo": "serie",
+ "tema": "ocaso",
+ "slides": [
+  {
+   "src": "https://i.pinimg.com/originals/e7/26/9a/e7269ae93d9db0743da0189e49e79a4e.png",
+   "camadas": false,
+   "pos": "top",
+   "kicker": "fé quando",
+   "head": "tudo parece **silêncio.**",
+   "scrim": true
+  },
+  {
+   "layout": "painel",
+   "src": "https://i.pinimg.com/originals/12/ec/e0/12ece090ee5846e89838b5c1c7d6645d.jpg",
+   "src2": "https://i.pinimg.com/originals/d6/ec/5d/d6ec5d23d6ef4fa92ecb929b246a8a77.jpg",
+   "tag": "Frieren · Himmel",
+   "head": "ela **falava** com quem já não respondia",
+   "body": "Frieren visita a estátua do Himmel e conversa como se ele ouvisse. Talvez você também já tenha falado com o silêncio. **Orar é continuar falando, mesmo sem ouvir resposta.**"
+  },
+  {
+   "layout": "quadro",
+   "src": "https://i.pinimg.com/originals/90/7f/10/907f103b6546c2e54aea71349bf8f6fc.png",
+   "src2": "https://i.pinimg.com/originals/73/f3/cc/73f3cc8076e24677216d5a265a3ea15f.jpg",
+   "fx2": 0.7,
+   "side": "right",
+   "tag": "Demon Slayer · Tanjiro",
+   "head": "de joelhos na neve, **ele continuou**",
+   "body": "Tanjiro seguiu pedindo forças mesmo quando não via saída. Fé não é ter certeza de tudo, é **dar o próximo passo** confiando em quem você não vê."
+  },
+  {
+   "layout": "fantasma",
+   "src": "https://i.pinimg.com/originals/58/16/98/5816982bb2701c9ea85625cb6171524c.jpg",
+   "word": "esperança",
+   "wk": 0.8,
+   "dim": 0.8,
+   "headroom": 240,
+   "pos": "bottom",
+   "tag": "Vinland Saga · Thorfinn",
+   "head": "o campo **vazio** também dá fruto",
+   "body": "Thorfinn recomeçou num lugar sem nada e plantou. Há esperas em que nada parece acontecer, mas **a semente está trabalhando** debaixo da terra."
+  },
+  {
+   "layout": "painel",
+   "src": "https://i.pinimg.com/originals/94/32/28/943228667d26afe0cfe624a65cfe1c7b.jpg",
+   "src2": "https://i.pinimg.com/originals/ae/36/98/ae369895d8ebe3e62df34b26d775ee4e.png",
+   "tag": "Violet Evergarden",
+   "head": "cartas que **chegam tarde** ainda chegam",
+   "body": "Violet escrevia palavras que só seriam lidas anos depois. Existe amor que **chega no tempo certo**, mesmo que não seja no seu tempo."
+  },
+  {
+   "src": "https://i.pinimg.com/originals/7e/22/2f/7e222f6d743571f3af9dc60215ac8c0f.png",
+   "camadas": false,
+   "pos": "top",
+   "kicker": "Salmos 46:10",
+   "head": "fique em **silêncio.**",
+   "body": "“Aquietai-vos e sabei que eu sou Deus.”\n\n**Não é pedir que você pare de sentir.** É lembrar de Quem te sustenta."
+  },
+  {
+   "layout": "frase",
+   "src": "https://i.pinimg.com/originals/36/82/98/368298f5616595cb586d8bea97b9d72d.jpg",
+   "text": "“Mas os que esperam no Senhor **renovarão as suas forças.**” Isaías 40:31",
+   "autor": "Siga @darkgoodvibes"
+  }
+ ],
+ "caption": "Tem fases em que você ora, espera, pergunta... e a única resposta é o silêncio 🕊️\n\nO silêncio cansa, porque a mente odeia o vazio e logo o preenche com medo: será que alguém me ouviu? Na psicologia, a espera sem resposta é uma das coisas mais difíceis de suportar, e é normal que ela pese 💭\n\nMas silêncio não quer dizer ausência. Salmos 23:4 diz: \"Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo.\" O texto não promete que o vale não existe. Promete que você não atravessa sozinho ✝️\n\nIsso não significa que duvidar seja falta de fé, nem que você precise estar bem para orar. Dá para ser sincero com Deus até no cansaço, no desânimo e na dúvida ❤️\n\nTalvez a resposta já esteja a caminho. Talvez ele só esteja te ensinando a esperar.\n\nA fé não acaba com o silêncio. Ela te sustenta dentro dele.\n\nEm qual fase você tem esperado? Se quiser, conta aqui, que alguém pode orar por você nos comentários.\nSalva para reler num dia difícil e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#jesus #fé #deus #cristão #anime #animes #animebrasil #frieren #demonslayer #vinlandsaga #violetevergarden #esperança",
+ "pronto": true
+}
