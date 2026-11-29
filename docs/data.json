@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T21:46:31+00:00",
+ "gerado_em": "2026-11-29T21:42:23+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 29,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=qH1-tKGph4UQ7kNvwEjfjvG&_nc_oc=Adp5HpzKSurAsK3SnQE0f2uUV5xyhtCB10yVfCwX0Ch17mjX5MVONVGBRBolCXqf-vU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=NMmVHcn8x6gUXqbOVBv09g&oh=00_AQUKKvh99PrStdFUy3f02r-nd85jjA_RzM4z1JzdnKbqaw&oe=6B11391E",
+  "media_count": 30,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=7zqIUhVJ7okQ7kNvwFCtsQa&_nc_oc=AdogBvT6IT6kxxcMpif1fX9xqbDlCB1Q7kAFUCDLmjrvt4JBuve8SvC_9y5qRMaHmG4&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=8Mj-EXsNbMMOaJEmAXBsMg&oh=00_AQVFaxwfx5NBqqzbFRTJxJnZbrBzNqKXKw_9rW1EWnhD-Q&oe=6B128A9E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -49,15 +49,20 @@
   "18157228483534387": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18041009225849765": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": null,
  "execucoes": [
   {
    "data": "2026-11-29",
-   "quando": "28/11/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "Rascunho de 29/11 pronto e mostrado ao dono: Fé quando tudo parece silêncio (cristão, tema ocaso, 7 slides)"
+   "quando": "29/11/2026 18:42",
+   "status": "ok",
+   "mensagem": "Fé quando tudo parece silêncio (tema ocaso)",
+   "link": "https://www.instagram.com/p/DgV0e6DGDZO/"
   },
   {
    "data": "2026-11-28",
@@ -203,7 +208,22 @@
    ],
    "legenda": "Tem fases em que você ora, espera, pergunta... e a única resposta é o silêncio 🕊️\n\nO silêncio cansa, porque a mente odeia o vazio e logo o preenche com medo: será que alguém me ouviu? Na psicologia, a espera sem resposta é uma das coisas mais difíceis de suportar, e é normal que ela pese 💭\n\nMas silêncio não quer dizer ausência. Salmos 23:4 diz: \"Ainda que eu andasse pelo vale da sombra da morte, não temeria mal algum, porque tu estás comigo.\" O texto não promete que o vale não existe. Promete que você não atravessa sozinho ✝️\n\nIsso não significa que duvidar seja falta de fé, nem que você precise estar bem para orar. Dá para ser sincero com Deus até no cansaço, no desânimo e na dúvida ❤️\n\nTalvez a resposta já esteja a caminho. Talvez ele só esteja te ensinando a esperar.\n\nA fé não acaba com o silêncio. Ela te sustenta dentro dele.\n\nEm qual fase você tem esperado? Se quiser, conta aqui, que alguém pode orar por você nos comentários.\nSalva para reler num dia difícil e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#jesus #fé #deus #cristão #anime #animes #animebrasil #frieren #demonslayer #vinlandsaga #violetevergarden #esperança",
    "tema": "Fé quando tudo parece silêncio",
-   "publicado": null
+   "publicado": {
+    "id": "18041009225849765",
+    "permalink": "https://www.instagram.com/p/DgV0e6DGDZO/",
+    "timestamp": "2026-11-29T21:42:08+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Frieren",
+    "Tanjiro",
+    "Thorfinn",
+    "Violet Evergarden"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-11-28",
