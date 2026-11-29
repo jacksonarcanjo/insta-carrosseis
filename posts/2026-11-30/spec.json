@@ -1,0 +1,52 @@
+{
+ "theme": "Medo de falhar",
+ "formato": "pergunta",
+ "estilo": "serie",
+ "tema": "mono",
+ "slides": [
+  {
+   "layout": "painel",
+   "src": "https://i.pinimg.com/originals/0d/1c/2b/0d1c2b9fadd4df8c5446470775c5b34e.jpg",
+   "src2": "https://i.pinimg.com/originals/e8/5e/45/e85e450f937199ac04761995c0e0d960.jpg",
+   "fx2": 0.4,
+   "tag": "medo de falhar",
+   "head": "e se eu **errar?**",
+   "body": "Toda luta começa com essa pergunta. A diferença está no que fazemos depois dela: **tremer e desistir, ou tremer e ir mesmo assim.**"
+  },
+  {
+   "layout": "quadro",
+   "src": "https://i.pinimg.com/originals/ec/ac/f8/ecacf8c4f45402b2277de17a3f6d4ed6.jpg",
+   "src2": "https://i.pinimg.com/originals/89/55/69/89556956ee9b105cd7a07c063643b9ef.jpg",
+   "side": "left",
+   "tag": "Haikyuu · Hinata",
+   "head": "e se eu **não for bom** o bastante?",
+   "body": "Hinata era o mais baixo da quadra e foi mesmo assim. Ninguém ficou bom antes de tentar: **o treino vem do erro.**"
+  },
+  {
+   "src": "https://i.pinimg.com/originals/2b/81/ef/2b81ef53a45cf8e442bbc4ae2733d54c.jpg",
+   "camadas": false,
+   "pos": "bottom",
+   "tag": "One Piece · Usopp",
+   "head": "e se eu **tremer?**",
+   "body": "Usopp treme em quase toda batalha e aparece em todas. **Coragem não é não sentir medo,** é o que você faz com ele."
+  },
+  {
+   "src": "https://i.pinimg.com/originals/84/11/e5/8411e51a15ae81e084d10533d815ace1.jpg",
+   "camadas": false,
+   "pos": "top",
+   "scrim": true,
+   "kicker": "e se eu cair?",
+   "head": "você **levanta.**",
+   "body": "Cair faz parte de qualquer caminho. O fracasso só vira definitivo quando **você para de tentar.**",
+   "fx": 0.12
+  },
+  {
+   "layout": "frase",
+   "src": "https://i.pinimg.com/originals/f5/5b/cc/f55bcc901e1d0a30cfaf1ed0056c1983.png",
+   "text": "Quem tem medo e **tenta mesmo assim** já está vencendo.",
+   "autor": "Siga @darkgoodvibes"
+  }
+ ],
+ "caption": "Você já deixou de começar algo só porque não tinha certeza de que ia dar certo? 🌙\n\nMedo de falhar costuma se disfarçar de outras coisas: \"ainda não é a hora\", \"vou me preparar mais um pouco\", \"depois eu vejo isso\". Parece prudência, mas muitas vezes é só proteção. Quem nunca tenta também nunca erra, e nunca descobre do que seria capaz 💭\n\nNa psicologia, a gente sabe que evitar o que dá medo alivia na hora e fortalece o medo a longo prazo. Cada vez que você foge, o cérebro aprende que aquilo realmente era perigoso. E o oposto também vale: cada pequeno passo dado mostra que dava para suportar.\n\nUma ideia que ajuda é trocar a pergunta. Em vez de \"e se der errado?\", tentar \"o que eu aprendo se der errado?\". Também ajuda diminuir o tamanho do passo: mandar o primeiro e-mail, escrever o primeiro parágrafo, fazer a primeira aula. Tratar como experimento, não como prova.\n\nIsso não significa que o medo vai desaparecer, nem que você precise ser corajoso o tempo todo. Se ele travar áreas inteiras da sua vida, conversar com um psicólogo é um cuidado válido ✨\n\nTalvez você já esteja mais perto do que imagina. Talvez só precise de um passo pequeno hoje.\n\nErrar dói por pouco tempo. Nunca tentar dói por muito mais.\n\nQual é a coisa que você anda adiando por medo de falhar? Se quiser, conta aqui, sem julgamento.\nSalva para reler num dia de dúvida e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#anime #animes #animebrasil #otaku #medo #autoconfianca #saudemental #crescimentopessoal #myheroacademia #haikyuu #onepiece",
+ "pronto": true
+}

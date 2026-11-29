@@ -65,6 +65,13 @@ Cada post tem um visual PRÓPRIO. Nunca repita o mesmo visual em posts seguidos.
 - **Quantidade de slides** diferente (5 a 8) e **posição do texto** variando entre `top` e `bottom`.
 - Registre `"tema"` e a lista de layouts usados em `history.json` ao publicar.
 
+### Cuidados ao montar (aprendidos na prática)
+- **Layout `fantasma`**: só use com personagem PEQUENO ou MÉDIO no quadro e fundo limpo. Se o rosto ocupa a foto toda (close), o recorte
+  automático pega a foto inteira e esconde a palavra: nesse caso use o estilo simples (sem `layout`, com `"camadas": false`).
+- **Polaroid (`quadro`)** não pode cobrir o rosto: se o rosto estiver centralizado, troque por estilo simples ou mude `side`.
+- Depois do build, **abra `preview.jpg`** e confira CADA slide: texto legível, rosto livre, palavra-fantasma inteira.
+- Para economizar uso: 5 slides bastam; busque imagens só dos personagens do post (4 a 5 buscas) e olhe cada `sheet.jpg` uma vez.
+
 ## 2-ter. LAYOUTS VARIADOS (pedido do dono: nada de moldura/enfeite igual em todos os slides)
 Cada slide escolhe um `"layout"` no spec. **Misture pelo menos 3 layouts diferentes por post** e nunca use o mesmo
 layout em mais de 2 slides seguidos. A moldura de cantos (`"moldura": true`) só pode aparecer em NO MÁXIMO 1 slide por post.

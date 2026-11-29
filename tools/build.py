@@ -292,7 +292,7 @@ THEMES = {
     'oceano': {'--dk': '.74', '--acc': '#8fe3ff', '--paper': '#e8f0f4', '--hot': '#0b5d8a', '--ink': '#0f1f2b', '--disp': 'AB', '--ser': 'PF', '--wash': 'rgba(40,120,210,.24)', '--gs': '0'},
     'ocaso':  {'--dk': '1.16', '--acc': '#ffb347', '--paper': '#f7e8d4', '--hot': '#c0392b', '--ink': '#2a1a10', '--disp': 'BB', '--ser': 'PF', '--wash': 'rgba(255,110,50,.24)', '--gs': '0'},
     'floresta': {'--dk': '.74', '--acc': '#c4f2a6', '--paper': '#e8efe0', '--hot': '#2f6b3d', '--ink': '#14241a', '--disp': 'AB', '--ser': 'CG', '--wash': 'rgba(50,140,80,.22)', '--gs': '0'},
-    'mono':   {'--acc': '#ffffff', '--paper': '#ececec', '--hot': '#111111', '--ink': '#0d0d0d', '--disp': 'A',  '--ser': 'CG', '--wash': 'transparent', '--gs': '1'},
+    'mono':   {'--dk': '1', '--acc': '#ffffff', '--paper': '#ececec', '--hot': '#111111', '--ink': '#0d0d0d', '--disp': 'A',  '--ser': 'CG', '--wash': 'transparent', '--gs': '1'},
 }
 
 def theme_css(name):

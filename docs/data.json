@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-29T21:42:23+00:00",
+ "gerado_em": "2026-11-29T21:46:59+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -57,6 +57,12 @@
  },
  "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-11-30",
+   "quando": "29/11/2026 (rascunho)",
+   "status": "rascunho",
+   "mensagem": "Rascunho de 30/11 pronto e mostrado ao dono: Medo de falhar (formato pergunta, tema mono, 5 slides)"
+  },
   {
    "data": "2026-11-29",
    "quando": "29/11/2026 18:42",
@@ -154,16 +160,6 @@
  ],
  "fila": [
   {
-   "tema": "Medo de falhar",
-   "personagens": [
-    "Shoyo Hinata",
-    "Isagi",
-    "Deku",
-    "Usopp",
-    "Nobara"
-   ]
-  },
-  {
    "tema": "Solidão no meio de todo mundo",
    "personagens": [
     "Shinji",
@@ -195,6 +191,19 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-11-30",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-30/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-30/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-30/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-30/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-11-30/slide_05.jpg"
+   ],
+   "legenda": "Você já deixou de começar algo só porque não tinha certeza de que ia dar certo? 🌙\n\nMedo de falhar costuma se disfarçar de outras coisas: \"ainda não é a hora\", \"vou me preparar mais um pouco\", \"depois eu vejo isso\". Parece prudência, mas muitas vezes é só proteção. Quem nunca tenta também nunca erra, e nunca descobre do que seria capaz 💭\n\nNa psicologia, a gente sabe que evitar o que dá medo alivia na hora e fortalece o medo a longo prazo. Cada vez que você foge, o cérebro aprende que aquilo realmente era perigoso. E o oposto também vale: cada pequeno passo dado mostra que dava para suportar.\n\nUma ideia que ajuda é trocar a pergunta. Em vez de \"e se der errado?\", tentar \"o que eu aprendo se der errado?\". Também ajuda diminuir o tamanho do passo: mandar o primeiro e-mail, escrever o primeiro parágrafo, fazer a primeira aula. Tratar como experimento, não como prova.\n\nIsso não significa que o medo vai desaparecer, nem que você precise ser corajoso o tempo todo. Se ele travar áreas inteiras da sua vida, conversar com um psicólogo é um cuidado válido ✨\n\nTalvez você já esteja mais perto do que imagina. Talvez só precise de um passo pequeno hoje.\n\nErrar dói por pouco tempo. Nunca tentar dói por muito mais.\n\nQual é a coisa que você anda adiando por medo de falhar? Se quiser, conta aqui, sem julgamento.\nSalva para reler num dia de dúvida e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#anime #animes #animebrasil #otaku #medo #autoconfianca #saudemental #crescimentopessoal #myheroacademia #haikyuu #onepiece",
+   "tema": "Medo de falhar",
+   "publicado": null
+  },
   {
    "pasta": "2026-11-29",
    "slides": [
