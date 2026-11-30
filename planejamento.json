@@ -2,16 +2,6 @@
  "_como_usar": "Fila dos proximos posts. O robo usa o primeiro item a cada dia, remove-o da fila e completa a fila ate 7 itens. Voce pode editar pelo GitHub (trocar a ordem, temas ou personagens).",
  "fila": [
   {
-   "tema": "Solidão no meio de todo mundo",
-   "personagens": [
-    "Shinji",
-    "Kaneki",
-    "Mikasa",
-    "Gojo",
-    "Hikigaya"
-   ]
-  },
-  {
    "tema": "Gratidão pelas pequenas coisas",
    "personagens": [
     "Frieren",
@@ -29,6 +19,16 @@
     "Gon",
     "Mikasa",
     "Shoyo"
+   ]
+  },
+  {
+   "tema": "Quando você se sente insuficiente",
+   "personagens": [
+    "Mob",
+    "Violet Evergarden",
+    "Tanjiro",
+    "Asta",
+    "Kousei"
    ]
   }
  ]

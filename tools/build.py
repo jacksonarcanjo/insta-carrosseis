@@ -133,7 +133,7 @@ body{background:#777;display:flex;flex-direction:column;gap:40px;padding:40px;al
 @font-face{font-family:BB;src:url(FONTS/bebas-neue-latin-400-normal.woff2)}
 @font-face{font-family:AB;src:url(FONTS/archivo-black-latin-400-normal.woff2)}
 @font-face{font-family:CG;font-style:italic;font-weight:500;src:url(FONTS/cormorant-garamond-latin-500-italic.woff2)}
-:root{--acc:var(--acc);--paper:#f1ece2;--hot:var(--hot);--ink:#151515;--disp:A;--ser:PF;--wash:transparent;--gs:0}
+:root{--dk:1;--acc:#ffd23f;--paper:#f1ece2;--hot:#b3261e;--ink:#151515;--disp:A;--ser:PF;--wash:transparent;--gs:0}
 .slide{filter:grayscale(var(--gs))}
 .slide::after{content:"";position:absolute;inset:0;background:var(--wash);mix-blend-mode:soft-light;z-index:25;pointer-events:none}
 @font-face{font-family:PF;font-weight:500;src:url(FONTS/playfair-display-latin-500-normal.woff2)}
@@ -287,7 +287,7 @@ def render_collage(lay, s, i, d, handle, rich, n):
 
 THEMES = {
     # nome: variaveis CSS do tema (paleta, fontes, tonalidade da imagem)
-    'noir':   {'--acc': '#ffd23f', '--paper': '#f1ece2', '--hot': '#b3261e', '--ink': '#151515', '--disp': 'A',  '--ser': 'PF', '--wash': 'transparent', '--gs': '0'},
+    'noir':   {'--dk': '1', '--acc': '#ffd23f', '--paper': '#f1ece2', '--hot': '#b3261e', '--ink': '#151515', '--disp': 'A',  '--ser': 'PF', '--wash': 'transparent', '--gs': '0'},
     'sakura': {'--dk': '1.16', '--acc': '#ff9ec4', '--paper': '#fbeef1', '--hot': '#c2185b', '--ink': '#2a1520', '--disp': 'BB', '--ser': 'CG', '--wash': 'rgba(255,150,190,.22)', '--gs': '0'},
     'oceano': {'--dk': '.74', '--acc': '#8fe3ff', '--paper': '#e8f0f4', '--hot': '#0b5d8a', '--ink': '#0f1f2b', '--disp': 'AB', '--ser': 'PF', '--wash': 'rgba(40,120,210,.24)', '--gs': '0'},
     'ocaso':  {'--dk': '1.16', '--acc': '#ffb347', '--paper': '#f7e8d4', '--hot': '#c0392b', '--ink': '#2a1a10', '--disp': 'BB', '--ser': 'PF', '--wash': 'rgba(255,110,50,.24)', '--gs': '0'},
