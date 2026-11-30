@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>recriacoes</title>
+<style>
+@font-face{font-family:A;src:url(fonts/anton-latin-400-normal.woff2)}
+@font-face{font-family:PF;font-weight:500;src:url(fonts/playfair-display-latin-500-normal.woff2)}
+@font-face{font-family:PF;font-weight:500;font-style:italic;src:url(fonts/playfair-display-latin-500-italic.woff2)}
+@font-face{font-family:Pp;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Pp;font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Pp;font-weight:800;src:url(fonts/poppins-latin-800-normal.woff2)}
+@font-face{font-family:CV;font-weight:700;src:url(fonts/caveat-latin-700-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#555;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden}
+.a{position:absolute}
+.paper{inset:0;background:url(paper.png);background-size:cover;mix-blend-mode:multiply;opacity:.22;z-index:30;pointer-events:none}
+.grain{inset:0;z-index:31;pointer-events:none;opacity:.25;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.5 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+.hd{font:600 20px Pp;letter-spacing:.02em}
+.star{clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+
+/* ======== R1  (ref #16) bege manchado + mangá vermelho ======== */
+#r1{background:#ead8c4}
+#r1 .stain{inset:0;background:radial-gradient(ellipse 40% 30% at 20% 75%,rgba(170,60,60,.28),transparent 70%),radial-gradient(ellipse 50% 35% at 80% 40%,rgba(170,60,60,.18),transparent 70%),radial-gradient(ellipse 30% 25% at 50% 95%,rgba(120,40,40,.25),transparent 70%)}
+#r1 .hd{top:46px;color:#a3262b;z-index:9}
+#r1 .t{left:70px;right:70px;top:90px;text-align:center;font:800 38px/1.32 Pp;color:#a3262b;letter-spacing:-.01em;z-index:9}
+#r1 .t u{text-decoration:none;border-bottom:3px solid #a3262b}
+#r1 .rb{left:130px;top:262px;width:820px;z-index:9;background:#a3262b;color:#fbe9dc;text-align:center;font:700 54px/1.25 CV;padding:14px 24px 18px;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+#r1 .bow{left:104px;top:300px;z-index:10;width:110px}
+#r1 .pan{z-index:2;border:4px solid #f4e8dc;overflow:hidden;box-shadow:0 4px 10px rgba(80,0,0,.15)}
+#r1 .pan img{width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+#r1 .col{left:60px;top:420px;width:520px;height:900px;z-index:1;opacity:.55;overflow:hidden;-webkit-mask-image:radial-gradient(ellipse 70% 70% at 40% 50%,#000 40%,transparent 80%)}
+#r1 .col img{width:100%;height:100%;object-fit:cover}
+#r1 .ch{left:-150px;top:560px;width:880px;z-index:5;filter:drop-shadow(0 12px 18px rgba(80,0,0,.3))}
+#r1 .wc{left:-120px;top:420px;width:1120px;z-index:6;mix-blend-mode:multiply;opacity:.35;-webkit-mask-image:url(naruto_cut.png);-webkit-mask-size:100% 100%;background:url(paper.png) center/cover}
+#r1 .st{z-index:4;background:#7f1d22}
+#r1 .st2{z-index:4;background:#d7a43c}
+#r1 .ft{left:60px;right:60px;bottom:40px;display:flex;justify-content:space-between;font:600 19px Pp;color:#a3262b;z-index:9}
+
+/* ======== R2  (ref #26) creme + verde + Mob rompendo ======== */
+#r2{background:#ede7d8;color:#1f3d2e}
+#r2 .top{left:60px;right:60px;top:44px;display:flex;justify-content:space-between;font:600 19px Pp;letter-spacing:.06em;color:#1f3d2e;z-index:9}
+#r2 .h{left:56px;top:120px;z-index:7;color:#1f3d2e;letter-spacing:-.07em}
+#r2 .h .l1{font:800 132px/.78 Pp;display:block;transform:skewX(-8deg) scaleY(1.25);transform-origin:0 0}
+#r2 .h .l2{font:800 112px/.82 Pp;display:block;transform:scaleX(.82);transform-origin:0 0;margin-top:40px}
+#r2 .h .l3{font:600 116px/.8 Pp;display:block;transform:skewX(-10deg) scaleY(1.2);transform-origin:0 0;margin-top:22px}
+#r2 .h .l3 small{font:800 70px Pp;letter-spacing:-.05em}
+#r2 .band{left:520px;top:250px;width:500px;height:300px;overflow:hidden;background:#1f3d2e;z-index:3}
+#r2 .mobw{left:380px;top:90px;width:660px;height:460px;overflow:hidden;z-index:5}
+#r2 .mob{position:absolute;left:0;top:0;width:520px}
+#r2 .box{left:60px;right:60px;top:610px;height:440px;background:#1f3d2e;z-index:3;overflow:hidden}
+#r2 .facew{left:60px;top:610px;width:340px;height:440px;overflow:hidden;z-index:5}
+#r2 .face{position:absolute;left:10px;top:150px;width:320px}
+#r2 .bt{left:400px;top:660px;width:600px;z-index:6;font:500 66px/1.04 PF;color:#efe9db;letter-spacing:-.035em}
+#r2 .bt i{font-style:italic}
+#r2 .ex{left:90px;right:90px;top:1090px;z-index:6;text-align:center;font:400 40px/1.3 Pp;color:#1f3d2e;letter-spacing:-.01em}
+#r2 .ex b{font-weight:800}
+
+/* ======== R3  (ref #9) vermelho + xerox + janelas de erro ======== */
+#r3{background:#b3141b}
+#r3 .bgt{inset:0;background:radial-gradient(ellipse 70% 60% at 50% 45%,rgba(255,80,80,.25),transparent 70%)}
+#r3 .splat{inset:0;background:#6d0b10;-webkit-mask-image:url(splat.png);-webkit-mask-size:100% 100%;opacity:.75;z-index:1}
+#r3 .ghost{left:60px;top:330px;z-index:1;font:500 150px/1 PF;color:rgba(0,0,0,.16);letter-spacing:-.04em;transform:scaleX(.78);transform-origin:0 0;white-space:nowrap}
+#r3 .micro{right:60px;top:320px;width:240px;z-index:1;font:400 11px/1.25 Pp;color:rgba(0,0,0,.35);text-align:justify}
+#r3 .hd{left:0;right:0;top:46px;text-align:center;color:#fde9e0;z-index:9}
+#r3 .H{left:-60px;right:-60px;top:80px;text-align:center;z-index:8;font:500 178px/1 PF;color:#fdf2e6;letter-spacing:-.045em;transform:scaleX(.72) scaleY(1.05);text-transform:uppercase}
+#r3 .sh{left:250px;top:300px;width:600px;z-index:4;filter:contrast(1.15)}
+#r3 .w{z-index:7;width:300px;background:#f1e8d8;border:3px solid #2b0a0a;box-shadow:6px 6px 0 rgba(0,0,0,.35);font-family:Pp}
+#r3 .w .tb{background:#b3141b;color:#fff;font:600 20px Pp;padding:4px 10px;display:flex;justify-content:space-between;border-bottom:3px solid #2b0a0a}
+#r3 .w .bd{padding:14px;display:flex;gap:12px;align-items:center;font:500 20px/1.2 Pp;color:#2b0a0a}
+#r3 .w .ic{width:34px;height:30px;background:#f6c022;clip-path:polygon(50% 0,100% 100%,0 100%);flex:none;position:relative}
+#r3 .w .ok{margin:0 14px 14px auto;width:90px;text-align:center;border:3px solid #2b0a0a;font:600 18px Pp;padding:3px}
+#r3 .bk{left:110px;right:110px;top:900px;z-index:9;background:#111;transform:rotate(-1.5deg);padding:6px 20px 12px;text-align:center;box-shadow:0 10px 20px rgba(0,0,0,.4)}
+#r3 .bk span{display:block;font:500 170px/1 PF;color:#fff;letter-spacing:-.05em;transform:scaleX(.72);text-transform:uppercase}
+#r3 .s1{left:80px;right:80px;top:1130px;text-align:center;z-index:9;font:400 34px/1.35 Pp;color:#fde9e0}
+#r3 .s1 b{font-weight:800}
+
+/* ======== R4  (ref #6) cena cheia + palavra atrás do personagem ======== */
+#r4{background:#000}
+#r4 .bg{inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.35) saturate(1.2) contrast(1.05) brightness(.92)}
+#r4 .tint{inset:0;background:linear-gradient(180deg,rgba(120,40,20,.35),rgba(30,10,5,.15) 50%,rgba(30,10,5,.55));mix-blend-mode:multiply}
+#r4 .k{left:0;right:0;top:96px;text-align:center;z-index:6;font:400 44px Pp;color:#f6e7d0;letter-spacing:-.01em}
+#r4 .k span{border-bottom:3px solid #f6e7d0}
+#r4 .W{left:50%;transform:translateX(-50%) scaleY(1.05);top:200px;z-index:3;font:400 300px/.9 A;color:#f6e7d0;letter-spacing:-.005em;white-space:nowrap;transform-origin:50% 0}
+#r4 .fg{inset:0;width:100%;height:100%;z-index:4;filter:sepia(.35) saturate(1.2) contrast(1.05) brightness(.92)}
+#r4 .k2{left:0;right:0;top:1000px;text-align:center;z-index:6;font:600 32px Pp;letter-spacing:.06em;color:#f6e7d0}
+#r4 .k2 span{border-bottom:3px solid #f6e7d0}
+#r4 .sc{left:0;right:0;top:1030px;text-align:center;z-index:6;font:700 170px/1 CV;color:#f59ab0;transform:rotate(-4deg);text-shadow:0 6px 20px rgba(0,0,0,.4)}
+#r4 .ar{left:0;right:0;bottom:56px;text-align:center;z-index:6;font:400 22px Pp;letter-spacing:.24em;color:#f6e7d0}
+#r4 .ar b{font-weight:800}
+</style></head><body>
+
+<!-- R1 -->
+<section class="p" id="r1">
+ <div class="a stain"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">reflexão · nº 07</div>
+ <div class="a t">quando crescemos ouvindo que <u>não</u> somos <u>suficientes</u>, que <u>sempre</u> dá pra fazer mais,</div>
+ <div class="a rb">é fácil duvidar do nosso próprio valor.</div>
+ <svg class="a bow" viewBox="0 0 110 90"><defs><pattern id="gh" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#f6dede"/><rect width="5" height="10" fill="#d9888c" opacity=".7"/><rect width="10" height="5" fill="#d9888c" opacity=".7"/></pattern></defs><path d="M55 40 L8 10 Q0 40 10 64 Z" fill="url(#gh)" stroke="#a3262b" stroke-width="2"/><path d="M55 40 L102 10 Q110 40 100 64 Z" fill="url(#gh)" stroke="#a3262b" stroke-width="2"/><path d="M50 46 L30 88 L42 84 L52 52Z M60 46 L80 88 L68 84 L58 52Z" fill="url(#gh)" stroke="#a3262b" stroke-width="2"/><circle cx="55" cy="42" r="10" fill="#a3262b"/></svg>
+ <div class="a col"><img src="mgr5.jpg"></div>
+ <div class="a pan" style="left:700px;top:430px;width:320px;height:160px;transform:rotate(1deg)"><img src="mgr3.jpg"></div>
+ <div class="a pan" style="left:700px;top:610px;width:320px;height:170px;transform:rotate(-1deg)"><img src="mgr2.jpg"></div>
+ <div class="a pan" style="left:700px;top:800px;width:320px;height:170px;transform:rotate(1.5deg)"><img src="mgr0.jpg"></div>
+ <div class="a pan" style="left:700px;top:990px;width:320px;height:200px"><img src="mgr4.jpg"></div>
+ <div class="a st star" style="left:380px;top:480px;width:200px;height:200px;transform:rotate(-12deg)"></div>
+ <div class="a st2 star" style="left:720px;top:900px;width:170px;height:170px;transform:rotate(16deg)"></div>
+ <img class="a ch" src="naruto_cut.png">
+ <div class="a ft"><span>@darkgoodvibes</span><span>salva pra reler</span></div>
+ <div class="a paper"></div><div class="a grain"></div>
+</section>
+
+<!-- R2 -->
+<section class="p" id="r2">
+ <div class="a top"><span>@DARKGOODVIBES</span><span>@DARKGOODVIBES</span><span>@DARKGOODVIBES</span></div>
+ <div class="a band"></div>
+ <div class="a mobw"><img class="mob" src="mobp_cut.png"></div>
+ <div class="a h"><span class="l1">Quando</span><span class="l2">explode,</span><span class="l3">já foi <small>tarde</small></span></div>
+ <div class="a box"></div>
+ <div class="a facew"><img class="face" src="mobf_cut.png"></div>
+ <div class="a bt">Mob só perde o controle quando <i>tenta manter</i> o controle <i>a qualquer custo.</i></div>
+ <div class="a ex">Pense nas emoções como um balde: <b>quanto mais você enche e tampa, mais forte ele transborda.</b></div>
+ <div class="a paper"></div><div class="a grain"></div>
+</section>
+
+<!-- R3 -->
+<section class="p" id="r3">
+ <div class="a bgt"></div><div class="a splat"></div>
+ <div class="a ghost">Pensamentos<br>Pensamentos</div>
+ <div class="a micro">pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais pensar demais</div>
+ <div class="a hd">@darkgoodvibes</div>
+ <div class="a H">Pensamentos</div>
+ <img class="a sh" src="shinji_bw.png">
+ <div class="a w" style="left:260px;top:440px;transform:rotate(-3deg)"><div class="tb"><span>erro.exe</span><span>×</span></div><div class="bd"><div class="ic"></div>e se eu estragar tudo?</div><div class="ok">OK</div></div>
+ <div class="a w" style="left:400px;top:560px;transform:rotate(2deg)"><div class="tb"><span>erro.exe</span><span>×</span></div><div class="bd"><div class="ic"></div>todo mundo vai perceber</div><div class="ok">OK</div></div>
+ <div class="a w" style="left:300px;top:690px;transform:rotate(-1deg)"><div class="tb"><span>erro.exe</span><span>×</span></div><div class="bd"><div class="ic"></div>não sou bom o bastante</div><div class="ok">OK</div></div>
+ <div class="a bk"><span>intrusivos</span></div>
+ <div class="a s1">Você está tentando <b>parar de pensar</b> em algo?<br>Talvez esteja fazendo isso do jeito errado.</div>
+ <div class="a paper"></div><div class="a grain"></div>
+</section>
+
+<!-- R4 -->
+<section class="p" id="r4">
+ <img class="a bg" src="train_bg.jpg"><div class="a tint"></div>
+ <div class="a k"><span>O que mais pesa é o</span></div>
+ <div class="a W">SILÊNCIO</div>
+ <img class="a fg" src="train_fg.png">
+ <div class="a k2"><span>E NINGUÉM</span></div>
+ <div class="a sc">percebe</div>
+ <div class="a ar"><b>ARRASTE</b> PARA O LADO</div>
+ <div class="a grain"></div>
+</section>
+</body></html>

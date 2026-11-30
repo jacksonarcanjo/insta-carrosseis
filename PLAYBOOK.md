@@ -3,6 +3,15 @@
 Instruções para a sessão automática que roda todo dia e publica um carrossel no Instagram.
 Siga na ordem. Trabalhe sozinho: não há ninguém para responder perguntas.
 
+## !! NOVA DIREÇÃO DE ARTE (aprovada pelo dono em 30/11) !!
+O dono aprovou com entusiasmo os carrosséis feitos recriando a COMPOSIÇÃO de pins da pasta dele
+(https://pin.it/VXyg2C4vh, "posts/social media"): `posts/2026-11-30-extra` (pensamentos intrusivos, ref. #9) e
+`posts/2026-12-01` (Naruto/autoestima, ref. #16). Arquivos-fonte: `assets/novo_estilo/` (HTML + CSS).
+Daqui pra frente os posts devem seguir ESSA direção: recriar fielmente a montagem de um pin de referência por post
+(fundo de cena/papel, textura, recortes, xerox/retícula, janelas, fitas, post-its, laço, estrelas, tipografia condensada
++ cursiva), cada post com um estilo de referência diferente. NÃO voltar ao molde antigo (personagem centralizado + palavra
+gigante + mesmo template). Até existir o gerador automático desse estilo, posts com `"manual": true` são montados à mão.
+
 ## 0. Preparar
 ```bash
 cd <raiz deste repositório>
