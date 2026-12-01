@@ -12,6 +12,14 @@ Daqui pra frente os posts devem seguir ESSA direção: recriar fielmente a monta
 + cursiva), cada post com um estilo de referência diferente. NÃO voltar ao molde antigo (personagem centralizado + palavra
 gigante + mesmo template). Até existir o gerador automático desse estilo, posts com `"manual": true` são montados à mão.
 
+### REGRA DE RECORTE (pedido do dono: "cuida esses cortes")
+Nenhum personagem recortado pode mostrar uma borda reta (cabelo, ombro ou corpo cortado pela foto original) no meio do slide.
+Depois de recortar, confira em quais lados o recorte encosta na borda da imagem original (alpha > 0 nos 3 px da borda):
+- se encosta embaixo → posicione com `bottom:0` (sai pela base do slide);
+- se encosta num lado → esse lado precisa ficar colado na borda do slide (espelhe com `scaleX(-1)` se precisar);
+- se encosta em cima (cabelo cortado) → **troque a imagem**; nunca use foto com a cabeça cortada.
+Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo com cabeça completa).
+
 ## 0. Preparar
 ```bash
 cd <raiz deste repositório>
