@@ -1,7 +1,6 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>solidao</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>solidao v5</title>
 <style>
-@font-face{font-family:A;src:url(fonts/anton-latin-400-normal.woff2)}
 @font-face{font-family:PF;font-weight:500;src:url(fonts/playfair-display-latin-500-normal.woff2)}
 @font-face{font-family:PF;font-weight:500;font-style:italic;src:url(fonts/playfair-display-latin-500-italic.woff2)}
 @font-face{font-family:Pp;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2)}
@@ -10,100 +9,103 @@
 @font-face{font-family:CV;font-weight:700;src:url(fonts/caveat-latin-700-normal.woff2)}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#555;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
-.p{width:1080px;height:1350px;position:relative;overflow:hidden;background:#000}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;background:#2e4fe0 url(blue.jpg) center/cover}
 .a{position:absolute}
-.full{inset:0;width:100%;height:100%;object-fit:cover}
-.film{filter:sepia(.3) saturate(1.15) contrast(1.06) brightness(.9)}
-.grain{inset:0;z-index:31;pointer-events:none;opacity:.3;mix-blend-mode:overlay;
+.grain{inset:0;z-index:31;pointer-events:none;opacity:.28;mix-blend-mode:overlay;
  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.5 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
-.vig{inset:0;z-index:2;box-shadow:inset 0 0 220px rgba(0,0,0,.6)}
-.cream{color:#f6e7d0}
-.ul{border-bottom:3px solid #f6e7d0}
-.W{left:50%;transform:translateX(-50%) scaleY(1.06);transform-origin:50% 0;z-index:3;font:400 300px/.9 A;white-space:nowrap;color:#f6e7d0}
-.sm{left:0;right:0;text-align:center;z-index:6;font:400 42px Pp;color:#f6e7d0}
-.cap{left:0;right:0;text-align:center;z-index:6;font:600 30px Pp;letter-spacing:.06em;color:#f6e7d0}
-.sc{left:0;right:0;text-align:center;z-index:6;font:700 150px/1 CV;color:#f59ab0;transform:rotate(-4deg);text-shadow:0 6px 20px rgba(0,0,0,.45)}
-.hd{z-index:9;font:600 20px Pp;color:#f6e7d0;letter-spacing:.02em;text-shadow:0 1px 6px rgba(0,0,0,.6)}
-.ar{left:0;right:0;bottom:56px;text-align:center;z-index:6;font:400 22px Pp;letter-spacing:.24em;color:#f6e7d0}
-.ar b{font-weight:800}
-.sh{text-shadow:0 2px 14px rgba(0,0,0,.65)}
+.micro{font:400 10.5px/1.3 Pp;color:rgba(255,255,255,.55);text-align:justify;z-index:2;overflow:hidden}
+.burst{background:#d9f45a;z-index:2;clip-path:polygon(50% 0,57% 22%,74% 5%,72% 28%,95% 22%,80% 41%,100% 52%,78% 60%,90% 82%,66% 74%,58% 100%,48% 78%,30% 96%,32% 72%,6% 80%,20% 58%,0 44%,22% 38%,10% 16%,34% 24%)}
+.H{left:-190px;right:-190px;text-align:center;z-index:8;color:#fff;font:500 128px/.98 PF;letter-spacing:-.045em;text-transform:uppercase;transform:scaleX(.74);transform-origin:50% 0}
+.H .bx{background:#16247a;padding:0 26px 6px;display:inline-block}
+.H .big{font-size:190px;line-height:.92}
+.scr{z-index:9;font:700 92px/1 CV;color:#f7a9cb;transform:rotate(-5deg);text-shadow:0 4px 0 rgba(0,0,0,.25)}
+.tag{z-index:10;background:#d9f45a;color:#111;font:800 30px/1.2 Pp;padding:12px 20px;border:4px solid #111;box-shadow:6px 6px 0 #111;letter-spacing:-.01em}
+.tag i{font-style:italic;font-family:PF;font-weight:500}
+.pill{z-index:10;background:#f7b3cf;color:#16247a;font:600 26px/1.1 Pp;padding:18px 34px;border-radius:50%;text-align:center}
+.pill b{font-weight:800;font-style:italic}
+.note{z-index:9;background:#fbf7ec;color:#16247a;font:500 33px/1.32 Pp;padding:24px 28px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
+.note b{font-weight:800;background:linear-gradient(transparent 58%,#d9f45a 58%)}
+.hd{z-index:11;font:600 19px Pp;color:#fff;letter-spacing:.04em}
+.ch{z-index:5;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
 </style></head><body>
 
-<!-- 1 capa (ref #6) -->
+<!-- 1 CAPA -->
 <section class="p" id="s1">
- <img class="a full film" src="train_bg.jpg">
- <div class="a" style="inset:0;background:linear-gradient(180deg,rgba(120,40,20,.35),rgba(30,10,5,.15) 50%,rgba(30,10,5,.55));mix-blend-mode:multiply"></div>
- <div class="a sm" style="top:96px"><span class="ul">O que mais pesa é o</span></div>
- <div class="a W" style="top:225px">SILÊNCIO</div>
- <img class="a full film" src="train_fg.png" style="z-index:4">
- <div class="a cap" style="top:1000px"><span class="ul">E NINGUÉM</span></div>
- <div class="a sc" style="top:1030px;font-size:170px">percebe</div>
- <div class="a ar"><b>ARRASTE</b> PARA O LADO</div>
+ <div class="a hd" style="left:60px;top:44px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:44px">reflexão</div>
+ <div class="a micro" style="right:60px;top:90px;width:300px;height:90px">dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho dá pra estar cercado de gente e se sentir sozinho</div>
+ <div class="a micro" style="left:60px;top:520px;width:190px;height:140px">ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe ninguém percebe</div>
+ <div class="a burst" style="left:180px;top:520px;width:760px;height:760px;transform:rotate(-8deg)"></div>
+ <div class="a H" style="top:170px"><span class="bx">você pode estar</span><br>rodeado de<br><span class="big">gente</span></div>
+ <div class="a scr" style="left:620px;top:610px;font-size:100px">e sozinho.</div>
+ <img class="a ch" src="shinchair_x.png" style="left:250px;top:650px;width:640px">
+ <div class="a tag" style="left:120px;top:1100px;transform:rotate(-4deg)">ninguém <i>percebe</i> quando acontece</div>
+ <div class="a pill" style="right:60px;bottom:60px;transform:rotate(6deg)">arrasta<br><b>pro lado</b></div>
  <div class="a grain"></div>
 </section>
 
-<!-- 2 multidao (ref #5) -->
+<!-- 2 SHINJI FONE -->
 <section class="p" id="s2">
- <img class="a full film" src="crowd_bg.jpg" style="filter:sepia(.25) saturate(1) contrast(1.05) brightness(.85) blur(1.5px)">
- <div class="a" style="inset:0;background:radial-gradient(ellipse 50% 45% at 50% 55%,transparent 30%,rgba(10,6,4,.55))"></div>
- <img class="a full film" src="crowd_fg.png" style="z-index:4">
- <div class="a hd" style="left:60px;top:46px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:46px">02</div>
- <div class="a sh" style="left:70px;top:250px;z-index:6;font:800 64px/1.02 Pp;color:#f6e7d0;letter-spacing:-.03em">dá pra<br>estar</div>
- <div class="a sh" style="left:60px;top:400px;z-index:6;font:italic 500 150px/1 PF;color:#f6e7d0;letter-spacing:-.03em">cercado</div>
- <div class="a sh" style="right:70px;top:300px;z-index:6;font:800 64px/1.02 Pp;color:#f6e7d0;text-align:right;letter-spacing:-.03em">de<br>gente</div>
- <div class="a sh" style="right:70px;top:780px;z-index:6;font:800 64px/1.02 Pp;color:#f6e7d0;text-align:right;letter-spacing:-.03em">e se<br>sentir</div>
- <div class="a sh" style="left:0;right:0;top:960px;text-align:center;z-index:6;font:italic 500 160px/1 PF;color:#f6e7d0;letter-spacing:-.03em">sozinho.</div>
- <div class="a hd" style="left:60px;bottom:50px">@darkgoodvibes</div><div class="a hd" style="right:60px;bottom:50px">// reflexão</div>
+ <div class="a hd" style="left:60px;top:44px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:44px">02</div>
+ <div class="a micro" style="left:60px;top:90px;width:280px;height:80px">barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio barulho pra não ouvir o silêncio</div>
+ <div class="a H" style="top:150px;font-size:112px"><span class="bx">fone no ouvido</span><br>o dia inteiro</div>
+ <div class="a scr" style="left:600px;top:400px;font-size:80px">pra não ouvir</div>
+ <div class="a burst" style="left:-120px;top:520px;width:700px;height:700px;transform:rotate(12deg)"></div>
+ <img class="a ch" src="shinhp_x.png" style="left:40px;top:500px;width:760px">
+ <div class="a tag" style="left:640px;top:520px;transform:rotate(5deg);font-size:44px">o silêncio.</div>
+ <div class="a note" style="left:560px;top:950px;width:460px;transform:rotate(2deg)">Às vezes a gente enche o dia de barulho <b>pra não perceber o quanto está só.</b></div>
+ <div class="a hd" style="left:60px;bottom:44px;opacity:.85">Evangelion · Shinji Ikari</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 3 Kaneki (ref #6 variacao) -->
+<!-- 3 KANEKI -->
 <section class="p" id="s3">
- <div class="a" style="inset:0;background:radial-gradient(ellipse 80% 60% at 50% 30%,#3a1414,#120404)"></div><img class="a full film" src="kaneki_bg.jpg" style="filter:sepia(.35) saturate(1.1) contrast(1.05) brightness(.8);transform:scale(.7);transform-origin:50% 100%;-webkit-mask-image:radial-gradient(ellipse 70% 75% at 50% 65%,#000 50%,transparent 85%)">
- <div class="a" style="inset:0;background:linear-gradient(0deg,rgba(20,5,5,.85),rgba(20,5,5,0) 45%)"></div>
- <div class="a sm sh" style="top:70px;font-size:38px"><span class="ul">às vezes o que mais cansa é</span></div>
- <div class="a W" style="top:170px;font-size:300px">SORRIR</div>
- <img class="a full film" src="kaneki_fg.png" style="z-index:4;filter:sepia(.35) saturate(1.1) contrast(1.05) brightness(.8);transform:scale(.7);transform-origin:50% 100%">
- <div class="a sc" style="top:930px;font-size:120px">por obrigação.</div>
- <div class="a sm sh" style="top:1110px;font-size:32px;line-height:1.4;left:90px;right:90px">Kaneki segura o café e finge que está tudo bem. Muita gente faz o mesmo, todo dia, <b style="font-weight:800">pra não preocupar ninguém.</b></div>
- <div class="a hd" style="left:60px;top:20px;opacity:0">.</div>
+ <div class="a hd" style="left:60px;top:44px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:44px">03</div>
+ <div class="a burst" style="left:480px;top:330px;width:680px;height:680px;transform:rotate(-14deg)"></div>
+ <img class="a ch" src="kaneki_x.png" style="left:360px;top:420px;width:780px">
+ <div class="a H" style="top:130px;text-align:left;left:60px;right:-400px;transform-origin:0 0"><span class="bx">o mais cansativo</span><br>é <span class="big">sorrir</span></div>
+ <div class="a scr" style="left:60px;top:520px;font-size:84px">pra ninguém<br>se preocupar.</div>
+ <div class="a note" style="left:60px;top:850px;width:470px;transform:rotate(-2deg)">Kaneki aprendeu a esconder tudo atrás de uma cara tranquila. <b>Muita gente faz o mesmo, todo dia.</b></div>
+ <div class="a tag" style="left:600px;top:1180px;transform:rotate(-3deg)">o cansaço que <i>ninguém vê</i></div>
+ <div class="a hd" style="left:60px;bottom:44px;opacity:.85">Tokyo Ghoul · Ken Kaneki</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 4 Gojo (ref #6) -->
+<!-- 4 GOJO -->
 <section class="p" id="s4">
- <div class="a" style="inset:0;background:linear-gradient(180deg,#2c3f7a 0%,#5a4f8a 35%,#c9795f 70%,#2a1a2e 100%)"></div><img class="a full" src="gojo_bg.jpg" style="filter:saturate(1.15) contrast(1.05) brightness(.92);transform:translateY(240px) scale(.82);transform-origin:50% 100%;-webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 60%,#000 55%,transparent 85%)">
- <div class="a" style="inset:0;background:linear-gradient(0deg,rgba(15,5,20,.8),rgba(15,5,20,0) 40%)"></div>
- <div class="a sm sh" style="top:70px;font-size:38px"><span class="ul">ser o mais forte, o mais</span></div>
- <div class="a W" style="top:150px;font-size:240px">ADMIRADO</div>
- <img class="a full" src="gojo_fg.png" style="z-index:4;filter:saturate(1.15) contrast(1.05) brightness(.92);transform:translateY(240px) scale(.82);transform-origin:50% 100%">
- <div class="a cap sh" style="top:960px"><span class="ul">NÃO É O MESMO QUE</span></div>
- <div class="a sc" style="top:1000px;font-size:130px">ser acompanhado.</div>
- <div class="a sm sh" style="top:1190px;font-size:28px">Gojo vive a uma distância que ninguém alcança.</div>
+ <div class="a hd" style="left:60px;top:44px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:44px">04</div>
+ <div class="a micro" style="right:60px;top:90px;width:300px;height:80px">o mais forte também carrega sozinho o mais forte também carrega sozinho o mais forte também carrega sozinho o mais forte também carrega sozinho o mais forte também carrega sozinho o mais forte também carrega sozinho o mais forte também carrega sozinho</div>
+ <div class="a H" style="top:150px"><span class="bx">o mais forte</span><br>também carrega<br><span class="big">sozinho</span></div>
+ <div class="a burst" style="left:180px;top:640px;width:720px;height:720px;transform:rotate(6deg)"></div>
+ <img class="a ch" src="gojo_x.png" style="left:220px;top:740px;width:620px">
+ <div class="a scr" style="left:40px;top:600px;font-size:64px;transform:rotate(-6deg)">admirado ≠ acompanhado</div>
+ <div class="a tag" style="left:560px;top:760px;transform:rotate(4deg);width:440px">ninguém pergunta se <i>ele</i> está bem</div>
+ <div class="a hd" style="left:60px;bottom:44px;opacity:.85">Jujutsu Kaisen · Satoru Gojo</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 5 texto central (ref #5/#6) -->
+<!-- 5 BOCCHI -->
 <section class="p" id="s5">
- <img class="a full" src="night_bg.jpg" style="filter:saturate(1.1) brightness(.6) blur(2px)">
- <div class="a vig"></div>
- <div class="a hd" style="left:60px;top:46px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:46px">05</div>
- <div class="a sh" style="left:0;right:0;top:250px;text-align:center;z-index:6;font:800 66px/1.05 Pp;color:#f6e7d0;letter-spacing:-.03em">solidão não é<br>falta de</div>
- <div class="a sh" style="left:0;right:0;top:400px;text-align:center;z-index:6;font:italic 500 190px/1 PF;color:#f6e7d0;letter-spacing:-.04em">gente.</div>
- <div class="a sh" style="left:0;right:0;top:680px;text-align:center;z-index:6;font:800 56px/1.05 Pp;color:#f6e7d0;letter-spacing:-.03em">é falta de alguém</div>
- <div class="a sc" style="top:760px;font-size:150px">que te veja.</div>
- <div class="a sm sh" style="top:1060px;font-size:32px;line-height:1.45;left:110px;right:110px">Manda uma mensagem pra alguém hoje. <b style="font-weight:800">A solidão diminui quando alguém responde.</b></div>
+ <div class="a hd" style="left:60px;top:44px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:44px">05</div>
+ <div class="a burst" style="left:-140px;top:420px;width:760px;height:760px;transform:rotate(-6deg)"></div>
+ <img class="a ch" src="bocchi_x.png" style="left:40px;top:430px;width:500px">
+ <div class="a H" style="top:150px;font-size:112px"><span class="bx">querer chegar perto</span><br>e não saber como</div>
+ <div class="a scr" style="left:560px;top:470px;font-size:80px">também é<br>solidão.</div>
+ <div class="a note" style="left:540px;top:720px;width:480px;transform:rotate(2deg)">A Bocchi passa o tempo ensaiando conversas que nunca acontecem. <b>O medo de incomodar também afasta.</b></div>
+ <div class="a tag" style="left:560px;top:1090px;transform:rotate(-3deg)">dá o primeiro <i>passo,</i> mesmo pequeno</div>
+ <div class="a hd" style="left:60px;bottom:44px;opacity:.85">Bocchi the Rock! · Hitori Gotoh</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 6 fechamento -->
+<!-- 6 FECHAMENTO -->
 <section class="p" id="s6">
- <img class="a full" src="moon_bg.jpg" style="filter:saturate(1.1) brightness(.85)">
- <div class="a" style="inset:0;background:linear-gradient(180deg,rgba(5,5,20,.65),rgba(5,5,20,0) 40%,rgba(5,5,20,.75))"></div>
- <div class="a sc" style="top:150px;font-size:180px">e você?</div>
- <div class="a sm sh" style="top:380px;font-size:46px;line-height:1.25;left:100px;right:100px"><span class="ul">quem você poderia</span><br>chamar hoje?</div>
- <div class="a sm sh" style="top:1010px;font-size:26px;line-height:1.5;left:110px;right:110px">Se estiver muito difícil, ligue para o <b style="font-weight:800">CVV: 188</b>. Gratuito, 24h.</div>
- <div class="a cap sh" style="top:1120px;font-size:26px">SALVA PRA RELER · <b>SIGA @DARKGOODVIBES</b></div>
+ <div class="a hd" style="left:60px;top:44px">@darkgoodvibes</div><div class="a hd" style="right:60px;top:44px">06</div>
+ <div class="a micro" style="left:60px;top:90px;width:960px;height:44px">quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje quem você poderia chamar hoje</div>
+ <div class="a burst" style="left:640px;top:90px;width:480px;height:480px;transform:rotate(10deg)"></div>
+ <div class="a H" style="top:190px"><span class="bx">solidão não é</span><br>falta de<br><span class="big">gente.</span></div>
+ <div class="a scr" style="left:0;right:0;top:700px;text-align:center;font-size:84px">é falta de alguém que te veja.</div>
+ <div class="a tag" style="left:200px;right:200px;top:900px;transform:rotate(-2deg);text-align:center;font-size:36px">quem você poderia <i>chamar</i> hoje?</div>
+ <div class="a" style="left:0;right:0;top:1070px;text-align:center;z-index:9;font:400 26px/1.5 Pp;color:#fff">Se estiver muito difícil, ligue para o <b style="font-weight:800">CVV: 188</b> · gratuito, 24h</div>
+ <div class="a pill" style="left:50%;margin-left:-170px;width:340px;top:1170px;border-radius:999px;transform:rotate(-2deg)">siga <b>@darkgoodvibes</b></div>
  <div class="a grain"></div>
 </section>
 </body></html>
