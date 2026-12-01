@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T23:55:32+00:00",
+ "gerado_em": "2026-12-01T21:41:43+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 32,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=7zqIUhVJ7okQ7kNvwEdL1ZB&_nc_oc=AdqO7PdjJ_7uPTMz_oLHENH6tA7FiX5oKdoUMBiP4-h87W7cKNjrKBXPc-tSRqdd0bY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=L-pMRpl7sNFmn3Rtjb2PMw&oh=00_AQXMyhsk8BN8o80AajHu5VT1i-V5YrRamqmPZyHnwIZ9pg&oe=6B13DC1E",
+  "media_count": 30,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=7zqIUhVJ7okQ7kNvwHg8jXa&_nc_oc=Ado45h2Tf5ZxUBrsbb9592Q0IwuST4UM2KssIbZslaZRvQhHm5wPNym6GDJYE-RMFeI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=WnMXwqkFx1bOfa8_RmcXxw&oh=00_AQVtUBbe2Q4iHrvGCTpynQbbX7nzZIlijuojUGbbaRRnpQ&oe=6B152D9E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -61,15 +61,26 @@
   "18650220025058132": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18609130621068386": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": null,
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
-   "data": "2026-12-01",
-   "quando": "30/11/2026 (rascunho)",
+   "data": "2026-12-02",
+   "quando": "01/12/2026 (rascunho)",
    "status": "rascunho",
-   "mensagem": "Naruto / autoestima (nova direção de arte), aprovado pelo dono"
+   "mensagem": "Solidão (estilo pin #29), aprovado pelo dono"
+  },
+  {
+   "data": "2026-12-01",
+   "quando": "01/12/2026 18:41",
+   "status": "ok",
+   "mensagem": "Autoestima (Naruto), nova direção de arte",
+   "link": "https://www.instagram.com/p/Dga-AaKjqH5/"
   },
   {
    "data": "2026-11-30",
@@ -223,7 +234,7 @@
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-02/slide_05.jpg",
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-02/slide_06.jpg"
    ],
-   "legenda": "Dá para estar rodeado de gente e, ainda assim, sentir que ninguém sabe o que passa dentro de você 🌙\n\nVocê ri na mesa, responde as mensagens, ajuda quem precisa. E quando chega em casa e o barulho acaba, aparece aquele vazio que não tem nome. Ninguém percebeu, e você também não sabe explicar.\n\nNa psicologia, a gente distingue estar sozinho de se sentir sozinho. Dá para passar o dia sem ninguém e se sentir bem, e dá para estar numa festa lotada e sentir falta de conexão de verdade. O que pesa não é a quantidade de pessoas, é a sensação de não ser visto 💭\n\nPor isso pouca gente fala. Parece que admitir a solidão é admitir que há algo errado com você, e não há. É um sinal, como a fome, de que uma necessidade humana está sem resposta.\n\nO que costuma ajudar é pequeno: mandar uma mensagem sem motivo, aceitar um convite que você ia recusar, marcar um café com uma pessoa só em vez de um grupo. Profundidade conta mais do que volume. Se a solidão virar peso demais, conversar com um psicólogo é cuidar de si ✨\n\nSe você estiver muito mal e pensando em se machucar, ligue para o CVV no 188. A ligação é gratuita e funciona 24 horas.\n\nTalvez hoje alguém esteja esperando a sua mensagem. Talvez essa pessoa seja você mesmo, esperando que alguém pergunte como você está.\n\nNinguém foi feito para carregar tudo sozinho.\n\nQuem você poderia chamar hoje? Se quiser, conta aqui.\nSalva para reler num dia pesado e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#anime #animes #animebrasil #otaku #solidao #saudemental #conexao #evangelion #tokyoghoul #jujutsukaisen",
+   "legenda": "Dá para estar rodeado de gente e, ainda assim, sentir que ninguém sabe o que passa dentro de você 🌙\n\nVocê ri na mesa, responde as mensagens, ajuda quem precisa. E quando chega em casa e o barulho acaba, aparece aquele vazio que não tem nome. Ninguém percebeu, e você também não sabe explicar.\n\nNa psicologia, a gente distingue estar sozinho de se sentir sozinho. Dá para passar o dia sem ninguém e se sentir bem, e dá para estar numa festa lotada e sentir falta de conexão de verdade. O que pesa não é a quantidade de pessoas, é a sensação de não ser visto 💭\n\nPor isso pouca gente fala. Parece que admitir a solidão é admitir que há algo errado com você, e não há. É um sinal, como a fome, de que uma necessidade humana está sem resposta.\n\nO que costuma ajudar é pequeno: mandar uma mensagem sem motivo, aceitar um convite que você ia recusar, marcar um café com uma pessoa só em vez de um grupo. Profundidade conta mais do que volume. Se a solidão virar peso demais, conversar com um psicólogo é cuidar de si ✨\n\nSe você estiver muito mal e pensando em se machucar, ligue para o CVV no 188. A ligação é gratuita e funciona 24 horas.\n\nTalvez hoje alguém esteja esperando a sua mensagem. Talvez essa pessoa seja você mesmo, esperando que alguém pergunte como você está.\n\nNinguém foi feito para carregar tudo sozinho.\n\nQuem você poderia chamar hoje? Se quiser, conta aqui.\nSalva para reler num dia pesado e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#anime #animes #animebrasil #otaku #solidao #saudemental #conexao #evangelion #tokyoghoul #jujutsukaisen #bocchitherock",
    "tema": "Solidão no meio de todo mundo",
    "publicado": null
   },
@@ -239,7 +250,20 @@
    ],
    "legenda": "Tem gente que cresce acreditando que precisa conquistar o direito de ser amada 🍃\n\nVocê aprende cedo que atenção vem quando você vai bem, quando acerta, quando agrada. E, sem perceber, passa a medir o próprio valor pela aprovação dos outros. Um elogio vira alívio. Uma crítica vira prova de que você não é suficiente.\n\nNa psicologia, a gente sabe que as experiências da infância moldam a forma como nos enxergamos. Quem cresceu ouvindo pouco reconhecimento costuma carregar uma voz interna exigente, que nunca está satisfeita 💭\n\nMas essa voz não é a verdade sobre você. É um eco de onde você veio. E dá para aprender a falar consigo de outro jeito: perceber quando está se cobrando demais, reconhecer pequenas conquistas, se cercar de pessoas que te enxergam.\n\nIsso não significa fingir que está tudo bem, nem que autoestima se resolve com uma frase. Às vezes esse processo pede ajuda profissional, e tudo bem ✨\n\nTalvez alguém já tenha te visto de verdade. Talvez esse alguém, hoje, possa ser você.\n\nSeu valor não é um prêmio. É um ponto de partida.\n\nQuem te fez se sentir suficiente? Marca essa pessoa aqui.\nSalva para lembrar disso num dia difícil e manda para quem precisa ouvir.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#anime #animes #animebrasil #naruto #narutouzumaki #autoestima #saudemental #psicologia #reflexao",
    "tema": "Autoestima (Naruto)",
-   "publicado": null
+   "publicado": {
+    "id": "18609130621068386",
+    "permalink": "https://www.instagram.com/p/Dga-AaKjqH5/",
+    "timestamp": "2026-12-01T21:41:27+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Naruto",
+    "Iruka"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-11-30",
