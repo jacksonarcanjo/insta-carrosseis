@@ -1,0 +1,14 @@
+{
+ "theme": "Gratidão pelas pequenas coisas",
+ "formato": "personagem",
+ "estilo": "manual",
+ "tema": "recriacao-ref26",
+ "manual": true,
+ "pronto": true,
+ "personagens": [
+  "Frieren",
+  "Anya",
+  "Tanjiro"
+ ],
+ "fonte_html": "assets/novo_estilo/gratidao.html"
+}
