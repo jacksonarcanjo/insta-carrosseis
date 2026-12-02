@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T21:41:43+00:00",
+ "gerado_em": "2026-12-02T21:41:36+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 30,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=7zqIUhVJ7okQ7kNvwHg8jXa&_nc_oc=Ado45h2Tf5ZxUBrsbb9592Q0IwuST4UM2KssIbZslaZRvQhHm5wPNym6GDJYE-RMFeI&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=WnMXwqkFx1bOfa8_RmcXxw&oh=00_AQVtUBbe2Q4iHrvGCTpynQbbX7nzZIlijuojUGbbaRRnpQ&oe=6B152D9E",
+  "media_count": 31,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwGxNTzV&_nc_oc=AdobS7LKJuC_fHfrx_JkRvrC2I7bapOlpbfGsuaHq4TU7zc2EOsmFYowH_6uxAI6cog&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=JABx7mDRE6KrVuyi1xxN2g&oh=00_AQXPnwCwqtXwOrUxq72y8PQPGM32-G5Y6huviCuPZJKNTA&oe=6B167F1E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -65,15 +65,26 @@
   "18609130621068386": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17935031661162482": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
-   "data": "2026-12-02",
+   "data": "2026-12-03",
    "quando": "01/12/2026 (rascunho)",
    "status": "rascunho",
-   "mensagem": "Solidão (estilo pin #29), aprovado pelo dono"
+   "mensagem": "Gratidão pelas pequenas coisas (estilo pin #26), aguardando o dono"
+  },
+  {
+   "data": "2026-12-02",
+   "quando": "02/12/2026 18:41",
+   "status": "ok",
+   "mensagem": "Solidão (estilo pin #29), nova direção de arte",
+   "link": "https://www.instagram.com/p/Dgdix6gj98U/"
   },
   {
    "data": "2026-12-01",
@@ -193,16 +204,6 @@
  ],
  "fila": [
   {
-   "tema": "Gratidão pelas pequenas coisas",
-   "personagens": [
-    "Frieren",
-    "Yotsuba",
-    "Tanjiro",
-    "Anya",
-    "Totoro"
-   ]
-  },
-  {
    "tema": "Coragem de pedir ajuda",
    "personagens": [
     "Shinji",
@@ -225,6 +226,20 @@
  ],
  "posts": [
   {
+   "pasta": "2026-12-03",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-03/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-03/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-03/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-03/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-03/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-03/slide_06.jpg"
+   ],
+   "legenda": "Quando foi a última vez que você reparou em algo bom e pequeno? 🍃\n\nA gente costuma esperar o dia perfeito para se sentir bem: a promoção, a viagem, a fase em que tudo se resolve. Enquanto isso, o café quente, a risada no meio da tarde e a mensagem de alguém que lembrou de você passam sem ninguém notar.\n\nO cérebro dá mais peso ao que deu errado. Isso já ajudou a gente a sobreviver, mas hoje faz um dia com dez coisas boas e uma ruim parecer um dia ruim. Reparar no que é bom é um treino, e fica mais fácil com o tempo.\n\nGratidão não é fingir que está tudo bem. Dá para estar cansado, triste ou preocupado e, mesmo assim, reconhecer que algo pequeno te segurou hoje. As duas coisas cabem juntas.\n\nMe conta nos comentários: qual foi a coisa pequena que salvou o seu dia hoje?\n\n📌 Salva para lembrar disso num dia corrido.\n👉 Siga @darkgoodvibes para mais reflexões com anime.\n\n#gratidao #frieren #spyxfamily #anya #demonslayer #tanjiro #animebrasil #reflexao #saudemental #autocuidado #animes",
+   "tema": "Gratidão pelas pequenas coisas",
+   "publicado": null
+  },
+  {
    "pasta": "2026-12-02",
    "slides": [
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-02/slide_01.jpg",
@@ -236,7 +251,21 @@
    ],
    "legenda": "Dá para estar rodeado de gente e, ainda assim, sentir que ninguém sabe o que passa dentro de você 🌙\n\nVocê ri na mesa, responde as mensagens, ajuda quem precisa. E quando chega em casa e o barulho acaba, aparece aquele vazio que não tem nome. Ninguém percebeu, e você também não sabe explicar.\n\nNa psicologia, a gente distingue estar sozinho de se sentir sozinho. Dá para passar o dia sem ninguém e se sentir bem, e dá para estar numa festa lotada e sentir falta de conexão de verdade. O que pesa não é a quantidade de pessoas, é a sensação de não ser visto 💭\n\nPor isso pouca gente fala. Parece que admitir a solidão é admitir que há algo errado com você, e não há. É um sinal, como a fome, de que uma necessidade humana está sem resposta.\n\nO que costuma ajudar é pequeno: mandar uma mensagem sem motivo, aceitar um convite que você ia recusar, marcar um café com uma pessoa só em vez de um grupo. Profundidade conta mais do que volume. Se a solidão virar peso demais, conversar com um psicólogo é cuidar de si ✨\n\nSe você estiver muito mal e pensando em se machucar, ligue para o CVV no 188. A ligação é gratuita e funciona 24 horas.\n\nTalvez hoje alguém esteja esperando a sua mensagem. Talvez essa pessoa seja você mesmo, esperando que alguém pergunte como você está.\n\nNinguém foi feito para carregar tudo sozinho.\n\nQuem você poderia chamar hoje? Se quiser, conta aqui.\nSalva para reler num dia pesado e manda para quem precisa ouvir isso hoje.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#anime #animes #animebrasil #otaku #solidao #saudemental #conexao #evangelion #tokyoghoul #jujutsukaisen #bocchitherock",
    "tema": "Solidão no meio de todo mundo",
-   "publicado": null
+   "publicado": {
+    "id": "17935031661162482",
+    "permalink": "https://www.instagram.com/p/Dgdix6gj98U/",
+    "timestamp": "2026-12-02T21:41:21+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Shinji",
+    "Kaneki",
+    "Gojo"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-01",
