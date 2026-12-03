@@ -1,0 +1,16 @@
+{
+ "theme": "Coragem de pedir ajuda",
+ "formato": "personagem",
+ "estilo": "manual",
+ "tema": "fullbleed-sem-caixas",
+ "manual": true,
+ "pronto": true,
+ "personagens": [
+  "Nami",
+  "Luffy",
+  "Shinji",
+  "Hinata",
+  "Kageyama"
+ ],
+ "fonte_html": "assets/novo_estilo/ajuda.html"
+}
