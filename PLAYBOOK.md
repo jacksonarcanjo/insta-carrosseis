@@ -24,6 +24,8 @@ Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo
 ## PROIBIDO (dono, 03/12)
 - Nada de imagem "colada como fotografia" (moldura/borda branca, polaroid, foto inclinada com sombra).
 - Nada de retângulos/caixas de cor atrás do texto ou da imagem.
+- Fonte: título em Poppins 800 minúsculo, bem apertado (letter-spacing -0.07em), com o script Caveat rosa. NÃO usar Anton/condensada caixa-alta no título (dono não curtiu).
+- Ser mais artístico: personagem sobrepondo a palavra gigante, rabiscos à mão (setas, estrelinhas), notas em Caveat tipo "(e quase ninguém repara)".
 - Preferir: imagem de anime em tela cheia (ou fundindo suavemente na cor de fundo), texto direto sobre a área livre da imagem, palavra gigante atrás do personagem, script cursivo, grão de filme. Texto nunca em cima de rosto ou área poluída.
 
 ## 0. Preparar
