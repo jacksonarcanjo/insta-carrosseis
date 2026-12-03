@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-02T21:41:36+00:00",
+ "gerado_em": "2026-12-03T21:42:07+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 31,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwGxNTzV&_nc_oc=AdobS7LKJuC_fHfrx_JkRvrC2I7bapOlpbfGsuaHq4TU7zc2EOsmFYowH_6uxAI6cog&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=JABx7mDRE6KrVuyi1xxN2g&oh=00_AQXPnwCwqtXwOrUxq72y8PQPGM32-G5Y6huviCuPZJKNTA&oe=6B167F1E",
+  "media_count": 32,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwFdyviZ&_nc_oc=AdqcNLAIkr7xBbOvlCfB2HzF3zYU4BEfBh2O7qU1gbao9KuKO0BsgiyLd5i0RGPXPvw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=eY3P02AQs2eyPJRUHuCuyA&oh=00_AQX3XR7faFbcHi-o9uwzKouOJFOdguPEvZL1AV7u1vD1Vw&oe=6B17D09E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -69,15 +69,20 @@
   "17935031661162482": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18402431560166066": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
    "data": "2026-12-03",
-   "quando": "01/12/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "Gratidão pelas pequenas coisas (estilo pin #26), aguardando o dono"
+   "quando": "03/12/2026 18:41",
+   "status": "ok",
+   "mensagem": "Gratidão pelas pequenas coisas (tela cheia, sem caixas)",
+   "link": "https://www.instagram.com/p/DggHoxOD-S7/"
   },
   {
    "data": "2026-12-02",
@@ -237,7 +242,21 @@
    ],
    "legenda": "Quando foi a última vez que você reparou em algo bom e pequeno? 🍃\n\nA gente costuma esperar o dia perfeito para se sentir bem: a promoção, a viagem, a fase em que tudo se resolve. Enquanto isso, o café quente, a risada no meio da tarde e a mensagem de alguém que lembrou de você passam sem ninguém notar.\n\nO cérebro dá mais peso ao que deu errado. Isso já ajudou a gente a sobreviver, mas hoje faz um dia com dez coisas boas e uma ruim parecer um dia ruim. Reparar no que é bom é um treino, e fica mais fácil com o tempo.\n\nGratidão não é fingir que está tudo bem. Dá para estar cansado, triste ou preocupado e, mesmo assim, reconhecer que algo pequeno te segurou hoje. As duas coisas cabem juntas.\n\nMe conta nos comentários: qual foi a coisa pequena que salvou o seu dia hoje?\n\n📌 Salva para lembrar disso num dia corrido.\n👉 Siga @darkgoodvibes para mais reflexões com anime.\n\n#gratidao #frieren #spyxfamily #anya #demonslayer #tanjiro #animebrasil #reflexao #saudemental #autocuidado #animes",
    "tema": "Gratidão pelas pequenas coisas",
-   "publicado": null
+   "publicado": {
+    "id": "18402431560166066",
+    "permalink": "https://www.instagram.com/p/DggHoxOD-S7/",
+    "timestamp": "2026-12-03T21:41:53+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Frieren",
+    "Anya",
+    "Tanjiro"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-02",
