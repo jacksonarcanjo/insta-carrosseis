@@ -20,6 +20,12 @@ Depois de recortar, confira em quais lados o recorte encosta na borda da imagem 
 - se encosta em cima (cabelo cortado) → **troque a imagem**; nunca use foto com a cabeça cortada.
 Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo com cabeça completa).
 
+
+## PROIBIDO (dono, 03/12)
+- Nada de imagem "colada como fotografia" (moldura/borda branca, polaroid, foto inclinada com sombra).
+- Nada de retângulos/caixas de cor atrás do texto ou da imagem.
+- Preferir: imagem de anime em tela cheia (ou fundindo suavemente na cor de fundo), texto direto sobre a área livre da imagem, palavra gigante atrás do personagem, script cursivo, grão de filme. Texto nunca em cima de rosto ou área poluída.
+
 ## 0. Preparar
 ```bash
 cd <raiz deste repositório>

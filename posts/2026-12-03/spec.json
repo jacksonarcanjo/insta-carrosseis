@@ -2,7 +2,7 @@
  "theme": "Gratidão pelas pequenas coisas",
  "formato": "personagem",
  "estilo": "manual",
- "tema": "recriacao-ref26",
+ "tema": "fullbleed-sem-caixas",
  "manual": true,
  "pronto": true,
  "personagens": [
@@ -10,6 +10,5 @@
   "Anya",
   "Tanjiro"
  ],
- "fonte_html": "assets/novo_estilo/gratidao.html",
- "segurar": true
+ "fonte_html": "assets/novo_estilo/gratidao.html"
 }
