@@ -24,7 +24,13 @@ Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo
 ## PROIBIDO (dono, 03/12)
 - Nada de imagem "colada como fotografia" (moldura/borda branca, polaroid, foto inclinada com sombra).
 - Nada de retângulos/caixas de cor atrás do texto ou da imagem.
-- Fonte: título em Poppins 800 minúsculo, bem apertado (letter-spacing -0.07em), com o script Caveat rosa. NÃO usar Anton/condensada caixa-alta no título (dono não curtiu).
+- FONTES: VARIAR a cada post (dono, 04/12). Não repetir a mesma dupla de fontes em 2 posts seguidos. Duplas para alternar (anotar a usada no spec, campo "fontes"):
+  1. Poppins 800 minúsculo apertado + Caveat rosa (usada em 03/12 e 04/12)
+  2. Playfair Display itálico grande + Poppins 400 pequeno sublinhado (estilo Solidão)
+  3. Bebas Neue/Anton fino com MUITO espaçamento entre letras (não caixa-alta gigante colada) + Cormorant itálico
+  4. Archivo Black em bloco, com palavra recortada/vazada só no contorno + Caveat branco
+  5. Inter Tight leve, tudo minúsculo, estilo legenda de filme/cinema + uma palavra em serifa itálica
+  Também variar a cor do script (rosa, amarelo-manteiga, branco, azul-claro) e o tipo de rabisco.
 - Ser mais artístico: personagem sobrepondo a palavra gigante, rabiscos à mão (setas, estrelinhas), notas em Caveat tipo "(e quase ninguém repara)".
 - Preferir: imagem de anime em tela cheia (ou fundindo suavemente na cor de fundo), texto direto sobre a área livre da imagem, palavra gigante atrás do personagem, script cursivo, grão de filme. Texto nunca em cima de rosto ou área poluída.
 
