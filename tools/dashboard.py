@@ -9,6 +9,8 @@ do data.json anterior.
 """
 import datetime as dt, glob, json, os, sys, urllib.request
 
+TOKEN = os.environ.get('META_TOKEN', '').strip()
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = 'https://graph.facebook.com/v23.0'
 
@@ -19,7 +21,10 @@ def load(p, default):
         return default
 
 def api(path, fields):
-    with urllib.request.urlopen(f'{API}/{path}?fields={fields}', timeout=30) as r:
+    req = urllib.request.Request(f'{API}/{path}?fields={fields}')
+    if TOKEN:
+        req.add_header('Authorization', 'Bearer ' + TOKEN)
+    with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read())
 
 def main(use_api):

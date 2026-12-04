@@ -22,6 +22,12 @@ Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo
 
 
 
+
+## ROBÔ DE PUBLICAÇÃO NO GITHUB (04/12)
+- `.github/workflows/publicar.yml` roda todo dia às 18:40 (Brasília) e executa `tools/daily.py`: publica `posts/<hoje>/` se houver slides + legenda, sem `"segurar": true` e sem `published.json`; atualiza history.json, runs.json e o painel e faz commit. Usa o segredo do repositório `META_TOKEN`.
+- O Claude roda às 19:10: faz `git pull`; se hoje já tem `published.json`, só confere. Se o robô falhou (sem segredo, erro de API), publica como reserva. Depois prepara o rascunho de AMANHÃ e envia ao dono.
+- Para publicar manualmente pelo GitHub: aba Actions → "Publicar post do dia" → Run workflow.
+
 ## BIBLIOTECA DE REFERÊNCIAS (04/12)
 - Além do board do dono (31 pins), há `refs/recomendados/` com ~50 recomendações do Pinterest baseadas nesse board (miniaturas + `indice.json` com o estilo de cada uma).
 - A cada post: escolher 1 ou 2 referências que ainda não foram usadas (anotar em `spec.json` → `"refs": [...]`) e REMIXAR com o tema, nunca copiar. Para atualizar a biblioteca: BoardContentRecommendationResource do board 631770722667890933.

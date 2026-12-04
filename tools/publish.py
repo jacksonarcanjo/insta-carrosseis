@@ -11,6 +11,9 @@ Grava posts/AAAA-MM-DD/published.json com o id e o link do post.
 """
 import glob, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
+# No GitHub Actions o token vem do segredo META_TOKEN; na sessao do Claude o proxy injeta.
+TOKEN = os.environ.get('META_TOKEN', '').strip()
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = 'https://graph.facebook.com/v23.0'
 
@@ -24,6 +27,8 @@ def call(method, path, params=None):
         else:
             data = enc.encode()
     req = urllib.request.Request(url, data=data, method=method)
+    if TOKEN:
+        req.add_header('Authorization', 'Bearer ' + TOKEN)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.loads(r.read())
@@ -42,6 +47,8 @@ def wait_ready(cid, tries=30):
 
 def main(d, dry):
     d = os.path.abspath(d)
+    if os.path.exists(f'{d}/published.json') and not dry:
+        raise SystemExit('ja publicado: ' + json.load(open(f'{d}/published.json')).get('permalink', ''))
     cfg = json.load(open(os.path.join(ROOT, 'config.json')))
     rel = os.path.relpath(d, ROOT)
     slides = sorted(glob.glob(f'{d}/slide_*.jpg'))
