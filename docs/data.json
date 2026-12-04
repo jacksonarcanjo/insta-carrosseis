@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T21:42:07+00:00",
+ "gerado_em": "2026-12-04T22:14:20+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 32,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwFdyviZ&_nc_oc=AdqcNLAIkr7xBbOvlCfB2HzF3zYU4BEfBh2O7qU1gbao9KuKO0BsgiyLd5i0RGPXPvw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=eY3P02AQs2eyPJRUHuCuyA&oh=00_AQX3XR7faFbcHi-o9uwzKouOJFOdguPEvZL1AV7u1vD1Vw&oe=6B17D09E",
+  "media_count": 33,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwFO-5A6&_nc_oc=AdpcHjip8OL2ezdJDCGZmqWP2qxRijg8Xti3l0dpyDcCGCU5HN0vZSY7Mqo68zWmjOU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=pfrQGbhdJC6ViQVRYBahJg&oh=00_AQWuijEJGyE2dbSPbGggVFgwiPIQS-mU4CfwJLD-4wrhKg&oe=6B19221E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -73,10 +73,21 @@
   "18402431560166066": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18654082654052049": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-04",
+   "quando": "04/12/2026 19:14",
+   "status": "ok",
+   "mensagem": "Coragem de pedir ajuda (publicado pelo Claude às 19:14; o agendamento do GitHub não disparou às 18:40)",
+   "link": "https://www.instagram.com/p/DgiwHz5DfMT/"
+  },
   {
    "data": "2026-12-03",
    "quando": "03/12/2026 18:41",
@@ -209,16 +220,6 @@
  ],
  "fila": [
   {
-   "tema": "Coragem de pedir ajuda",
-   "personagens": [
-    "Shinji",
-    "Tanjiro",
-    "Gon",
-    "Mikasa",
-    "Shoyo"
-   ]
-  },
-  {
    "tema": "Quando você se sente insuficiente",
    "personagens": [
     "Mob",
@@ -230,6 +231,35 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-12-04",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-04/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-04/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-04/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-04/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-04/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-04/slide_06.jpg"
+   ],
+   "legenda": "Por que é tão difícil dizer \"me ajuda\"? 🫂\n\nMuita gente cresceu ouvindo que precisar dos outros é fraqueza. Aí a gente aprende a resolver tudo sozinho, a responder \"tô bem\" no automático e a só falar quando já está transbordando.\n\nSó que a cabeça não foi feita para carregar tudo calada. Guardar um problema não faz ele sumir: ele fica pesando no sono, na paciência e no jeito como você trata quem está perto. Dividir não resolve tudo de uma vez, mas tira um pouco do peso das suas costas.\n\nE pedir ajuda não precisa ser um discurso. Às vezes é só uma mensagem curta para a pessoa certa. Nem todo mundo vai saber acolher, e tudo bem: tentar de novo com outra pessoa também é coragem.\n\nMe conta: pra quem você mandaria essa mensagem hoje?\n\nSe estiver muito pesado, o CVV atende no 188, de graça, 24 horas.\n\n📌 Salva para lembrar disso quando precisar.\n👉 Siga @darkgoodvibes para mais reflexões com anime.\n\n#saudemental #pedirajuda #onepiece #nami #luffy #evangelion #haikyuu #animebrasil #reflexao #autocuidado #animes",
+   "tema": "Coragem de pedir ajuda",
+   "publicado": {
+    "id": "18654082654052049",
+    "permalink": "https://www.instagram.com/p/DgiwHz5DfMT/",
+    "timestamp": "2026-12-04T22:14:08+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Nami",
+    "Shinji",
+    "Luffy",
+    "Hinata"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
+  },
   {
    "pasta": "2026-12-03",
    "slides": [
