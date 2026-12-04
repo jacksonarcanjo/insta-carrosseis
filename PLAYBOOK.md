@@ -21,6 +21,11 @@ Depois de recortar, confira em quais lados o recorte encosta na borda da imagem 
 Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo com cabeça completa).
 
 
+
+## BIBLIOTECA DE REFERÊNCIAS (04/12)
+- Além do board do dono (31 pins), há `refs/recomendados/` com ~50 recomendações do Pinterest baseadas nesse board (miniaturas + `indice.json` com o estilo de cada uma).
+- A cada post: escolher 1 ou 2 referências que ainda não foram usadas (anotar em `spec.json` → `"refs": [...]`) e REMIXAR com o tema, nunca copiar. Para atualizar a biblioteca: BoardContentRecommendationResource do board 631770722667890933.
+
 ## PROIBIDO (dono, 03/12)
 - Nada de imagem "colada como fotografia" (moldura/borda branca, polaroid, foto inclinada com sombra).
 - Nada de retângulos/caixas de cor atrás do texto ou da imagem.
