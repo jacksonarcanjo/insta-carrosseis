@@ -25,6 +25,7 @@ Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo
 
 ## ROBÔ DE PUBLICAÇÃO NO GITHUB (04/12)
 - `.github/workflows/publicar.yml` roda todo dia às 18:40 (Brasília) e executa `tools/daily.py`: publica `posts/<hoje>/` se houver slides + legenda, sem `"segurar": true` e sem `published.json`; atualiza history.json, runs.json e o painel e faz commit. Usa o segredo do repositório `META_TOKEN`.
+- Em 04/12 o agendamento do GitHub não disparou (comum no primeiro dia ou com o GitHub sobrecarregado); por isso há uma 2ª tentativa às 18:55. Antes de publicar como reserva, conferir que não há execução do robô na fila/rodando (`gh api 'repos/jacksonarcanjo/insta-carrosseis/actions/runs?per_page=5'`).
 - O Claude roda às 19:10: faz `git pull`; se hoje já tem `published.json`, só confere. Se o robô falhou (sem segredo, erro de API), publica como reserva. Depois prepara o rascunho de AMANHÃ e envia ao dono.
 - Para publicar manualmente pelo GitHub: aba Actions → "Publicar post do dia" → Run workflow.
 - Segredo META_TOKEN configurado pelo dono em 04/12 e testado (ok). Para só testar o token sem publicar: Run workflow com "testar" marcado, ou `gh api -X POST repos/jacksonarcanjo/insta-carrosseis/actions/workflows/publicar.yml/dispatches -f ref=main -F "inputs[testar]=true"`. Localmente: `python3 tools/checktoken.py`.
