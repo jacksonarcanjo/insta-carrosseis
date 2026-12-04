@@ -11,5 +11,6 @@
   "Shinji"
  ],
  "fonte_html": "assets/novo_estilo/ajuda.html",
- "fontes": "playfair condensada caixa-alta + poppins + caveat (post-it)"
+ "fontes": "playfair condensada caixa-alta + poppins + caveat (post-it)",
+ "segurar": true
 }
