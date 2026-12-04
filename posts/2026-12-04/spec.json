@@ -2,22 +2,23 @@
  "theme": "Coragem de pedir ajuda",
  "formato": "personagem",
  "estilo": "manual",
- "tema": "tela-cheia + interface de celular + caneta vermelha",
+ "tema": "palavra gigante borrada atrás do personagem, lima/roxo",
  "manual": true,
  "pronto": true,
  "personagens": [
   "Nami",
-  "Luffy",
   "Shinji",
-  "Hinata",
-  "Kageyama"
+  "Luffy",
+  "Hinata"
  ],
  "fonte_html": "assets/novo_estilo/ajuda.html",
- "fontes": "archivo black minúsculo + inter tight + permanent marker",
+ "fontes": "anton esticada borrada + luckiest guy (aspas) + permanent marker + poppins",
  "refs": [
-  "r023 (lista de conversas)",
-  "r132 (rabiscos vermelhos)",
-  "r014 (psicologia explicativa)"
- ],
- "segurar": true
+  "r025",
+  "r102",
+  "r074",
+  "r022",
+  "r119",
+  "r133"
+ ]
 }
