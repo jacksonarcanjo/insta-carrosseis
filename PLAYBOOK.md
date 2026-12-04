@@ -24,6 +24,7 @@ Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo
 ## PROIBIDO (dono, 03/12)
 - Nada de imagem "colada como fotografia" (moldura/borda branca, polaroid, foto inclinada com sombra).
 - Nada de retângulos/caixas de cor atrás do texto ou da imagem.
+- FORMATO QUERIDO PELO DONO (04/12): explicativo no estilo "pensamentos intrusivos" (30/11): cor única forte, personagem em xerox/meio-tom, janelinhas (erro, chat, notificação) que mostram o que passa na cabeça, faixa preta com a frase-chave, texto de psicologia ESPECÍFICO (nada genérico tipo "devagar também é viver"). Variar a cor e o tipo de janela a cada uso.
 - FONTES: VARIAR a cada post (dono, 04/12). Não repetir a mesma dupla de fontes em 2 posts seguidos. Duplas para alternar (anotar a usada no spec, campo "fontes"):
   1. Poppins 800 minúsculo apertado + Caveat rosa (usada em 03/12 e 04/12)
   2. Playfair Display itálico grande + Poppins 400 pequeno sublinhado (estilo Solidão)

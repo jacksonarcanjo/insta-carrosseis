@@ -2,16 +2,14 @@
  "theme": "Coragem de pedir ajuda",
  "formato": "personagem",
  "estilo": "manual",
- "tema": "fullbleed-sem-caixas",
+ "tema": "explicativo-janelas-azul (estilo pensamentos intrusivos)",
  "manual": true,
  "pronto": true,
  "personagens": [
   "Nami",
   "Luffy",
-  "Shinji",
-  "Hinata",
-  "Kageyama"
+  "Shinji"
  ],
  "fonte_html": "assets/novo_estilo/ajuda.html",
- "fontes": "playfair-italico+inter-tight+bebas/dm-mono (cinema/legenda)"
+ "fontes": "playfair condensada caixa-alta + poppins + caveat (post-it)"
 }
