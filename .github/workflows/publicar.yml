@@ -8,6 +8,10 @@ on:
       data:
         description: 'Data do post (AAAA-MM-DD). Vazio = hoje.'
         required: false
+      testar:
+        description: 'Só testar o token (não publica nada)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,16 +37,17 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: |
           if [ -z "$META_TOKEN" ]; then echo "Falta o segredo META_TOKEN no repositório."; exit 1; fi
+          if [ "${{ github.event.inputs.testar }}" = "true" ]; then python3 tools/checktoken.py; exit $?; fi
           python3 tools/daily.py ${{ github.event.inputs.data }}
 
       - name: Atualizar painel
-        if: always()
+        if: always() && github.event.inputs.testar != 'true'
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
         run: python3 tools/dashboard.py || python3 tools/dashboard.py --no-api
 
       - name: Salvar histórico
-        if: always()
+        if: always() && github.event.inputs.testar != 'true'
         run: |
           git config user.name "darkgoodvibes-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
