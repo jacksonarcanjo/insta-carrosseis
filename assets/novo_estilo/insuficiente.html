@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>ins</title>
+<style>
+@font-face{font-family:B;font-weight:400;src:url(bodoni-moda-latin-400-normal.woff2)}
+@font-face{font-family:B;font-weight:400;font-style:italic;src:url(bodoni-moda-latin-400-italic.woff2)}
+@font-face{font-family:B;font-weight:900;src:url(bodoni-moda-latin-900-normal.woff2)}
+@font-face{font-family:B;font-weight:900;font-style:italic;src:url(bodoni-moda-latin-900-italic.woff2)}
+@font-face{font-family:K;font-weight:400;src:url(kalam-latin-400-normal.woff2)}
+@font-face{font-family:K;font-weight:700;src:url(kalam-latin-700-normal.woff2)}
+@font-face{font-family:I;font-weight:400;src:url(instrument-sans-latin-400-normal.woff2)}
+@font-face{font-family:I;font-weight:700;src:url(instrument-sans-latin-700-normal.woff2)}
+@font-face{font-family:M;font-weight:400;src:url(space-mono-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(space-mono-latin-700-normal.woff2)}
+:root{--ink:#16130f;--red:#d22a2a;--paper:#ede6d6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#555;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--ink)}
+.a{position:absolute}
+/* papel: base + manchas + vinheta; cada slide ganha um vinco diferente */
+.paper{background:
+ radial-gradient(ellipse 90% 80% at 45% 40%,transparent 55%,rgba(90,60,20,.18)),
+ radial-gradient(circle at 80% 15%,rgba(160,120,60,.08),transparent 30%),
+ radial-gradient(circle at 15% 85%,rgba(160,120,60,.10),transparent 35%),
+ var(--paper)}
+.crease{inset:0;z-index:1;pointer-events:none}
+.ruled{background:
+ linear-gradient(90deg,transparent 118px,rgba(210,42,42,.35) 118px,rgba(210,42,42,.35) 121px,transparent 121px),
+ repeating-linear-gradient(180deg,transparent 0 57px,rgba(60,90,160,.16) 57px 59px),
+ radial-gradient(ellipse 90% 80% at 45% 40%,transparent 55%,rgba(90,60,20,.18)),
+ #efe9db}
+.grid{background:
+ repeating-linear-gradient(90deg,rgba(22,19,15,.06) 0 2px,transparent 2px 54px),
+ repeating-linear-gradient(180deg,rgba(22,19,15,.06) 0 2px,transparent 2px 54px),
+ radial-gradient(ellipse 90% 80% at 45% 40%,transparent 55%,rgba(90,60,20,.2)),
+ #ece4d2}
+.night{background:radial-gradient(ellipse 80% 70% at 40% 40%,#24201b,#0d0b09);color:#efe7d6}
+.tex{inset:0;z-index:30;pointer-events:none;mix-blend-mode:multiply;opacity:.5;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .38  0 0 0 0 .3  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.night .tex{mix-blend-mode:screen;opacity:.25}
+.hd{z-index:20;font:400 19px M;letter-spacing:.04em;top:48px}
+.it{font:italic 400 64px/1 B;letter-spacing:-.01em;z-index:12}
+.bk{font:900 160px/.88 B;letter-spacing:-.035em;white-space:nowrap;z-index:12}
+.kal{font:700 40px/1.05 K;color:var(--red);z-index:14}
+.body{font:400 29px/1.42 I;z-index:12}
+.body b{font-weight:700}
+.mono{font:700 20px M;letter-spacing:.12em;text-transform:uppercase;color:var(--red);z-index:12}
+.ch{z-index:6;filter:contrast(1.05)}
+.ink{position:absolute;inset:0;z-index:13;pointer-events:none;overflow:visible}
+.ink path,.ink ellipse{fill:none;stroke:var(--red);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;filter:url(#rough)}
+.strike{position:relative;display:inline-block}
+.strike:after{content:"";position:absolute;left:-4%;right:-4%;top:18%;bottom:10%;z-index:3;
+ background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'><path d='M4 70 L96 28 M3 48 L97 60 M6 30 L94 78 M5 86 L95 40' stroke='%23d22a2a' stroke-width='7' stroke-linecap='round' fill='none' vector-effect='non-scaling-stroke' style='stroke-width:14px'/></svg>") center/100% 100% no-repeat}
+.circ{position:relative;display:inline-block}
+.circ:after{content:"";position:absolute;left:-14px;right:-14px;top:-10px;bottom:-12px;
+ border:4px solid var(--red);border-radius:50%;transform:rotate(-3deg)}
+.und{background:linear-gradient(transparent 82%,rgba(210,42,42,.85) 82%,rgba(210,42,42,.85) 92%,transparent 92%)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="7"/></filter>
+<marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#d22a2a" stroke-width="2.2" stroke-linecap="round"/></marker></svg>
+
+<!-- 1 capa -->
+<section class="p paper" id="s1">
+ <div class="a crease" style="background:linear-gradient(97deg,transparent 61.6%,rgba(255,255,255,.5) 62%,rgba(80,60,30,.12) 62.4%,transparent 63.5%)"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">1/6</div>
+ <div class="a it" style="left:66px;top:132px">você se sente</div>
+ <div class="a bk fit" data-w="950" style="left:58px;top:212px"><span class="strike">in</span>suficiente?</div>
+ <img class="a ch" src="mob_x.png" style="left:418px;bottom:0;height:930px">
+ <div class="a kal" style="left:96px;top:560px;transform:rotate(-6deg)">atrasado</div>
+ <div class="a kal" style="left:64px;top:800px;transform:rotate(3deg)">comum<br>demais</div>
+ <div class="a kal" style="left:760px;top:540px;transform:rotate(5deg)">sem graça</div>
+ <div class="a kal" style="left:726px;top:760px;width:300px;transform:rotate(-4deg)">não faz nada direito</div>
+ <svg class="ink" viewBox="0 0 1080 1350">
+  <path d="M290 590 C350 590 400 610 452 650" marker-end="url(#ah)"/>
+  <path d="M245 850 C320 860 380 860 438 830" marker-end="url(#ah)"/>
+  <path d="M770 600 C720 620 680 630 632 620" marker-end="url(#ah)"/>
+  <path d="M740 860 C700 900 670 930 640 950" marker-end="url(#ah)"/>
+ </svg>
+ <div class="a body" style="left:66px;top:1100px;width:330px;font-size:30px">o que essa voz diz sobre você, <b>e por que ela mente.</b></div>
+ <div class="a hd" style="right:60px;top:auto;bottom:52px">arrasta →</div>
+ <div class="a tex"></div>
+</section>
+
+<!-- 2 bastidores x palco -->
+<section class="p paper" id="s2">
+ <div class="a crease" style="background:linear-gradient(-14deg,transparent 47.6%,rgba(255,255,255,.45) 48%,rgba(80,60,30,.12) 48.4%,transparent 49.4%)"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">2/6</div>
+ <div class="a mono" style="left:66px;top:124px">de onde vem isso</div>
+ <div class="a it" style="left:66px;top:178px;font-size:56px">você compara seus</div>
+ <div class="a bk fit" data-w="760" style="left:58px;top:244px">bastidores</div>
+ <div class="a it" style="left:66px;top:400px;font-size:56px">com o</div>
+ <div class="a bk" style="left:58px;top:456px;font-size:150px">palco</div>
+ <div class="a kal" style="left:500px;top:478px;font-size:46px;transform:rotate(-5deg)">dos outros.</div>
+ <img class="a ch" src="asta_x.png" style="right:26px;bottom:0;height:860px">
+ <div class="a body" style="left:66px;top:660px;width:590px">Em 1954, o psicólogo Leon Festinger mostrou que a gente mede o próprio valor <b>se comparando com quem está por perto.</b></div>
+ <div class="a body" style="left:66px;top:852px;width:590px">Só que hoje "por perto" é o feed inteiro. Seu cansaço, suas dúvidas e o dia improdutivo contra o <span class="und">resultado editado</span> de centenas de pessoas.</div>
+ <div class="a kal" style="left:66px;top:1124px;width:470px;font-size:38px;transform:rotate(-2deg)">o Asta nasceu sem magia. ninguém compara isso. ele treinou mesmo assim.</div>
+ <svg class="ink" viewBox="0 0 1080 1350"><path d="M545 1180 C620 1190 680 1170 735 1120" marker-end="url(#ah)"/></svg>
+ <div class="a tex"></div>
+</section>
+
+<!-- 3 nota (noite) -->
+<section class="p night" id="s3">
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">3/6</div>
+ <div class="a it" style="left:66px;top:134px">você não é</div>
+ <div class="a bk" style="left:56px;top:212px;font-size:210px;color:#efe7d6">a sua</div>
+ <div class="a bk" style="left:56px;top:400px;font-size:210px;color:#efe7d6">nota<span style="color:var(--red)">.</span></div>
+ <img class="a ch" src="tanjiro_x.png" style="right:20px;bottom:0;height:880px;opacity:.92">
+ <div class="a kal" style="left:66px;top:640px;font-size:54px;transform:rotate(-3deg)">dia ruim ≠ pessoa ruim</div>
+ <div class="a body" style="left:66px;top:770px;width:560px;color:#e9e1cf">Pesquisas sobre <b>autoestima condicional</b> (Crocker &amp; Wolfe, 2001) mostram: quando seu valor depende do desempenho (nota, likes, produtividade), cada tropeço vira um julgamento sobre <b>quem você é</b>.</div>
+ <div class="a body" style="left:66px;top:1040px;width:540px;color:#e9e1cf">A autoestima passa a subir e descer junto com o resultado do dia. E aí nunca é o bastante.</div>
+ <div class="a mono" style="left:66px;top:1250px;color:#efe7d6;opacity:.6;font-weight:400;letter-spacing:.06em">o tanjiro perdeu muita luta antes de ficar forte</div>
+ <div class="a tex"></div>
+</section>
+
+<!-- 4 comum ≠ menos (caderno) -->
+<section class="p ruled" id="s4">
+ <div class="a hd" style="left:150px">@darkgoodvibes</div><div class="a hd" style="right:60px">4/6</div>
+ <div class="a bk" style="left:150px;top:128px;font-size:200px">comum</div>
+ <div class="a kal" style="left:160px;top:338px;font-size:46px;transform:rotate(-3deg)">não é o mesmo que</div>
+ <div class="a it" style="left:150px;top:400px;font-size:190px;line-height:.9">menos.</div>
+ <img class="a ch" src="mobsit_x.png" style="right:0;bottom:0;width:560px">
+ <div class="a body" style="left:150px;top:640px;width:420px">Seu cérebro tem <b>viés de negatividade</b>: um erro pesa mais que vários acertos (Baumeister, 2001).</div>
+ <div class="a body" style="left:150px;top:850px;width:400px">Por isso a sensação de ser insuficiente parece um fato. Ela não é mais verdadeira. <b>É só <span class="circ">mais barulhenta</span>.</b></div>
+ <div class="a kal" style="left:150px;top:1110px;width:420px;font-size:36px;transform:rotate(-2deg)">o Mob se achava "normal demais". o melhor dele nunca foi o poder.</div>
+ <svg class="ink" viewBox="0 0 1080 1350"><path d="M560 1170 C610 1160 640 1130 662 1090" marker-end="url(#ah)"/></svg>
+ <div class="a tex"></div>
+</section>
+
+<!-- 5 troque a pergunta (quadriculado) -->
+<section class="p grid" id="s5">
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">5/6</div>
+ <div class="a mono" style="left:66px;top:124px">em vez de perguntar</div>
+ <div class="a it" style="left:66px;top:168px;font-size:66px"><span style="text-decoration:line-through;text-decoration-color:#d22a2a;text-decoration-thickness:6px">"sou bom o bastante?"</span></div>
+ <div class="a kal" style="left:70px;top:258px;font-size:50px;transform:rotate(-3deg)">pergunte:</div>
+ <img class="a ch" src="violet_x.png" style="right:34px;bottom:0;height:900px">
+ <div class="a kal" style="left:62px;top:356px;font-size:64px">1</div>
+ <div class="a" style="left:120px;top:362px;width:540px;z-index:12"><div class="bk" style="font-size:50px;white-space:normal;line-height:1">comparado a quem?</div><div class="body" style="position:static;margin-top:10px;font-size:27px">Se a resposta é alguém do feed, a régua tá errada.</div></div>
+ <div class="a kal" style="left:62px;top:556px;font-size:64px">2</div>
+ <div class="a" style="left:120px;top:562px;width:540px;z-index:12"><div class="bk" style="font-size:50px;white-space:normal;line-height:1">o que eu faço hoje que não fazia há um ano?</div><div class="body" style="position:static;margin-top:10px;font-size:27px">Progresso lento ainda é progresso.</div></div>
+ <div class="a kal" style="left:62px;top:806px;font-size:64px">3</div>
+ <div class="a" style="left:120px;top:812px;width:540px;z-index:12"><div class="bk" style="font-size:50px;white-space:normal;line-height:1">eu falaria isso pra um amigo?</div><div class="body" style="position:static;margin-top:10px;font-size:27px">Autocompaixão não é moleza: quem se trata com gentileza volta a tentar mais rápido (Kristin Neff).</div></div>
+ <div class="a kal" style="left:66px;top:1150px;width:540px;font-size:36px;transform:rotate(-2deg)">a Violet não sabia nem o que era "eu te amo". aprendeu uma carta de cada vez.</div>
+ <svg class="ink" viewBox="0 0 1080 1350"><path d="M600 1215 C650 1215 690 1190 712 1150" marker-end="url(#ah)"/></svg>
+ <div class="a tex"></div>
+</section>
+
+<!-- 6 fechamento (Mob em cores) -->
+<section class="p paper" id="s6">
+ <div class="a crease" style="background:linear-gradient(8deg,transparent 33.6%,rgba(255,255,255,.45) 34%,rgba(80,60,30,.12) 34.4%,transparent 35.4%)"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">6/6</div>
+ <div class="a it" style="left:66px;top:132px;font-size:72px">você já é</div>
+ <div class="a bk fit" data-w="940" style="left:58px;top:214px">suficiente.</div>
+ <svg class="ink" viewBox="0 0 1080 1350"><path d="M70 418 C300 404 640 410 1000 396 M120 436 C380 428 650 432 900 424"/>
+  <path d="M470 560 C420 560 380 590 350 640" marker-end="url(#ah)"/></svg>
+ <img class="a ch" src="mob_c.png" style="left:96px;bottom:0;height:880px">
+ <div class="a kal" style="left:480px;top:520px;font-size:42px;transform:rotate(-4deg)">agora em cores.</div>
+ <div class="a it" style="left:420px;top:640px;width:600px;font-size:46px;line-height:1.12">Suficiente não é um nível que você alcança. É de onde você parte.</div>
+ <div class="a bk" style="left:420px;top:880px;width:600px;font-size:44px;white-space:normal;line-height:1.05">qual frase sobre você você precisa parar de repetir?</div>
+ <div class="a kal" style="left:420px;top:1020px;font-size:36px;transform:rotate(-2deg)">me conta nos comentários ↓</div>
+ <div class="a mono" style="right:60px;bottom:56px;color:var(--ink);font-weight:400;letter-spacing:.05em;text-transform:none;text-align:right;font-size:21px;line-height:1.5">salva pra reler no dia ruim<br>siga @darkgoodvibes</div>
+ <div class="a tex"></div>
+</section>
+<script>
+document.fonts.ready.then(()=>{document.querySelectorAll('.fit').forEach(e=>{const w=+e.dataset.w;let f=300;e.style.fontSize=f+'px';while(e.scrollWidth>w&&f>40){f-=2;e.style.fontSize=f+'px'}});document.body.dataset.ready=1});
+</script>
+</body></html>

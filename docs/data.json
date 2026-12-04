@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T22:14:20+00:00",
+ "gerado_em": "2026-12-04T22:19:39+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 33,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwFO-5A6&_nc_oc=AdpcHjip8OL2ezdJDCGZmqWP2qxRijg8Xti3l0dpyDcCGCU5HN0vZSY7Mqo68zWmjOU&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=pfrQGbhdJC6ViQVRYBahJg&oh=00_AQWuijEJGyE2dbSPbGggVFgwiPIQS-mU4CfwJLD-4wrhKg&oe=6B19221E",
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwEGzoKF&_nc_oc=AdorV83jvmol_6QYKR2n1t0jyaX6OYzkLebIeUHjsafktA8q_PMow6oi0KGc8a_I6PY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=iQ6t4YLLXSGMRzaCG6Sxxw&oh=00_AQXVI1Cvff-WVGSwWAuhuO_Spr8rG2EekoV5swBGxDFq4g&oe=6B19221E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -81,6 +81,12 @@
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-05",
+   "quando": "04/12/2026 (rascunho)",
+   "status": "rascunho",
+   "mensagem": "Quando você se sente insuficiente (Mob, Asta, Tanjiro, Violet), aguardando o dono"
+  },
   {
    "data": "2026-12-04",
    "quando": "04/12/2026 19:14",
@@ -218,19 +224,22 @@
    "link": "https://www.instagram.com/p/Df3kI8Doa1D/"
   }
  ],
- "fila": [
-  {
-   "tema": "Quando você se sente insuficiente",
-   "personagens": [
-    "Mob",
-    "Violet Evergarden",
-    "Tanjiro",
-    "Asta",
-    "Kousei"
-   ]
-  }
- ],
+ "fila": [],
  "posts": [
+  {
+   "pasta": "2026-12-05",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-05/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-05/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-05/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-05/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-05/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-05/slide_06.jpg"
+   ],
+   "legenda": "Tem dia que nada do que você faz parece suficiente. Você entrega, mas só pensa no que faltou. Descansa, mas sente culpa. Vê alguém da sua idade \"lá na frente\" e se sente atrasado na própria vida.\n\nEssa sensação costuma vir de uma conta injusta: você se avalia pelo seu pior momento e avalia os outros pelo melhor deles. E como o cérebro dá mais peso pro que deu errado, a conta sempre fecha contra você.\n\nMas vale ser honesto: sentir que dá pra melhorar não é o problema. O problema é quando isso vira prova de que você vale menos. Querer crescer e já se considerar suficiente podem andar juntos.\n\nTeste hoje: quando a voz disser \"você é insuficiente\", pergunte \"insuficiente pra quem?\". Muitas vezes a resposta é alguém que você nem conhece.\n\nQual área da sua vida mais te faz sentir atrasado? 👇\n\nSalva pra reler quando bater essa sensação.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#saudemental #autoestima #autocompaixao #psicologia #anime #mobpsycho100 #blackclover #demonslayer #violetevergarden #reflexao #otaku",
+   "tema": "Quando você se sente insuficiente",
+   "publicado": null
+  },
   {
    "pasta": "2026-12-04",
    "slides": [

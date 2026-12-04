@@ -1,15 +1,4 @@
 {
  "_como_usar": "Fila dos proximos posts. O robo usa o primeiro item a cada dia, remove-o da fila e completa a fila ate 7 itens. Voce pode editar pelo GitHub (trocar a ordem, temas ou personagens).",
- "fila": [
-  {
-   "tema": "Quando você se sente insuficiente",
-   "personagens": [
-    "Mob",
-    "Violet Evergarden",
-    "Tanjiro",
-    "Asta",
-    "Kousei"
-   ]
-  }
- ]
+ "fila": []
 }
