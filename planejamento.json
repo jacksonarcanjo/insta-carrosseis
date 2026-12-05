@@ -1,4 +1,76 @@
 {
  "_como_usar": "Fila dos proximos posts. O robo usa o primeiro item a cada dia, remove-o da fila e completa a fila ate 7 itens. Voce pode editar pelo GitHub (trocar a ordem, temas ou personagens).",
- "fila": []
+ "fila": [
+  {
+   "tema": "A culpa de descansar",
+   "personagens": [
+    "Nanami",
+    "Shikamaru",
+    "Bocchi",
+    "Gintoki",
+    "Kaguya"
+   ]
+  },
+  {
+   "tema": "Quando você sente falta de quem você era",
+   "personagens": [
+    "Thorfinn",
+    "Guts",
+    "Sasuke",
+    "Kaneki",
+    "Vegeta"
+   ]
+  },
+  {
+   "tema": "Ansiedade antes de dormir",
+   "personagens": [
+    "Bocchi",
+    "Shinji",
+    "Kousei",
+    "Mitsuha",
+    "Rem"
+   ]
+  },
+  {
+   "tema": "Aprender a dizer não",
+   "personagens": [
+    "Killua",
+    "Mikasa",
+    "Zoro",
+    "Megumi",
+    "Yor"
+   ]
+  },
+  {
+   "tema": "Amizades que esfriaram",
+   "personagens": [
+    "Naruto",
+    "Gon",
+    "Mitsuri",
+    "Kurapika",
+    "Taki"
+   ]
+  },
+  {
+   "tema": "Recomeçar do zero",
+   "personagens": [
+    "Subaru",
+    "Rudeus",
+    "Thorfinn",
+    "Vash",
+    "Hachiman"
+   ]
+  },
+  {
+   "tema": "Graça: quando você não merece e mesmo assim é amado",
+   "nota": "cai num domingo (13/12): tema cristão",
+   "personagens": [
+    "Thorfinn",
+    "Vash",
+    "Kaguya",
+    "Shoko",
+    "Violet Evergarden"
+   ]
+  }
+ ]
 }
