@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T22:11:44+00:00",
+ "gerado_em": "2026-12-05T22:16:52+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 34,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwHNzdCR&_nc_oc=AdrD41xVgfqxLd2PCwF5A0hh3X0STvlM9TQOV3-sy_2jld-hHC-s7Gkqba77lf4uQS0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=OZPE1buTPyrGVujyDNHsAA&oh=00_AQXr8Id1jqtom97b6bzLRkLNuBWl9NMdoCQapeiQ8zWedA&oe=6B1A739E",
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwFgc8ea&_nc_oc=AdrpDsdi8Nlit0E5xdRw-DfosZT1uc32XCbGRV2Kk4aBXFXiVqiUDY2LB-WBUpsp_EE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=XS3A3I8w6Q2eJ8R-crx3nQ&oh=00_AQXB1o-seDjGR3uY3MoK0MOGWSHyH4k_xeC1Eldley93FA&oe=6B1A739E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -85,6 +85,12 @@
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-06",
+   "quando": "05/12/2026 (rascunho)",
+   "status": "rascunho",
+   "mensagem": "Ele continua chamando (domingo cristão, A Voz do Silêncio), aguardando o dono"
+  },
   {
    "data": "2026-12-05",
    "quando": "05/12/2026 19:11",
@@ -237,6 +243,20 @@
  ],
  "fila": [],
  "posts": [
+  {
+   "pasta": "2026-12-06",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-06/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-06/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-06/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-06/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-06/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-06/slide_06.jpg"
+   ],
+   "legenda": "Tem dias em que a gente vê Deus chamando e deixa tocar 💭\n\nNa psicologia, a gente sabe que a vergonha faz isso: ela convence você de que precisa se consertar antes de aparecer. Então a oração fica pra quando você estiver melhor, mais forte, menos bagunçado. Talvez você esteja nesse lugar agora. Talvez faça tempo que você só deixa tocar.\n\nO Shoya, de A Voz do Silêncio, passou anos tapando os ouvidos porque achava que não merecia ser ouvido. E o convite de Jesus é justamente pra esse cansaço: \"Vinde a mim, todos os que estais cansados e oprimidos, e eu vos aliviarei.\" (Mateus 11:28) ✝️\n\nIsso não significa que tudo se resolve numa oração. Significa que você não precisa chegar arrumado pra ser recebido ❤️\n\nSe você atendesse hoje, qual seria sua primeira frase? Me conta 👇\n\nQuem espera estar pronto nunca atende; quem atende descobre que nunca precisou estar pronto.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#jesus #fé #deus #cristão #avozdosilencio #koenokatachi #anime #oracao #animecristao #reflexao",
+   "tema": "Ele continua chamando",
+   "publicado": null
+  },
   {
    "pasta": "2026-12-05",
    "slides": [

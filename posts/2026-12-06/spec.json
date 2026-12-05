@@ -1,0 +1,20 @@
+{
+ "theme": "Ele continua chamando",
+ "formato": "personagem",
+ "manual": true,
+ "domingo_cristao": true,
+ "tema": "interface de celular como metáfora (chamada recebida, tela bloqueada, mensagem de voz, digitando, chamada em andamento) sobre cenas em tela cheia, sem caixas",
+ "fontes": "outfit 100/200/500 + cormorant garamond itálico + manrope",
+ "refs": [
+  "r066",
+  "r023",
+  "r028"
+ ],
+ "versiculos": [
+  "Mateus 11:28 (ARC)",
+  "Apocalipse 3:20 (ARC)"
+ ],
+ "personagens": [
+  "Shoya Ishida (A Voz do Silêncio)"
+ ]
+}

@@ -147,5 +147,11 @@
   "status": "ok",
   "mensagem": "Quando você se sente insuficiente (publicado pelo Claude às 19:11; o token do GitHub tinha vencido)",
   "link": "https://www.instagram.com/p/DglUn-6Dsdg/"
+ },
+ {
+  "data": "2026-12-06",
+  "quando": "05/12/2026 (rascunho)",
+  "status": "rascunho",
+  "mensagem": "Ele continua chamando (domingo cristão, A Voz do Silêncio), aguardando o dono"
  }
 ]
