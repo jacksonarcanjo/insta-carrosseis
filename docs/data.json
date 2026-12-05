@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T03:02:20+00:00",
+ "gerado_em": "2026-12-05T22:11:44+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 33,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=jCQ95H9Vp7wQ7kNvwEGzoKF&_nc_oc=AdorV83jvmol_6QYKR2n1t0jyaX6OYzkLebIeUHjsafktA8q_PMow6oi0KGc8a_I6PY&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=iQ6t4YLLXSGMRzaCG6Sxxw&oh=00_AQXVI1Cvff-WVGSwWAuhuO_Spr8rG2EekoV5swBGxDFq4g&oe=6B19221E",
+  "media_count": 34,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwHNzdCR&_nc_oc=AdrD41xVgfqxLd2PCwF5A0hh3X0STvlM9TQOV3-sy_2jld-hHC-s7Gkqba77lf4uQS0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=OZPE1buTPyrGVujyDNHsAA&oh=00_AQXr8Id1jqtom97b6bzLRkLNuBWl9NMdoCQapeiQ8zWedA&oe=6B1A739E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -75,17 +75,28 @@
    "comentarios": 0
   },
   "18654082654052049": {
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  "18107935382375687": {
    "curtidas": 0,
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-05",
+   "quando": "05/12/2026 19:11",
+   "status": "ok",
+   "mensagem": "Quando você se sente insuficiente (publicado pelo Claude às 19:11; o token do GitHub tinha vencido)",
+   "link": "https://www.instagram.com/p/DglUn-6Dsdg/"
+  },
   {
    "data": "2026-12-05",
    "quando": "05/12/2026 00:02",
    "status": "erro",
-   "mensagem": "Robô do GitHub: falha ao publicar \"Quando você se sente insuficiente\": ERRO API GET 17841467782877912: 401 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 04-Dec-26 12:00:00 PST. The current time is Friday, 04-Dec-26 19:02:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AGjP7wOVeLrQFHFcYUZZSTX\"}}"
+   "mensagem": "Robô do GitHub (execução atrasada, rodou 00:02): token do segredo META_TOKEN vencido em 04/12 17:00. Nada foi publicado."
   },
   {
    "data": "2026-12-04",
@@ -238,7 +249,22 @@
    ],
    "legenda": "Tem dia que nada do que você faz parece suficiente. Você entrega, mas só pensa no que faltou. Descansa, mas sente culpa. Vê alguém da sua idade \"lá na frente\" e se sente atrasado na própria vida.\n\nEssa sensação costuma vir de uma conta injusta: você se avalia pelo seu pior momento e avalia os outros pelo melhor deles. E como o cérebro dá mais peso pro que deu errado, a conta sempre fecha contra você.\n\nMas vale ser honesto: sentir que dá pra melhorar não é o problema. O problema é quando isso vira prova de que você vale menos. Querer crescer e já se considerar suficiente podem andar juntos.\n\nTeste hoje: quando a voz disser \"você é insuficiente\", pergunte \"insuficiente pra quem?\". Muitas vezes a resposta é alguém que você nem conhece.\n\nQual área da sua vida mais te faz sentir atrasado? 👇\n\nSalva pra reler quando bater essa sensação.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#saudemental #autoestima #autocompaixao #psicologia #anime #mobpsycho100 #blackclover #demonslayer #violetevergarden #reflexao #otaku",
    "tema": "Quando você se sente insuficiente",
-   "publicado": null
+   "publicado": {
+    "id": "18107935382375687",
+    "permalink": "https://www.instagram.com/p/DglUn-6Dsdg/",
+    "timestamp": "2026-12-05T22:11:29+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Mob",
+    "Asta",
+    "Tanjiro",
+    "Violet Evergarden"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-04",
@@ -265,7 +291,7 @@
     "Hinata"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
   },

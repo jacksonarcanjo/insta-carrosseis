@@ -139,6 +139,13 @@
   "data": "2026-12-05",
   "quando": "05/12/2026 00:02",
   "status": "erro",
-  "mensagem": "Robô do GitHub: falha ao publicar \"Quando você se sente insuficiente\": ERRO API GET 17841467782877912: 401 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 04-Dec-26 12:00:00 PST. The current time is Friday, 04-Dec-26 19:02:20 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AGjP7wOVeLrQFHFcYUZZSTX\"}}"
+  "mensagem": "Robô do GitHub (execução atrasada, rodou 00:02): token do segredo META_TOKEN vencido em 04/12 17:00. Nada foi publicado."
+ },
+ {
+  "data": "2026-12-05",
+  "quando": "05/12/2026 19:11",
+  "status": "ok",
+  "mensagem": "Quando você se sente insuficiente (publicado pelo Claude às 19:11; o token do GitHub tinha vencido)",
+  "link": "https://www.instagram.com/p/DglUn-6Dsdg/"
  }
 ]

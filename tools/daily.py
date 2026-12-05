@@ -41,6 +41,11 @@ def log_run(day, status, msg, link=None):
 def main():
     day = sys.argv[1] if len(sys.argv) > 1 else dt.datetime.now(BRT).strftime('%Y-%m-%d')
     d = os.path.join(ROOT, 'posts', day)
+    now = dt.datetime.now(BRT)
+    if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' and not (18 <= now.hour <= 22):
+        # O GitHub as vezes atrasa o agendamento em horas; nunca publicar fora do horario
+        # (em 04/12 a execucao das 18:40 so rodou 00:02 e tentou postar o rascunho do dia seguinte).
+        print('fora do horario, nada feito:', now.strftime('%H:%M')); return 0
     spec = load(f'posts/{day}/spec.json', {})
     theme = spec.get('theme', day)
     if not glob.glob(f'{d}/slide_*.jpg') or not os.path.exists(f'{d}/caption.txt'):
