@@ -3,12 +3,14 @@
  "formato": "personagem",
  "manual": true,
  "domingo_cristao": true,
- "tema": "colagem pop azul-cobalto/amarelo/rosa: estouro espinhoso (ansiedade) na capa vira sol redondo (paz) no fim; recortes grandes; pensamentos manuscritos em volta da personagem; cena da chuva em tela cheia",
+ "tema": "colagem em papel amassado (cobalto/amarelo/rosa): estouro de papel rasgado vira sol; título com palavra passando por trás da personagem; grades desenhadas sobre PRESO; nuvens de pensamento desenhadas; pano xadrez ondulado; margaridas e brilhos",
  "fontes": "dela gothic one + bricolage grotesque + gloria hallelujah",
  "refs": [
   "r144",
-  "r035",
-  "r124"
+  "r080",
+  "r088",
+  "r054",
+  "r012"
  ],
  "versiculos": [
   "Filipenses 4:6 (ARA)",
@@ -18,5 +20,5 @@
   "Bocchi (Hitori Gotoh)",
   "Totoro"
  ],
- "nota": "versão anterior (interface de celular / A Voz do Silêncio) reprovada pelo dono em 06/12"
+ "nota": "v1 (interface de celular) reprovada; v2 (fundo chapado + recorte + texto) achada sem graça; v3 = esta, com camadas e textura (06/12)"
 }
