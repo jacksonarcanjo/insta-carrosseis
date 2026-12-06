@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-06T06:58:23+00:00",
+ "gerado_em": "2026-12-06T22:11:27+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 28,
-  "media_count": 34,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwGbK2G8&_nc_oc=AdpqqnTMVnWjDPu6N-pavCr8S-eB78aCx_NCGc-rUxTY1oaeWCThfAMjUdskhhq_tpw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=3E1MUofSe4c2reUSVX1A3g&oh=00_AQXRlefaKOJ0P3Yk01hY3-fk9P_5VN-EurFBYQRfTd5Inw&oe=6B1AE41E",
+  "media_count": 35,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwHNzdCR&_nc_oc=AdrD41xVgfqxLd2PCwF5A0hh3X0STvlM9TQOV3-sy_2jld-hHC-s7Gkqba77lf4uQS0&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=kdX16GGahlTrj0FpqdDMWQ&oh=00_AQUULS0ctmkTvIzrQ2Kwc5z9Wpekr8elqMLtipBgvqvIfw&oe=6B1BC51E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -81,15 +81,20 @@
   "18107935382375687": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18472764868137848": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
    "data": "2026-12-06",
-   "quando": "05/12/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "A paz que não faz sentido (domingo cristão, Bocchi e Totoro), refeito; aguardando o dono"
+   "quando": "06/12/2026 19:11",
+   "status": "ok",
+   "mensagem": "A paz que não faz sentido (publicado pelo Claude às 19:11; o agendamento do GitHub não disparou)",
+   "link": "https://www.instagram.com/p/Dgn5ZopDBzw/"
   },
   {
    "data": "2026-12-05",
@@ -327,7 +332,20 @@
    ],
    "legenda": "Tem noite em que a cabeça não desliga, e cada \"e se\" parece uma certeza 💭\n\nNa psicologia, a gente sabe que a ansiedade é o cérebro tentando te proteger de algo que ainda não aconteceu. Ele ensaia o pior tantas vezes que o corpo sente como se fosse real. Talvez você conheça bem esse cansaço. Talvez esteja nele agora.\n\nPaulo escreveu \"Não andeis ansiosos de coisa alguma\" de dentro de uma prisão (Filipenses 4:6). Não era alguém sem motivos. Era alguém que aprendeu onde colocar o peso ✝️\n\nIsso não significa que sentir ansiedade é falta de fé. Significa que você não precisa carregar sozinho o que pode entregar em oração. E se ela estiver tomando seus dias, procurar ajuda profissional também é cuidado ❤️\n\nQual \"e se\" você vai entregar hoje? Me conta 👇\n\nA preocupação promete controle e entrega cansaço; a entrega parece perder o controle e devolve a paz.\n\nSiga @darkgoodvibes para continuar encontrando nos animes reflexões sobre a sua própria história.\n\n#jesus #fé #deus #cristão #ansiedade #bocchitherock #totoro #anime #oracao #animecristao",
    "tema": "A paz que não faz sentido",
-   "publicado": null
+   "publicado": {
+    "id": "18472764868137848",
+    "permalink": "https://www.instagram.com/p/Dgn5ZopDBzw/",
+    "timestamp": "2026-12-06T22:11:18+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Bocchi (Hitori Gotoh)",
+    "Totoro"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-05",
