@@ -1,21 +1,22 @@
 {
- "theme": "Ele continua chamando",
+ "theme": "A paz que não faz sentido",
  "formato": "personagem",
  "manual": true,
  "domingo_cristao": true,
- "tema": "interface de celular como metáfora (chamada recebida, tela bloqueada, mensagem de voz, digitando, chamada em andamento) sobre cenas em tela cheia, sem caixas",
- "fontes": "outfit 100/200/500 + cormorant garamond itálico + manrope",
+ "tema": "colagem pop azul-cobalto/amarelo/rosa: estouro espinhoso (ansiedade) na capa vira sol redondo (paz) no fim; recortes grandes; pensamentos manuscritos em volta da personagem; cena da chuva em tela cheia",
+ "fontes": "dela gothic one + bricolage grotesque + gloria hallelujah",
  "refs": [
-  "r066",
-  "r023",
-  "r028"
+  "r144",
+  "r035",
+  "r124"
  ],
  "versiculos": [
-  "Mateus 11:28 (ARC)",
-  "Apocalipse 3:20 (ARC)"
+  "Filipenses 4:6 (ARA)",
+  "Filipenses 4:7 (ARA)"
  ],
  "personagens": [
-  "Shoya Ishida (A Voz do Silêncio)"
+  "Bocchi (Hitori Gotoh)",
+  "Totoro"
  ],
- "segurar": true
+ "nota": "versão anterior (interface de celular / A Voz do Silêncio) reprovada pelo dono em 06/12"
 }
