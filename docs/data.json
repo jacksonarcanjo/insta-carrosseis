@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-05T22:16:52+00:00",
+ "gerado_em": "2026-12-06T02:42:39+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -83,7 +83,7 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 400: Bad Request",
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-06",
@@ -241,7 +241,79 @@
    "link": "https://www.instagram.com/p/Df3kI8Doa1D/"
   }
  ],
- "fila": [],
+ "fila": [
+  {
+   "tema": "A culpa de descansar",
+   "personagens": [
+    "Nanami",
+    "Shikamaru",
+    "Bocchi",
+    "Gintoki",
+    "Kaguya"
+   ]
+  },
+  {
+   "tema": "Quando você sente falta de quem você era",
+   "personagens": [
+    "Thorfinn",
+    "Guts",
+    "Sasuke",
+    "Kaneki",
+    "Vegeta"
+   ]
+  },
+  {
+   "tema": "Ansiedade antes de dormir",
+   "personagens": [
+    "Bocchi",
+    "Shinji",
+    "Kousei",
+    "Mitsuha",
+    "Rem"
+   ]
+  },
+  {
+   "tema": "Aprender a dizer não",
+   "personagens": [
+    "Killua",
+    "Mikasa",
+    "Zoro",
+    "Megumi",
+    "Yor"
+   ]
+  },
+  {
+   "tema": "Amizades que esfriaram",
+   "personagens": [
+    "Naruto",
+    "Gon",
+    "Mitsuri",
+    "Kurapika",
+    "Taki"
+   ]
+  },
+  {
+   "tema": "Recomeçar do zero",
+   "personagens": [
+    "Subaru",
+    "Rudeus",
+    "Thorfinn",
+    "Vash",
+    "Hachiman"
+   ]
+  },
+  {
+   "tema": "Graça: quando você não merece e mesmo assim é amado",
+   "nota": "cai num domingo (13/12): tema cristão",
+   "personagens": [
+    "Thorfinn",
+    "Vash",
+    "Kaguya",
+    "Shoko",
+    "Violet Evergarden"
+   ]
+  }
+ ],
  "posts": [
   {
    "pasta": "2026-12-06",
