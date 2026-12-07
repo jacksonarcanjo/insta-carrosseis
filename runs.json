@@ -156,22 +156,23 @@
   "link": "https://www.instagram.com/p/Dgn5ZopDBzw/"
  },
  {
-  "data": "2026-12-07",
+  "data": "2026-12-07 (excluído)",
   "quando": "07/12/2026 18:39",
-  "status": "ok",
-  "mensagem": "A culpa de descansar (publicado pelo Claude)",
+  "status": "excluido",
+  "mensagem": "A culpa de descansar — publicado e depois excluído pelo dono (estilo cinema antigo); pasta em arquivo/2026-12-07_excluido",
   "link": "https://www.instagram.com/p/Dgqag6QnCkn/"
+ },
+ {
+  "data": "2026-12-07",
+  "quando": "07/12/2026 19:46",
+  "status": "ok",
+  "mensagem": "Quando você sente falta de quem você era (publicado pelo Claude, no lugar do excluído)",
+  "link": "https://www.instagram.com/p/DgqiQ-5mJM1/"
  },
  {
   "data": "2026-12-08",
   "quando": "08/12/2026 (rascunho)",
   "status": "rascunho",
-  "mensagem": "Quando você sente falta de quem você era (Geto, Kiki, Mitsuha, Chihiro, Jiji) — colagem colorida aprovada, sai às 18:38"
- },
- {
-  "data": "2026-12-09",
-  "quando": "09/12/2026 (rascunho)",
-  "status": "rascunho",
-  "mensagem": "Ansiedade antes de dormir — fórmula nova aprovada, sai às 18:38"
+  "mensagem": "Ansiedade antes de dormir — fórmula nova aprovada, antecipado: sai 08/12 às 18:38"
  }
 ]

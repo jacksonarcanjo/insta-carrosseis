@@ -1,19 +1,15 @@
 {
- "theme": "A culpa de descansar",
+ "theme": "Quando você sente falta de quem você era",
  "formato": "personagem",
  "manual": true,
- "tema": "escuro/cinema: frames reais de anime em alta com color grading (sombras azuladas, luz quente, vinheta), cada slide é uma \"cena\" com timecode em mono, título de cinema condensado (às vezes atrás do personagem), legenda amarela estilo filme, granulado e flare. v1 (diorama de papel) e v2 (cenas claras full-bleed) reprovadas em 07/12",
- "fontes": "bebas neue + playfair display itálico + barlow condensed + ibm plex mono",
- "refs": [
-  "r129",
-  "r123",
-  "r015"
- ],
+ "tema": "colagem colorida (v1 aprovada pelo dono, \"curti bastante\"): papel amassado laranja/creme/roxo/azul, personagem recortado grande, título Poppins 800 minúsculo no alto com palavra atrás do personagem, notas em Caveat, ondas, estrelinhas e rabiscos. Sem sol/raios atrás do personagem (dono achou feio). v2 (efeitos), v3/v4 (estilo refs de designers) e capas A/B/C reprovadas em 07/12",
+ "fontes": "poppins 800 + caveat",
+ "refs": [],
  "personagens": [
-  "Nanami",
-  "Spike Spiegel",
-  "Guts",
-  "Frieren",
-  "Thorfinn"
+  "Geto",
+  "Kiki",
+  "Mitsuha",
+  "Chihiro",
+  "Jiji"
  ]
 }

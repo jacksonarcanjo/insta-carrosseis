@@ -1,0 +1,19 @@
+{
+ "theme": "A culpa de descansar",
+ "formato": "personagem",
+ "manual": true,
+ "tema": "escuro/cinema: frames reais de anime em alta com color grading (sombras azuladas, luz quente, vinheta), cada slide é uma \"cena\" com timecode em mono, título de cinema condensado (às vezes atrás do personagem), legenda amarela estilo filme, granulado e flare. v1 (diorama de papel) e v2 (cenas claras full-bleed) reprovadas em 07/12",
+ "fontes": "bebas neue + playfair display itálico + barlow condensed + ibm plex mono",
+ "refs": [
+  "r129",
+  "r123",
+  "r015"
+ ],
+ "personagens": [
+  "Nanami",
+  "Spike Spiegel",
+  "Guts",
+  "Frieren",
+  "Thorfinn"
+ ]
+}
