@@ -174,7 +174,8 @@ Ao escolher imagens para `fantasma`, prefira personagem grande e nítido (o reco
 ## 2b. Escrever o texto (tom: @christversions — segunda pessoa, acolhedor, sem clichê barato)
 - Slides 2..N-1: um personagem por slide (ou uma ideia por slide), **um parágrafo de 18 a 28 palavras**,
   falando do personagem e conectando com quem lê. Nada de listas nem emojis no slide.
-- Último slide: chamada para comentar ("E você? … Me conta nos comentários.").
+- Último slide: frase de fechamento que fica (ex.: "você não precisa resolver a vida às 3 da manhã.") + "salva…/siga…".
+  **NUNCA terminar com pergunta ou "comenta aqui embaixo"** (regra do dono, 07/12). Nem no slide, nem na legenda.
 - Total: 6 a 8 slides.
 - Em cada texto de slide, marque 2 a 5 palavras-chave com `**assim**` (vira destaque amarelo).
 - Legenda: siga a seção **"Como escrever a legenda"** abaixo. Português do Brasil correto, com acentos.
@@ -196,8 +197,8 @@ Estrutura:
 4. **Virada / reflexão (2–4 frases):** o que essas histórias ensinam que serve para a vida real. Humana e honesta:
    reconheça que é difícil, sem prometer solução mágica.
 5. **Frase de fechamento em destaque:** uma linha sozinha, curta e marcante, que dê vontade de printar.
-6. **Chamada para conversar:** uma pergunta específica ("Qual cena de anime te fez chorar sem esperar?"),
-   não um "comenta aí" genérico. Na linha seguinte: "Salva para reler num dia difícil e manda para quem precisa ouvir isso hoje."
+6. **Sem pergunta no final (regra do dono, 07/12):** nada de "qual…?", "me conta", "comenta aqui".
+   Feche direto com: "Salva para reler…" + "Siga @darkgoodvibes…".
 7. **Hashtags (8 a 12, numa linha separada no fim):** misture amplas (#anime #animes #otaku #animebrasil),
    do tema (#motivação #ansiedade #amizade…) e dos animes citados (#naruto #onepiece…). Nunca repita a mesma
    lista de um dia para o outro.
@@ -317,3 +318,13 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - 07/12 (noite): v2 com "efeitos" REPROVADA nos detalhes: o dono acha FEIO contorno branco de adesivo nos personagens, sol/raios atrás do personagem, texto japonês na vertical, "vol.08"/código de barras, linha pontilhada com tesoura e bilhetes/post-its ("coisa de IA"). Quer mais IMAGEM e criatividade de designer de verdade. Direção v3 (assets/novo_estilo/saudade.html), tirada de posts de psicólogas/designers no Pinterest (busca "post psicologia anime social media design"): papel creme/xadrez/verde/vermelho com textura leve; serifa elegante (DM Serif, itálico colorido) + script com contorno (Lobster) + sans (Bricolage); 1 trecho em etiqueta vermelha; CENAS REAIS do anime com borda de papel rasgado; passado em P&B com retícula e personagem colorido na frente; metade P&B / metade colorida pra "memória"; poucos enfeites (só estrelinhas). Antes de cada post, pesquisar refs desse tipo e remixar.
 - 07/12 (noite 2): dono achou as refs "muito fera" e pediu pra fazer PARECIDO/IGUAL a elas. v4 (assets/novo_estilo/saudade.html) reconstrói a estrutura de cada ref slide a slide: props de FOTO REAL recortados (laço de cetim, selo de cera, estrela dourada 3D, flores azuis, orquídeas, buquê — buscar "<objeto> png" no Pinterest e recortar com rembg isnet-general-use), textura de papel dobrado (multiply), papel rosa amassado, fundo de estrelinhas, moldura vermelha grossa na cena, print P&B com retícula em lasca rasgada sobre papel vermelho, etiquetas de texto (bloco creme ou vermelho), capitular serifada, personagem grande saindo da área da cena. Fontes: Fraunces (serifa, itálico) + Nunito 800/900 (arredondada) + Lobster (script com contorno feito por text-shadow). Mudar a estrutura-ref a cada post; nunca copiar texto/arte de outro perfil.
 - 07/12 (final): depois de v2 (efeitos), v3/v4 (cópia das refs de designers — dono: "só copiou e refez, e mal") e 3 capas novas (foto antiga, cena de cinema, P&B com cor) todas reprovadas, o dono escolheu ficar com a v1 da COLAGEM COLORIDA (só sem o sol atrás do personagem). Esse é o padrão: assets/novo_estilo/saudade.html. Evoluir aos poucos a partir dele, sem trocar o sistema inteiro de uma vez, e nunca copiar post de outro perfil.
+
+## Fórmula nova (07/12, a partir do 09/12): "uma noite / uma cena", sem mesmice
+- O design continua o mesmo (colagem colorida). Muda o roteiro: em vez de "capa → por quê → exemplo → 3 dicas → pergunta",
+  o carrossel acompanha uma situação real do leitor do começo ao fim (ex.: 23h47 → por que acontece → a armadilha →
+  o que fazer hoje → frase de fechamento).
+- Um pouco mais de texto por slide (título + 2 parágrafos curtos de ~20–35 palavras), mantendo o minimalismo e muito respiro.
+- Evitar lista numerada "3 dicas" em todo post; dicas podem vir em prosa curta.
+- Nuance honesta num slide (ex.: "se acontece quase toda noite, vale conversar com um profissional").
+- Último slide: frase de fechamento + salva/siga. **Sem pergunta, sem "comenta aqui embaixo".**
+
