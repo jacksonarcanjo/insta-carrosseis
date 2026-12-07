@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>desc</title>
+<style>
+@font-face{font-family:B;src:url(bowlby-one-latin-400-normal.woff2)}
+@font-face{font-family:H;src:url(patrick-hand-latin-400-normal.woff2)}
+@font-face{font-family:S;font-weight:400;src:url(dm-sans-latin-400-normal.woff2)}
+@font-face{font-family:S;font-weight:700;src:url(dm-sans-latin-700-normal.woff2)}
+@font-face{font-family:S;font-weight:800;src:url(dm-sans-latin-800-normal.woff2)}
+:root{--cr:#fff6e9;--pl:#2b1846}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#555;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--cr)}
+.a{position:absolute}
+.svg{position:absolute;inset:0;overflow:visible;pointer-events:none}
+.grain{inset:0;z-index:50;pointer-events:none;opacity:.35;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.5 0'/></filter><rect width='260' height='260' filter='url(%23n)'/></svg>")}
+.hd{z-index:45;top:44px;font:700 21px S;letter-spacing:.04em;opacity:.9}
+.B{font:400 100px/1 B;letter-spacing:.005em;white-space:nowrap}
+.h{font:400 46px/1.1 H}
+.t{font:400 29px/1.4 S}
+.t b{font-weight:800}
+.c{left:0;right:0;text-align:center}
+.sh{text-shadow:0 6px 0 rgba(43,24,70,.55)}
+.ch{filter:drop-shadow(0 20px 30px rgba(43,24,70,.35))}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="ps" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#2b1846" flood-opacity=".38"/></filter>
+ <filter id="ps2" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="-10" stdDeviation="14" flood-color="#2b1846" flood-opacity=".45"/></filter>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+</defs></svg>
+
+<!-- 1 capa: fim de tarde -->
+<section class="p" id="s1" style="background:linear-gradient(180deg,#ffd3a3 0%,#ffae84 55%,#ff8a6a 100%)">
+ <svg class="svg" style="z-index:1" viewBox="0 0 1080 1350">
+  <circle cx="790" cy="560" r="250" fill="#fff0c8" filter="url(#ps)"/>
+  <path class="cloud" data-x="-60" data-y="420" data-w="520" data-h="150" fill="#ffe2c4" filter="url(#ps)"/>
+  <path class="cloud" data-x="640" data-y="700" data-w="520" data-h="140" fill="#ffd0b0" filter="url(#ps)"/>
+ </svg>
+ <div class="a hd" style="left:60px;color:var(--pl)">@darkgoodvibes</div><div class="a hd" style="right:60px;color:var(--pl)">1/6</div>
+ <div class="a h c" style="top:120px;font-size:64px;z-index:5;color:var(--pl);transform:rotate(-3deg)">a culpa de</div>
+ <div class="a B c sh" style="top:192px;font-size:150px;z-index:3">DESCANSAR</div>
+ <img class="a ch" src="nanami.png" style="left:388px;top:300px;height:1000px;z-index:6">
+ <svg class="svg" style="z-index:7" viewBox="0 0 1080 1350">
+  <path class="hill" data-y="1060" data-a="40" data-f=".006" data-ph="1" fill="#f06a5a" filter="url(#ps2)"/>
+  <path class="hill" data-y="1160" data-a="34" data-f=".008" data-ph="3" fill="#7a2f5e" filter="url(#ps2)"/>
+  <g transform="translate(190 720)" filter="url(#ps)"><circle r="120" fill="#fff6e9"/><circle r="120" fill="none" stroke="#2b1846" stroke-width="6"/>
+   <g stroke="#2b1846" stroke-width="6" stroke-linecap="round"><line x1="0" y1="-100" x2="0" y2="-86"/><line x1="100" y1="0" x2="86" y2="0"/><line x1="0" y1="100" x2="0" y2="86"/><line x1="-100" y1="0" x2="-86" y2="0"/></g>
+   <line x1="0" y1="0" x2="0" y2="-74" stroke="#2b1846" stroke-width="9" stroke-linecap="round"/><line x1="0" y1="0" x2="0" y2="56" stroke="#e2483b" stroke-width="12" stroke-linecap="round"/><circle r="10" fill="#2b1846"/></g>
+  <path d="M300 640 C380 600 470 610 540 650" fill="none" stroke="#2b1846" stroke-width="5" stroke-linecap="round" filter="url(#rough)"/>
+  <path d="M522 632 L544 652 L516 662" fill="none" stroke="#2b1846" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
+ <div class="a h" style="left:96px;top:860px;width:240px;z-index:9;color:var(--pl);font-size:42px;transform:rotate(-4deg)">18:00.<br>acabou.</div>
+ <div class="a h" style="left:740px;top:840px;width:300px;z-index:9;color:var(--pl);font-size:42px;transform:rotate(4deg)">e a sua cabeça, desliga?</div>
+ <div class="a t c" style="top:1250px;z-index:9;font-weight:800;font-size:30px">por que parar parece errado (e não é)</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 2 nuvens: Shikamaru -->
+<section class="p" id="s2" style="background:#f58a7a">
+ <img class="a" src="shika.jpg" style="left:80px;top:400px;width:920px;height:1150px;object-fit:cover;object-position:50% 0;z-index:1">
+ <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffab85"/><stop offset="1" stop-color="#ee5f7a"/></linearGradient></defs>
+  <path class="hole" data-x="120" data-y="420" data-w="840" data-h="720" fill="url(#g2)" fill-rule="evenodd" filter="url(#ps)"/></svg>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350">
+  <path class="cloud" data-x="40" data-y="980" data-w="380" data-h="150" fill="#ffd6c2" filter="url(#ps)"/>
+  <path class="cloud" data-x="760" data-y="440" data-w="300" data-h="110" fill="#ffe4d4" filter="url(#ps)"/></svg>
+ <div class="a hd" style="left:60px;color:var(--pl)">@darkgoodvibes</div><div class="a hd" style="right:60px;color:var(--pl)">2/6</div>
+ <div class="a B c" style="top:108px;font-size:96px;z-index:5;color:var(--pl)">não fazer nada</div>
+ <div class="a h c" style="top:214px;font-size:60px;z-index:5;transform:rotate(-2deg)">também é fazer alguma coisa.</div>
+ <div class="a h" style="left:80px;top:300px;width:620px;z-index:5;color:var(--pl);font-size:34px;transform:rotate(-1deg)">o Shikamaru passava a tarde olhando nuvem. e era o mais inteligente da turma.</div>
+ <div class="a t c" style="left:70px;right:70px;top:1168px;z-index:5;font-size:27px">Quando você para, o cérebro liga a <b>rede de modo padrão</b>: é nela que ele organiza memórias, digere o que sentiu e tem ideias. <b>Descanso é o cérebro trabalhando em outra coisa.</b></div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 3 merecido: Gintoki -->
+<section class="p" id="s3" style="background:#d9658f">
+ <img class="a" src="g2_5.png" style="left:40px;top:560px;width:640px;height:640px;object-fit:cover;z-index:1">
+ <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><defs><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f27a8e"/><stop offset="1" stop-color="#8e4fb0"/></linearGradient></defs>
+  <path class="hole" data-x="70" data-y="590" data-w="580" data-h="590" data-b="7" fill="url(#g3)" fill-rule="evenodd" filter="url(#ps)"/></svg>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350">
+  <path class="cloud" data-x="420" data-y="1090" data-w="300" data-h="120" fill="#f7b3c6" filter="url(#ps)"/></svg>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">3/6</div>
+ <div class="a h c" style="top:110px;font-size:52px;z-index:5;transform:rotate(-2deg)">se o descanso precisa ser</div>
+ <div class="a B c sh" style="top:178px;font-size:136px;z-index:5">MERECIDO,</div>
+ <div class="a h c" style="top:340px;font-size:52px;z-index:5;color:var(--pl);transform:rotate(1.5deg)">você nunca vai merecer o bastante.</div>
+ <div class="a t" style="left:700px;top:640px;width:330px;z-index:5;font-size:28px">A culpa vem de uma regra antiga: <b>primeiro termina tudo, depois descansa.</b></div>
+ <div class="a t" style="left:700px;top:890px;width:330px;z-index:5;font-size:28px">Só que a lista nunca termina. E o descanso vira um prêmio que nunca chega.</div>
+ <div class="a h" style="left:90px;top:1220px;width:900px;z-index:5;font-size:40px;transform:rotate(-1.5deg)">o Gintoki nem pergunta se merece. ele só deita.</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 4 hora extra: Nanami na praia -->
+<section class="p" id="s4" style="background:#1d3c9e">
+ <img class="a" src="beach.jpg" style="inset:0;width:100%;height:100%;object-fit:cover;z-index:0">
+ <div class="a" style="inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,30,110,.55) 0%,rgba(20,30,110,.15) 30%,transparent 42%)"></div>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350">
+  <path class="cloud" data-x="-80" data-y="1040" data-w="640" data-h="200" fill="#c9b8f2" filter="url(#ps)"/>
+  <path class="cloud" data-x="480" data-y="1080" data-w="680" data-h="200" fill="#b49ce8" filter="url(#ps)"/>
+  <path class="hill" data-y="1150" data-a="26" data-f=".009" data-ph="2" fill="#8f74d6" filter="url(#ps2)"/></svg>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">4/6</div>
+ <div class="a B c sh" style="top:118px;font-size:128px;z-index:5">hora extra?</div>
+ <div class="a h c" style="top:262px;font-size:58px;z-index:5;transform:rotate(-2deg)">o Nanami responde: não.</div>
+ <div class="a t c" style="left:90px;right:90px;top:1180px;z-index:6;font-size:28px;color:var(--cr)">Ele não é preguiçoso. Trata o horário de parar como <b>compromisso, não prêmio</b>. Quem nunca para, uma hora quebra.</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 5 3 jeitos: hora azul -->
+<section class="p" id="s5" style="background:linear-gradient(180deg,#8457c4 0%,#5a3fa6 50%,#2e2470 100%)">
+ <img class="a" src="s2_15.png" style="left:560px;top:600px;width:520px;height:680px;object-fit:cover;object-position:50% 10%;z-index:1">
+ <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><defs><linearGradient id="g5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8457c4"/><stop offset=".5" stop-color="#5a3fa6"/><stop offset="1" stop-color="#2e2470"/></linearGradient></defs>
+  <path class="hole" data-x="590" data-y="640" data-w="440" data-h="560" data-b="6" fill="url(#g5)" fill-rule="evenodd" filter="url(#ps)"/></svg>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350">
+  <path class="cloud" data-x="820" data-y="1130" data-w="300" data-h="120" fill="#a98ae0" filter="url(#ps)"/>
+  <g fill="none" stroke="#fff6e9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)">
+   <g transform="translate(110 455)"><rect x="-38" y="-32" width="76" height="68" rx="10"/><path d="M-38 -12 H38 M-18 -44 V-24 M18 -44 V-24"/></g>
+   <g transform="translate(110 715)"><path d="M0 -40 V36 M-44 36 H44 M-40 -20 L40 -28 M-40 -20 L-56 12 H-24 Z M40 -28 L24 6 H56 Z"/></g>
+   <g transform="translate(110 975)"><path d="M14 -40 A40 40 0 1 0 40 14 A30 30 0 0 1 14 -40Z"/></g></g></svg>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">5/6</div>
+ <div class="a h" style="left:70px;top:110px;font-size:50px;z-index:5;transform:rotate(-2deg)">3 jeitos de</div>
+ <div class="a B" style="left:66px;top:170px;font-size:86px;z-index:5;line-height:.98">descansar<br>sem culpa</div>
+ <div class="a" style="left:190px;top:410px;width:380px;z-index:5"><div class="t" style="font-weight:800;font-size:34px;line-height:1.15">marque na agenda.</div><div class="t" style="font-size:26px;line-height:1.35;opacity:.92">Se tem hora pra começar, tem hora pra parar.</div></div>
+ <div class="a" style="left:190px;top:668px;width:380px;z-index:5"><div class="t" style="font-weight:800;font-size:34px;line-height:1.15">troque “eu mereço?” por “eu preciso?”</div><div class="t" style="font-size:26px;line-height:1.35;opacity:.92">Cansaço não é prova de esforço.</div></div>
+ <div class="a" style="left:190px;top:930px;width:380px;z-index:5"><div class="t" style="font-weight:800;font-size:34px;line-height:1.15">descanse sem tela.</div><div class="t" style="font-size:26px;line-height:1.35;opacity:.92">Rolar o feed não desliga o cérebro. Dez minutos olhando o nada, sim.</div></div>
+ <div class="a h" style="left:300px;top:1236px;width:300px;z-index:5;font-size:36px;transform:rotate(-3deg)">olha a paz dele →</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 6 noite: lua -->
+<section class="p" id="s6" style="background:#1a1448">
+ <img class="a" src="n2_3.png" style="left:200px;top:300px;width:680px;height:680px;object-fit:cover;object-position:50% 30%;z-index:1">
+ <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><defs><radialGradient id="g6" cx=".5" cy=".4" r=".8"><stop offset="0" stop-color="#2f2570"/><stop offset="1" stop-color="#0f0c2e"/></radialGradient></defs>
+  <path id="moonhole" fill="url(#g6)" fill-rule="evenodd" filter="url(#ps)" d="M0 0 H1080 V1350 H0 Z M540 320 a320 320 0 1 0 0.1 0 Z"/>
+  <g id="stars"></g></svg>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350">
+  <path class="cloud" data-x="150" data-y="860" data-w="420" data-h="140" fill="#3d3388" filter="url(#ps)"/>
+  <path class="cloud" data-x="560" data-y="900" data-w="400" data-h="130" fill="#4a3f9c" filter="url(#ps)"/></svg>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">6/6</div>
+ <div class="a h c" style="top:104px;font-size:48px;z-index:5;transform:rotate(-2deg)">descansar também é</div>
+ <div class="a B c sh" style="top:160px;font-size:104px;z-index:5;color:#ffd9a8">se cuidar.</div>
+ <div class="a B c" style="left:90px;right:90px;top:1036px;font-size:44px;line-height:1.12;white-space:normal;z-index:5">o que você faria hoje se descanso não precisasse de justificativa?</div>
+ <div class="a h c" style="top:1198px;font-size:38px;z-index:5;color:#ffd9a8">me conta ↓</div>
+ <div class="a t c" style="top:1262px;font-size:22px;z-index:5;opacity:.85">salva pra lembrar às 18h · siga <b>@darkgoodvibes</b></div>
+ <div class="a grain"></div>
+</section>
+<script>
+function cloudPath(x,y,w,h){ // nuvem de papel: base reta arredondada + bolhas
+ const n=Math.max(3,Math.round(w/110));let d=`M${x} ${y+h}`;const step=w/n;
+ for(let i=0;i<n;i++){const x1=x+i*step,x2=x1+step;const r=step*.62*(1+((i*37)%3)*.12);const hy=y+h*(i%2?.35:.05);
+  d+=` C${x1} ${hy-r*.2} ${x2} ${hy-r*.2} ${x2} ${y+h*(i==n-1?1:.55)}`;}
+ d+=` Q${x+w/2} ${y+h+18} ${x} ${y+h} Z`;return d}
+function blob(x,y,w,h,k){ // forma orgânica de nuvem para o recorte
+ const cx=x+w/2,cy=y+h/2,n=k||9;let pts=[];for(let i=0;i<n;i++){const a=i*2*Math.PI/n;const r=1+((i*53)%5-2)*.035;pts.push([cx+(w/2)*r*Math.cos(a),cy+(h/2)*r*Math.sin(a)])}
+ let d='';for(let i=0;i<n;i++){const p=pts[i],q=pts[(i+1)%n];const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2;const ox=mx-cx,oy=my-cy;const L=Math.hypot(ox,oy);const bx=mx+ox/L*70,by=my+oy/L*70;
+  d+=(i==0?`M${p[0]} ${p[1]}`:'')+` Q${bx} ${by} ${q[0]} ${q[1]}`}return d+'Z'}
+document.querySelectorAll('.cloud').forEach(e=>e.setAttribute('d',cloudPath(+e.dataset.x,+e.dataset.y,+e.dataset.w,+e.dataset.h)));
+document.querySelectorAll('.hole').forEach(e=>e.setAttribute('d','M0 0 H1080 V1350 H0 Z '+blob(+e.dataset.x,+e.dataset.y,+e.dataset.w,+e.dataset.h,+e.dataset.b||9)));
+document.querySelectorAll('.hill').forEach(e=>{const y=+e.dataset.y,a=+e.dataset.a,f=+e.dataset.f,ph=+e.dataset.ph;let d=`M0 ${y}`;for(let x=0;x<=1080;x+=20)d+=` L${x} ${(y+a*Math.sin(x*f+ph)).toFixed(1)}`;d+=' L1080 1400 L0 1400 Z';e.setAttribute('d',d)});
+(function(){const g=document.getElementById('stars');let s='';for(let i=0;i<46;i++){const x=(i*197)%1080,y=(i*131)%1300;if(Math.hypot(x-540,y-640)<360)continue;const r=1.5+(i%4);s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff6e9" opacity="${.4+(i%5)*.12}"/>`}g.innerHTML=s})();
+document.fonts.ready.then(()=>{document.body.dataset.ready=1});
+</script>
+</body></html>
