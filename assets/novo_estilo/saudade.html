@@ -1,192 +1,147 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>saudade v2</title>
-<link rel="stylesheet" href="zk/900.css">
+<html lang="pt-BR"><head><meta charset="utf-8"><title>saudade v3</title>
 <style>
-@font-face{font-family:Po;font-weight:400;src:url(poppins-latin-400-normal.woff2)}
-@font-face{font-family:Po;font-weight:500;src:url(poppins-latin-500-normal.woff2)}
-@font-face{font-family:Po;font-weight:600;src:url(poppins-latin-600-normal.woff2)}
-@font-face{font-family:Po;font-weight:700;src:url(poppins-latin-700-normal.woff2)}
-@font-face{font-family:Po;font-weight:800;src:url(poppins-latin-800-normal.woff2)}
-@font-face{font-family:Cv;font-weight:700;src:url(caveat-latin-700-normal.woff2)}
-:root{--or:#ff6a2b;--pl:#2b1240;--cr:#fff1dc;--bu:#ffd84a;--sk:#7cc8f2;--pk:#ff9fc0;--nv:#16204a;--rd:#e8343a}
+@font-face{font-family:DS;src:url(dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:DS;font-style:italic;src:url(dm-serif-display-latin-400-italic.woff2)}
+@font-face{font-family:Lb;src:url(lobster-latin-400-normal.woff2)}
+@font-face{font-family:Br;font-weight:400;src:url(bricolage-grotesque-latin-400-normal.woff2)}
+@font-face{font-family:Br;font-weight:600;src:url(bricolage-grotesque-latin-600-normal.woff2)}
+@font-face{font-family:Br;font-weight:800;src:url(bricolage-grotesque-latin-800-normal.woff2)}
+:root{--cr:#f4e9d6;--rd:#a8282c;--rdd:#6d1519;--nv:#1d2748;--gr:#2e4a3b;--ink:#1d2748}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#555;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
-.p{width:1080px;height:1350px;position:relative;overflow:hidden}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--cr);color:var(--ink)}
 .a{position:absolute}
-.or{background:#ff6a2b;color:var(--cr)}
-.crm{background:#fbe9cf;color:var(--pl)}
-.nv{background:#17214d;color:var(--cr)}
-.dusk{background:linear-gradient(180deg,#ffb7c9 0%,#e79bc8 34%,#a46cc0 62%,#4c2a86 100%);color:var(--pl)}
-.sky{background:#78c2ee;color:var(--pl)}
-.crum{inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;opacity:.5}
-.vig{inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 50%,transparent 50%,rgba(40,10,40,.32))}
-.grain{inset:0;z-index:40;pointer-events:none;opacity:.3;mix-blend-mode:overlay;
- background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.05' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.6 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
-.hd{z-index:30;top:46px;font:600 21px Po;letter-spacing:.04em;opacity:.85}
-.T{font:800 120px/.95 Po;letter-spacing:-.045em;white-space:nowrap}
-.g{font:700 52px/1.05 Cv}
-.t{font:400 30px/1.42 Po}
-.t b{font-weight:700}
+.crum{inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;opacity:.28}
+.grain{inset:0;z-index:40;pointer-events:none;opacity:.28;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .4  0 0 0 0 .35  0 0 0 0 .3  0 0 0 .55 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+.hd{z-index:30;top:44px;font:600 20px Br;letter-spacing:.02em;opacity:.8}
+.S{font:400 120px/.95 DS;letter-spacing:-.02em}
+.S i{font-style:italic}
+.L{font:400 90px/1 Lb;color:var(--rd);-webkit-text-stroke:7px var(--cr);paint-order:stroke fill;text-shadow:5px 6px 0 var(--rdd)}
+.t{font:400 29px/1.38 Br}
+.t b{font-weight:800}
+.lab{background:var(--rd);color:var(--cr);padding:0 12px 2px;font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .c{left:0;right:0;text-align:center}
-.stick{filter:url(#stick) drop-shadow(0 22px 30px rgba(30,8,40,.35))}
+.ch{filter:drop-shadow(0 18px 26px rgba(20,20,40,.32))}
+.torn{position:absolute;z-index:5;filter:drop-shadow(0 12px 18px rgba(30,20,20,.35))}
+.torn .bk{position:absolute;inset:0;background:#faf4ea}
+.torn img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bw img{filter:grayscale(1) contrast(1.25) brightness(1.04)}
+.torn .ht{position:absolute;inset:0;mix-blend-mode:multiply;opacity:.35;background-image:radial-gradient(circle,#000 28%,transparent 31%);background-size:7px 7px}
+.ging{background-color:#efe4cf;background-image:linear-gradient(90deg,rgba(168,40,44,.13) 50%,transparent 50%),linear-gradient(rgba(168,40,44,.13) 50%,transparent 50%);background-size:72px 72px}
 .svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
-.mk2{background:var(--bu);color:var(--pl);padding:0 12px;border-radius:6px;display:inline-block;transform:rotate(-1.5deg)}
-.mk{background:linear-gradient(transparent 50%,var(--bu) 50%,var(--bu) 92%,transparent 92%);padding:0 6px;color:var(--pl)}
-.sh-p{text-shadow:7px 7px 0 var(--pl)}
-.sh-o{text-shadow:7px 7px 0 var(--or)}
-.jp{font-family:'Zen Kaku Gothic New';font-weight:900;writing-mode:vertical-rl;letter-spacing:.06em;line-height:1}
-.ht{background-image:radial-gradient(circle,rgba(43,18,64,.2) 30%,transparent 33%);background-size:15px 15px}
-.tape{position:absolute;height:44px;background:rgba(255,216,74,.78);box-shadow:0 2px 4px rgba(0,0,0,.12);z-index:14}
-.tape.pk{background:rgba(255,159,192,.82)}
-.tape.bl{background:rgba(124,200,242,.8)}
-.note{position:absolute;background:#fff6e6;box-shadow:0 10px 22px rgba(30,8,40,.25);z-index:13}
-.bc{position:absolute;z-index:12;height:56px;display:flex;align-items:stretch;gap:0}
-.meta{font:600 17px/1.3 Po;letter-spacing:.12em;text-transform:uppercase}
-.strike{position:relative;display:inline-block}
-.strike:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:9px;background:rgba(232,52,58,.85);border-radius:6px;transform:rotate(-1.5deg)}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
- <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter>
- <filter id="dsh"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#2b1240" flood-opacity=".3"/></filter>
- <filter id="stick" x="-5%" y="-5%" width="110%" height="110%"><feMorphology in="SourceAlpha" operator="dilate" radius="10" result="d"/><feFlood flood-color="#fff8ec"/><feComposite in2="d" operator="in" result="w"/><feMerge><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <symbol id="spark" viewBox="-50 -50 100 100"><path d="M0 -50 C6 -12 12 -6 50 0 C12 6 6 12 0 50 C-6 12 -12 6 -50 0 C-12 -6 -6 -12 0 -50Z" fill="currentColor"/></symbol>
- <symbol id="heart" viewBox="-50 -50 100 100"><path d="M0 40 C-60 0 -40 -45 0 -18 C40 -45 60 0 0 40Z" fill="currentColor"/></symbol>
- <symbol id="env" viewBox="0 0 120 84"><rect x="3" y="3" width="114" height="78" rx="6" fill="#fff1dc" stroke="#2b1240" stroke-width="5"/><path d="M5 6 L60 48 L115 6" fill="none" stroke="#2b1240" stroke-width="5" stroke-linejoin="round"/></symbol>
+ <symbol id="star" viewBox="-50 -50 100 100"><path d="M0 -46 L13 -15 L46 -14 L20 7 L29 40 L0 21 L-29 40 L-20 7 L-46 -14 L-13 -15Z" fill="#a8282c" stroke="#6d1519" stroke-width="4" stroke-linejoin="round"/><path d="M0 -30 L8 -10 L30 -9 L13 5 L19 26 L0 14 L-19 26 L-13 5 L-30 -9 L-8 -10Z" fill="#c6393c"/></symbol>
 </defs></svg>
 
-<!-- 1 capa -->
-<section class="p or" id="s1">
- <div class="a crum" data-seed="12"></div><div class="a vig"></div>
- <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">1/6</div>
- <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><circle cx="540" cy="1060" r="430" fill="#ffd84a" filter="url(#dsh)"/><g id="rays1"></g></svg>
- <div class="a ht" style="z-index:3;left:110px;top:630px;width:860px;height:860px;border-radius:50%"></div>
- <div class="a g" style="left:90px;top:118px;font-size:70px;z-index:12;transform:rotate(-5deg);color:var(--bu)">saudade de</div>
- <div class="a T c" style="top:198px;font-size:178px;z-index:4">quem você</div>
- <div class="a T c sh-p" style="top:352px;font-size:250px;z-index:4;color:var(--bu)">era.</div>
- <img class="a stick" src="geto.png" style="left:205px;bottom:0;width:670px;z-index:6">
- <div class="a jp" style="right:46px;top:640px;font-size:60px;z-index:12;color:var(--pl)">あの頃の自分</div>
- <div class="a jp" style="right:124px;top:648px;font-size:20px;z-index:12;color:var(--pl);opacity:.8">呪術廻戦 · 懐玉</div>
- <div class="note" style="left:34px;top:650px;width:230px;padding:22px 20px 18px;transform:rotate(-6deg)"><div class="g" style="font-size:38px;color:var(--pl)">(e não é bem do passado)</div></div>
- <div class="tape" style="left:90px;top:630px;width:120px;transform:rotate(-14deg)"></div>
- <div class="bc" data-n="28" style="left:64px;top:920px;width:130px;color:var(--pl)"></div>
- <div class="a meta" style="left:64px;top:986px;width:150px;z-index:12;color:var(--pl)">vol.08<br>saudade</div>
- <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="60" y="540" width="60" height="60" style="color:#fff1dc"/><use href="#spark" x="950" y="520" width="56" height="56" style="color:#ffd84a"/><use href="#spark" x="880" y="1180" width="40" height="40" style="color:#2b1240"/></svg>
- <div class="a meta" style="right:60px;bottom:58px;z-index:30;color:var(--pl)">arrasta →</div>
+<!-- 1 capa: Geto + memória em P&B -->
+<section class="p" id="s1">
+ <div class="a crum" data-seed="12"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">reflexão nº 08</div>
+ <div class="a L" style="left:76px;top:112px;font-size:84px;transform:rotate(-4deg)">saudade de</div>
+ <div class="a S" style="left:66px;top:214px;font-size:196px">quem você</div>
+ <div class="a S" style="left:70px;top:396px;font-size:250px;color:var(--rd)"><i>era.</i></div>
+ <div class="torn bw" data-torn="tb" style="left:-30px;top:600px;width:1140px;height:520px;transform:rotate(-3deg)"><div class="bk"></div><img src="trio.jpg" style="object-position:50% 30%"><div class="ht"></div></div>
+ <img class="a ch" src="geto.png" style="left:330px;bottom:0;width:640px;z-index:7">
+ <div class="a t" style="left:66px;top:1150px;width:330px;z-index:12;font-size:26px;line-height:1.35;background:var(--cr);padding:16px 18px;transform:rotate(-2deg)">e não é bem do passado que você sente falta.</div>
+ <svg class="svg" style="z-index:12" viewBox="0 0 1080 1350"><use href="#star" x="880" y="430" width="96" height="96"/><use href="#star" x="40" y="560" width="54" height="54"/></svg>
+ <div class="a hd" style="left:60px;top:auto;bottom:40px">Jujutsu Kaisen · Geto</div>
+ <div class="a hd" style="right:60px;top:auto;bottom:40px;z-index:30;color:var(--cr);opacity:1">arrasta →</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 2 kiki e a lua -->
-<section class="p nv" id="s2">
- <div class="a crum" data-seed="25" style="opacity:.3"></div>
- <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><g id="stars2"></g>
-  <circle cx="660" cy="830" r="320" fill="#fff1dc"/>
-  <g fill="#f0dcbc"><circle cx="600" cy="700" r="40"/><circle cx="800" cy="900" r="58"/><circle cx="840" cy="680" r="26"/><circle cx="560" cy="960" r="28"/></g>
-  <path d="M0 1350 V1190 h70 v-40 h60 v60 h50 v-90 l40 -40 l40 40 v90 h70 v-50 h80 v-120 l30 -60 l30 60 v120 h60 v40 h90 v-70 h70 v90 h60 v-50 h80 v80 h60 v-120 h50 v100 h60 v-40 h70 V1350Z" fill="#0c1233"/><rect x="0" y="1180" width="1080" height="170" fill="#0c1233"/>
-  <g fill="#ffd84a" opacity=".85"><rect x="96" y="1180" width="10" height="14"/><rect x="420" y="1140" width="10" height="14"/><rect x="455" y="1180" width="10" height="14"/><rect x="745" y="1200" width="10" height="14"/><rect x="930" y="1150" width="10" height="14"/></g></svg>
- <div class="a ht" style="z-index:2;left:340px;top:510px;width:640px;height:640px;border-radius:50%;opacity:.7"></div>
- <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">2/6</div>
- <div class="a g" style="left:70px;top:112px;font-size:60px;z-index:12;transform:rotate(-3deg);color:var(--pk)">você não sente falta</div>
- <div class="a T" style="left:62px;top:186px;font-size:150px;z-index:12">do passado.</div>
- <div class="a" style="left:70px;top:384px;width:940px;z-index:12;font:600 48px/1.3 Po;letter-spacing:-.01em">Sente falta de <span class="mk2">como você se sentia</span> nele.</div>
- <div class="a g" style="left:70px;top:530px;width:470px;font-size:42px;z-index:12;transform:rotate(-2deg);color:var(--bu)">mais leve, mais curioso, com menos peso nas costas.</div>
- <img class="a stick" src="kikia.png" style="left:0;top:690px;width:600px;z-index:6">
- <div class="a jp" style="right:46px;top:120px;font-size:30px;z-index:12;color:var(--cr);opacity:.85">魔女の宅急便</div>
- <div class="a t" style="right:40px;top:1196px;width:410px;z-index:12;font-size:22px;line-height:1.4">A Kiki sai de casa aos 13 e perde o jeito leve de voar. <b style="color:var(--bu)">A saudade não era da casa.</b> Era de quando voar era fácil.</div>
- <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="960" y="470" width="50" height="50" style="color:#ffd84a"/><use href="#spark" x="620" y="560" width="30" height="30" style="color:#fff1dc"/></svg>
- <div class="a grain"></div>
-</section>
-
-<!-- 3 memória edita -->
-<section class="p dusk" id="s3">
- <div class="a crum" data-seed="38" style="opacity:.4"></div>
- <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><defs><linearGradient id="cm" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1dc" stop-opacity="0"/><stop offset=".6" stop-color="#fff1dc" stop-opacity=".8"/><stop offset="1" stop-color="#fff"/></linearGradient></defs>
-  <path d="M1080 40 L760 470" stroke="url(#cm)" stroke-width="12" stroke-linecap="round"/><path d="M1060 30 L880 460" stroke="url(#cm)" stroke-width="6" stroke-linecap="round" opacity=".8"/>
-  <path d="M-20 1300 C200 1240 380 1330 620 1270 S940 1200 1100 1250" fill="none" stroke="#e8343a" stroke-width="9" stroke-dasharray="18 6" stroke-linecap="round"/></svg>
- <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">3/6</div>
- <div class="a g" style="left:70px;top:116px;font-size:66px;z-index:12;transform:rotate(-4deg);color:var(--pl)">a memória</div>
- <div class="a T" style="left:60px;top:190px;font-size:210px;z-index:12;color:var(--pl)">edita.</div>
- <svg class="svg" style="z-index:13" viewBox="0 0 1080 1350"><path d="M40 300 H700" stroke="#fff1dc" stroke-width="5" stroke-dasharray="20 14"/><text x="704" y="318" font-size="52" fill="#fff1dc">✂</text></svg>
- <img class="a stick" src="mitsuha.png" style="right:20px;bottom:0;height:880px;z-index:6">
- <div class="note" style="left:56px;top:470px;width:560px;height:440px;transform:rotate(-2.5deg);background:repeating-linear-gradient(#fff6e6 0 58px,#b9d6f2 58px 60px);background-position:0 30px">
-  <div class="a" style="left:58px;top:0;bottom:0;width:3px;background:rgba(232,52,58,.6)"></div>
-  <div class="a meta" style="left:80px;top:34px;color:var(--pl);font-size:16px">meu passado · versão editada</div>
-  <div class="a g" style="left:80px;top:80px;font-size:42px;line-height:60px;color:var(--pl)">✓ as férias que não acabavam<br><span class="strike">✗ a vergonha na apresentação</span><br>✓ os amigos de sempre<br><span class="strike">✗ as noites de insegurança</span><br>✓ o primeiro show</div>
+<!-- 2 Kiki -->
+<section class="p ging" id="s2">
+ <div class="a crum" data-seed="25"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">02</div>
+ <div class="a c" style="top:110px;z-index:12;padding:0 70px">
+  <div class="L" style="font-size:78px;display:inline-block;transform:rotate(-2deg)">você não sente falta</div>
+  <div class="S" style="font-size:132px;margin-top:6px">do passado.</div>
+  <div class="t" style="font-size:40px;line-height:1.5;margin-top:22px;font-weight:600">Sente falta de <span class="lab">como você se sentia</span> nele.</div>
  </div>
- <div class="tape pk" style="left:250px;top:448px;width:140px;transform:rotate(4deg)"></div>
- <div class="a t" style="left:62px;top:950px;width:540px;z-index:12;font-size:28px;color:var(--cr)">A psicologia chama de <b style="color:var(--bu)">retrospecção rósea</b>: a gente lembra do passado mais bonito do que ele foi e corta as partes difíceis.</div>
- <div class="a g" style="left:62px;top:1160px;width:520px;font-size:46px;z-index:12;transform:rotate(-3deg);color:var(--bu)">aquela versão também tinha dias ruins.</div>
- <div class="a jp" style="right:40px;top:110px;font-size:30px;z-index:12;color:var(--pl);opacity:.85">君の名は。</div>
- <div class="a meta" style="left:62px;bottom:46px;z-index:30;color:var(--cr);opacity:.8">your name · mitsuha</div>
+ <div class="torn" data-torn="all" style="left:90px;top:560px;width:900px;height:620px;transform:rotate(-2deg)"><div class="bk"></div><img src="kikisea.jpg" style="object-position:50% 50%"></div>
+ <svg class="svg" style="z-index:12" viewBox="0 0 1080 1350"><use href="#star" x="900" y="520" width="110" height="110"/></svg>
+ <div class="a t c" style="top:1206px;padding:0 120px;z-index:12;font-size:27px;line-height:1.38;color:var(--nv)">A Kiki sai de casa aos 13 e perde o jeito leve de voar. <b>A saudade dela não era da casa.</b> Era de quando voar era fácil.</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 4 chihiro -->
-<section class="p sky" id="s4">
- <div class="a crum" data-seed="47"></div><div class="a vig" style="opacity:.5"></div>
- <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">4/6</div>
- <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><g id="sun4" filter="url(#dsh)"></g></svg>
- <div class="a g" style="left:70px;top:114px;font-size:64px;z-index:12;transform:rotate(-3deg);color:var(--cr)">quem você era</div>
- <div class="a T" style="left:62px;top:190px;font-size:168px;z-index:12">não sumiu.</div>
- <div class="a" style="left:600px;top:430px;z-index:4;font:900 330px/1 'Zen Kaku Gothic New';color:var(--pl)">千</div>
- <div class="a" style="left:600px;top:790px;z-index:4;font:900 330px/1 'Zen Kaku Gothic New';color:transparent;-webkit-text-stroke:6px #2b1240;opacity:.75">尋</div>
- <svg class="svg" style="z-index:5" viewBox="0 0 1080 1350"><path d="M600 880 C700 900 650 960 760 960 S820 1020 920 1000 S700 1080 820 1100 S900 1150 960 1120" fill="none" stroke="#e8343a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)" opacity=".9"/></svg>
- <img class="a stick" src="chihiro.png" style="right:44px;bottom:40px;height:820px;z-index:6">
- <div class="a g" style="left:600px;top:380px;width:330px;font-size:32px;z-index:12;color:var(--pl);transform:rotate(-2deg)">a Yubaba levou o resto do nome. sobrou “Sen”.</div>
- <div class="a t" style="left:70px;top:440px;width:480px;z-index:12;font-size:29px">Em <b>A Viagem de Chihiro</b>, a Yubaba tira o nome dela, e ela quase esquece quem é.</div>
- <div class="a t" style="left:70px;top:640px;width:480px;z-index:12;font-size:29px"><b class="mk">Não esqueceu.</b> Só precisou de alguém pra lembrar.</div>
- <div class="a t" style="left:70px;top:790px;width:470px;z-index:12;font-size:26px">Aquela versão de você virou base: ela ainda está no jeito que você ri, no que te emociona, no que você defende.</div>
- <div class="a g" style="left:70px;top:1080px;width:480px;font-size:48px;z-index:12;transform:rotate(-3deg);color:var(--cr)">você não precisa voltar a ser. só lembrar.</div>
- <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="980" y="420" width="50" height="50" style="color:#fff1dc"/><use href="#heart" x="540" y="610" width="40" height="40" style="color:#ff6a2b"/></svg>
- <div class="a meta" style="left:70px;bottom:46px;z-index:30">a viagem de chihiro · 千と千尋の神隠し</div>
+<!-- 3 a memória edita -->
+<section class="p" id="s3" style="background:#f1dcd6">
+ <div class="a crum" data-seed="38"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">03</div>
+ <div class="a S" style="left:66px;top:110px;font-size:110px;color:var(--rd)"><i>a memória</i></div>
+ <div class="a S" style="left:60px;top:214px;font-size:250px">edita.</div>
+ <div class="torn" data-torn="all" style="left:50px;top:500px;width:980px;height:560px;transform:rotate(1.5deg);transform-origin:0 0"><div class="bk"></div><img src="yn_field.jpg" style="object-position:40% 50%"></div>
+ <div class="torn bw" data-torn="right" data-noinner="1" style="left:50px;top:500px;width:520px;height:560px;transform:rotate(1.5deg);transform-origin:0 0;z-index:6;filter:none"><img src="yn_field.jpg" style="width:980px;height:560px;object-fit:cover;object-position:40% 50%"><div class="ht"></div></div>
+ <div class="a t" style="left:66px;top:1100px;width:620px;z-index:12;font-size:28px">A psicologia chama de <b>retrospecção rósea</b>: a gente lembra do passado mais bonito do que ele foi e corta as partes difíceis.</div>
+ <div class="a t" style="right:60px;top:1110px;width:320px;z-index:12;font-size:30px;line-height:1.55;text-align:right;transform:rotate(-2deg)"><span class="lab">aquela versão também tinha dias ruins.</span></div>
+ <div class="a hd" style="left:60px;top:auto;bottom:40px">Your Name · Mitsuha</div>
  <div class="a grain"></div>
 </section>
 
-<!-- 5 pedido de entrega -->
-<section class="p crm" id="s5">
- <div class="a crum" data-seed="58"></div><div class="a vig" style="opacity:.45"></div>
- <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">5/6</div>
- <div class="a g" style="left:64px;top:106px;font-size:58px;z-index:12;transform:rotate(-2deg);color:var(--or)">3 jeitos de trazer de volta</div>
- <div class="a T" style="left:60px;top:176px;font-size:104px;z-index:12">o que te fazia bem</div>
- <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><path d="M0 1130 C200 1080 380 1160 560 1120 S900 1070 1080 1110 V1350 H0Z" fill="#ff6a2b" filter="url(#dsh)"/></svg>
- <div class="note" style="left:56px;top:340px;width:700px;height:780px;transform:rotate(-1.8deg);clip-path:polygon(0 0,100% 0,100% 97%,96% 100%,92% 97%,88% 100%,84% 97%,80% 100%,76% 97%,72% 100%,68% 97%,64% 100%,60% 97%,56% 100%,52% 97%,48% 100%,44% 97%,40% 100%,36% 97%,32% 100%,28% 97%,24% 100%,20% 97%,16% 100%,12% 97%,8% 100%,4% 97%,0 100%)">
-  <div class="a meta" style="left:44px;top:40px;color:var(--or);font-size:18px">魔女の宅急便 · serviço de entregas</div>
-  <div class="a" style="left:44px;top:72px;font:800 44px/1 Po;letter-spacing:-.03em;color:var(--pl)">PEDIDO Nº 08</div>
-  <div class="a g" style="left:44px;top:130px;font-size:36px;color:var(--pl);line-height:1.2">de: você aos 15<br>para: você de hoje</div>
-  <div class="a" style="left:44px;right:44px;top:228px;border-top:3px dashed rgba(43,18,64,.4)"></div>
-  <div class="a" style="left:44px;top:258px;width:600px"><div style="display:flex;gap:22px"><div style="flex:none;width:44px;height:44px;border:4px solid #2b1240;border-radius:6px;margin-top:2px"></div><div><div class="t" style="font-weight:800;font-size:34px;letter-spacing:-.02em">dá nome à saudade.</div><div class="t" style="font-size:24px;line-height:1.35">É da leveza? Dos amigos? Da curiosidade? Saber do que é mostra o que falta hoje.</div></div></div></div>
-  <div class="a" style="left:44px;top:430px;width:600px"><div style="display:flex;gap:22px"><div style="flex:none;width:44px;height:44px;border:4px solid #2b1240;border-radius:6px;margin-top:2px"></div><div><div class="t" style="font-weight:800;font-size:34px;letter-spacing:-.02em">traz uma coisa pequena.</div><div class="t" style="font-size:24px;line-height:1.35;width:420px">A música, o desenho, o jogo, a caminhada sem rumo. 20 minutos já contam.</div></div></div></div>
-  <div class="a" style="left:44px;top:600px;width:600px"><div style="display:flex;gap:22px"><div style="flex:none;width:44px;height:44px;border:4px solid #2b1240;border-radius:6px;margin-top:2px"></div><div><div class="t" style="font-weight:800;font-size:34px;letter-spacing:-.02em">chama alguém daquela época.</div><div class="t" style="font-size:24px;line-height:1.35">Uma mensagem já reabre a porta.</div></div></div></div>
+<!-- 4 Chihiro -->
+<section class="p" id="s4" style="background:#2e4a3b;color:var(--cr)">
+ <div class="a crum" data-seed="47" style="opacity:.4"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">04</div>
+ <div class="a" style="left:66px;top:118px;z-index:12">
+  <div class="S" style="font-size:104px">quem você era</div>
+  <div class="S" style="font-size:150px;color:#f2c14e"><i>não sumiu.</i></div>
  </div>
- <div class="tape bl" style="left:330px;top:318px;width:150px;transform:rotate(-5deg)"></div>
- <svg class="svg" style="z-index:15" viewBox="0 0 1080 1350"><g fill="none" stroke="#e8343a" stroke-width="5" filter="url(#rough)"><path d="M104 618 l16 18 l30 -40"/><path d="M106 790 l16 18 l30 -40"/></g>
-  <g transform="translate(672 1086) rotate(-14) scale(.88)" opacity=".85"><circle r="86" fill="none" stroke="#e8343a" stroke-width="6"/><circle r="72" fill="none" stroke="#e8343a" stroke-width="3"/><text text-anchor="middle" y="-8" font-family="Po" font-weight="800" font-size="26" fill="#e8343a" letter-spacing="2">ENTREGUE</text><text text-anchor="middle" y="28" font-family="Cv" font-weight="700" font-size="30" fill="#e8343a">aos poucos</text></g></svg>
- <img class="a stick" src="kiki.png" style="right:-14px;top:400px;width:430px;z-index:16;transform:rotate(-6deg)">
- <div class="a g" style="left:70px;top:1196px;width:640px;font-size:44px;z-index:12;transform:rotate(-2deg);color:var(--cr)">até a Kiki perdeu o voo por um tempo. ele voltou.</div>
+ <div class="a t" style="left:70px;top:420px;width:440px;z-index:12;font-size:27px">Em <b>A Viagem de Chihiro</b>, a Yubaba tira o nome dela, e ela quase esquece quem é.</div>
+ <div class="a t" style="left:570px;top:420px;width:440px;z-index:12;font-size:27px"><b>Não esqueceu.</b> Só precisou de alguém pra lembrar. Aquela versão de você virou base: está no jeito que você ri e no que te emociona.</div>
+ <div class="torn" data-torn="all" style="left:150px;top:640px;width:780px;height:640px;transform:rotate(2deg)"><div class="bk"></div><img src="chi_bridge_x2.png" style="object-position:50% 62%"></div>
+ <div class="a t" style="left:96px;top:1150px;width:380px;z-index:12;font-size:31px;line-height:1.55;transform:rotate(-4deg)"><span class="lab">você não precisa voltar a ser. só lembrar.</span></div>
+ <svg class="svg" style="z-index:12" viewBox="0 0 1080 1350"><use href="#star" x="900" y="600" width="90" height="90"/></svg>
+ <div class="a grain"></div>
+</section>
+
+<!-- 5 dicas -->
+<section class="p" id="s5">
+ <div class="a crum" data-seed="58"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">05</div>
+ <div class="a L" style="left:70px;top:108px;font-size:96px;transform:rotate(-3deg)">3 jeitos</div>
+ <div class="a S" style="left:66px;top:222px;font-size:84px;line-height:1">de trazer de volta<br><i style="color:var(--rd)">o que te fazia bem</i></div>
+ <img class="a ch" src="kiki.png" style="right:-30px;top:120px;width:400px;z-index:6;transform:rotate(-8deg)">
+ <div class="a" style="left:66px;top:470px;width:880px;z-index:12">
+  <div style="display:flex;gap:30px;margin-bottom:46px"><div class="S" style="font-size:110px;color:var(--rd);width:120px;flex:none"><i>1</i></div><div><div class="t" style="font-weight:800;font-size:40px">dá nome à saudade.</div><div class="t" style="font-size:28px">É da leveza? Dos amigos? Da curiosidade? Saber do que é mostra o que está faltando hoje.</div></div></div>
+  <div style="display:flex;gap:30px;margin-bottom:46px"><div class="S" style="font-size:110px;color:var(--rd);width:120px;flex:none"><i>2</i></div><div><div class="t" style="font-weight:800;font-size:40px">traz de volta uma coisa pequena.</div><div class="t" style="font-size:28px">A música, o desenho, o jogo, a caminhada sem rumo. 20 minutos já contam.</div></div></div>
+  <div style="display:flex;gap:30px"><div class="S" style="font-size:110px;color:var(--rd);width:120px;flex:none"><i>3</i></div><div><div class="t" style="font-weight:800;font-size:40px">chama alguém daquela época.</div><div class="t" style="font-size:28px">Uma mensagem já reabre a porta.</div></div></div>
+ </div>
+ <div class="a t" style="left:66px;bottom:110px;width:760px;z-index:12;font-size:30px;line-height:1.55"><span class="lab">até a Kiki perdeu o voo por um tempo. ele voltou.</span></div>
  <div class="a grain"></div>
 </section>
 
 <!-- 6 fechamento -->
-<section class="p or" id="s6">
- <div class="a crum" data-seed="69"></div><div class="a vig"></div>
- <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">6/6</div>
- <div class="a T" style="right:-30px;top:420px;font-size:820px;line-height:.9;letter-spacing:-.07em;z-index:3;color:transparent;-webkit-text-stroke:7px #fff1dc;opacity:.9">15</div>
- <div class="a g" style="left:70px;top:116px;font-size:76px;z-index:12;transform:rotate(-4deg);color:var(--bu)">e você?</div>
- <div class="a T" style="left:66px;top:220px;font-size:92px;line-height:1.02;z-index:12;white-space:normal;width:950px">o que você fazia <span style="color:var(--bu)">aos 15 anos</span> e parou de fazer?</div>
- <img class="a stick" src="jiji.png" style="right:120px;bottom:40px;height:640px;z-index:6">
- <svg class="svg" style="z-index:9" viewBox="0 0 1080 1350"><path d="M90 640 C90 570 170 540 300 540 C440 540 520 570 520 640 C520 710 440 740 330 740 L290 800 L280 740 C160 736 90 710 90 640Z" fill="#fff1dc" stroke="#2b1240" stroke-width="5" filter="url(#rough)"/>
-  <use href="#env" x="110" y="900" width="150" height="105" transform="rotate(-10 185 950)"/><use href="#env" x="290" y="1010" width="110" height="77" transform="rotate(8 345 1050)"/><use href="#heart" x="160" y="930" width="44" height="44" style="color:#e8343a"/>
-  <use href="#spark" x="560" y="560" width="50" height="50" style="color:#ffd84a"/><use href="#spark" x="980" y="560" width="40" height="40" style="color:#fff1dc"/></svg>
- <div class="a g c" style="left:100px;right:auto;width:410px;top:592px;font-size:46px;z-index:12;color:var(--pl)">me conta aqui embaixo ↓</div>
- <div class="a t" style="left:70px;top:1140px;width:420px;font-size:24px;line-height:1.45;z-index:12;color:var(--cr)">salva pra lembrar quem você é · siga <b>@darkgoodvibes</b></div>
+<section class="p" id="s6" style="background:#a8282c;color:var(--cr)">
+ <div class="a crum" data-seed="69" style="opacity:.4"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">06</div>
+ <div class="a L" style="left:70px;top:110px;font-size:90px;color:var(--cr);-webkit-text-stroke:12px #6d1519;text-shadow:6px 7px 0 #4a0d10;transform:rotate(-3deg)">e você?</div>
+ <div class="a S" style="left:66px;top:236px;width:940px;font-size:100px;line-height:1">o que você fazia <i style="color:#f2c14e">aos 15 anos</i> e parou de fazer?</div>
+ <div class="torn bw" data-torn="all" style="left:-40px;top:700px;width:700px;height:420px;transform:rotate(-4deg)"><div class="bk"></div><img src="jjk_walk_x2.png" style="object-position:50% 40%"><div class="ht"></div></div>
+ <img class="a ch" src="jiji.png" style="right:80px;bottom:60px;height:600px;z-index:8">
+ <div class="a t" style="left:70px;top:1160px;width:520px;z-index:12;font-size:34px;line-height:1.55;transform:rotate(-2deg)"><span class="lab" style="background:var(--cr);color:var(--rd)">me conta aqui embaixo ↓</span></div>
+ <div class="a t" style="left:70px;bottom:44px;width:600px;z-index:12;font-size:22px;opacity:.9">salva pra lembrar quem você é · siga <b>@darkgoodvibes</b></div>
  <div class="a grain"></div>
 </section>
 <script>
-document.querySelectorAll('.crum').forEach(el=>{const sd=el.dataset.seed;el.innerHTML=`<svg width="1080" height="1350"><filter id="cr${sd}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="5" seed="${sd}"/><feDiffuseLighting lighting-color="#fff" surfaceScale="5" diffuseConstant="1.15"><feDistantLight azimuth="225" elevation="40"/></feDiffuseLighting></filter><rect width="1080" height="1350" filter="url(#cr${sd})"/></svg>`});
-function rays(id,cx,cy,r0,r1,n,col,w){const g=document.getElementById(id);let s='';for(let i=0;i<n;i++){const a=i*2*Math.PI/n+.12;const l=i%2?r1-40:r1;s+=`<path d="M${cx+r0*Math.cos(a)} ${cy+r0*Math.sin(a)} L${cx+l*Math.cos(a)} ${cy+l*Math.sin(a)}" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/>`}g.innerHTML+=s}
-rays('rays1',540,1060,470,560,22,'#ffd84a',22);
-(function(){const g=document.getElementById('sun4');g.innerHTML='<circle cx="800" cy="1050" r="300" fill="#ffd84a"/>';rays('sun4',800,1050,340,440,16,'#ffd84a',26)})();
-(function(){const g=document.getElementById('stars2');let s='';for(let i=0;i<70;i++){const x=(i*397)%1080,y=(i*211)%1150,r=(i%6==0)?3.2:1.6;s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff1dc" opacity="${.35+(i%4)*.15}"/>`}g.innerHTML=s})();
-document.querySelectorAll('.bc').forEach(b=>{const n=+b.dataset.n;let h='';for(let i=0;i<n;i++){const w=[2,4,2,6,3,2,5][i%7];h+=`<i style="display:block;width:${w}px;margin-right:${[2,3,2,4][i%4]}px;background:currentColor"></i>`}b.innerHTML=h});
+document.querySelectorAll('.crum').forEach(el=>{const sd=el.dataset.seed;el.innerHTML=`<svg width="1080" height="1350"><filter id="cr${sd}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="5" seed="${sd}"/><feDiffuseLighting lighting-color="#fff" surfaceScale="4" diffuseConstant="1.1"><feDistantLight azimuth="225" elevation="45"/></feDiffuseLighting></filter><rect width="1080" height="1350" filter="url(#cr${sd})"/></svg>`});
+// papel rasgado: borda irregular nos lados pedidos
+let seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+function edge(n,amp){const a=[];for(let i=0;i<=n;i++)a.push((rnd()*.6+.4*Math.sin(i*1.7+rnd()))*amp);return a}
+document.querySelectorAll('[data-torn]').forEach(el=>{
+ const w=el.offsetWidth,h=el.offsetHeight,m=el.dataset.torn;const all=m=='all';
+ const T=all||m.includes('t'),B=all||m.includes('b'),R=all||m=='right',Lf=all;
+ function poly(inset,amp){const p=[];const nx=Math.round(w/14),ny=Math.round(h/14);
+  for(let i=0;i<=nx;i++){const x=i/nx*w;p.push([x,inset+(T?Math.abs(rnd()*amp+Math.sin(i*.9)*amp*.4):0)])}
+  for(let i=0;i<=ny;i++){const y=i/ny*h;p.push([w-inset-(R?Math.abs(rnd()*amp+Math.sin(i*1.1)*amp*.4):0),y])}
+  for(let i=nx;i>=0;i--){const x=i/nx*w;p.push([x,h-inset-(B?Math.abs(rnd()*amp+Math.sin(i*1.3)*amp*.4):0)])}
+  for(let i=ny;i>=0;i--){const y=i/ny*h;p.push([inset+(Lf?Math.abs(rnd()*amp+Math.sin(i*.7)*amp*.4):0),y])}
+  return 'polygon('+p.map(q=>q[0].toFixed(1)+'px '+q[1].toFixed(1)+'px').join(',')+')'}
+ el.style.clipPath=poly(0,14);
+ if(!el.dataset.noinner){const inner=poly(7,16);el.querySelectorAll('img,.ht').forEach(x=>x.style.clipPath=inner)}
+});
 document.fonts.ready.then(()=>{document.body.dataset.ready=1});
 </script>
 </body></html>
