@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T15:05:23+00:00",
+ "gerado_em": "2026-12-07T21:39:21+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 28,
-  "media_count": 31,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwGom62t&_nc_oc=AdpjlfXvSsdDSAC0Ja9ENjhlrxO5AsQnUH12ank8CxQi13xUZ02b_-m0CJtXbi5QDuE&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=DYHw18wVK0nY1oP799kMVg&oh=00_AQVSrCDxQinUMVfYmK0Z7poSen3tXEY2HZ2HA1VVNL1Htw&oe=6B1CA61E",
+  "media_count": 32,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwFgc8ea&_nc_oc=AdrpDsdi8Nlit0E5xdRw-DfosZT1uc32XCbGRV2Kk4aBXFXiVqiUDY2LB-WBUpsp_EE&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=27F8fDK5qhRuemxHIPxpMQ&oh=00_AQU2BapWLoSqlOJdOuBkL7X33fDY0o5IdLLDxe9sWXA4jg&oe=6B1CDE5E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -85,6 +85,10 @@
   "18472764868137848": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17981744733172245": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
@@ -103,9 +107,10 @@
   },
   {
    "data": "2026-12-07",
-   "quando": "07/12/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "A culpa de descansar (Nanami, Spike, Guts, Frieren, Thorfinn) — aprovado pelo dono, sai às 18:38"
+   "quando": "07/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "publicado pelo Claude",
+   "link": "https://www.instagram.com/p/Dgqag6QnCkn/"
   },
   {
    "data": "2026-12-06",
@@ -348,7 +353,23 @@
    ],
    "legenda": "Você deita no sofá e, em dois minutos, a cabeça começa: \"eu devia estar fazendo alguma coisa\". Aí nem descansa direito, nem faz o que estava devendo. Só fica culpado.\n\nIsso acontece porque muita gente aprendeu que o próprio valor depende do quanto produz. Então parar parece perder valor. E como a lista de tarefas nunca acaba, o descanso vira um prêmio que você nunca se dá.\n\nMas sendo honesto: nem todo descanso é igual. Passar três horas rolando o feed cansa a cabeça do mesmo jeito. Descansar de verdade é dar um tempo pro cérebro sem cobrar nada dele, nem de você.\n\nTeste hoje: escolha um horário pra parar e trate como compromisso, igual o Nanami faz às 18h. Se a culpa aparecer, pergunte: \"eu preciso disso?\" em vez de \"eu mereço?\".\n\nQual é a hora do dia em que você mais sente culpa por parar? 👇\n\nSalva pra lembrar quando a culpa bater.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#saudemental #descanso #ansiedade #psicologia #anime #jujutsukaisen #nanami #cowboybebop #berserk #frieren #vinlandsaga",
    "tema": "A culpa de descansar",
-   "publicado": null
+   "publicado": {
+    "id": "17981744733172245",
+    "permalink": "https://www.instagram.com/p/Dgqag6QnCkn/",
+    "timestamp": "2026-12-07T21:39:09+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Nanami",
+    "Spike Spiegel",
+    "Guts",
+    "Frieren",
+    "Thorfinn"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-06",
