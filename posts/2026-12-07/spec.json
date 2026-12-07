@@ -2,8 +2,8 @@
  "theme": "A culpa de descansar",
  "formato": "personagem",
  "manual": true,
- "tema": "diorama de papel recortado: céu que vai do fim de tarde (capa) até a noite (último slide), nuvens e morros de papel em camadas com sombra, cenas aparecendo por recortes orgânicos no papel, relógio desenhado, ícones à mão",
- "fontes": "bowlby one + patrick hand + dm sans",
+ "tema": "cenas reais em alta resolução ocupando o slide inteiro (céu, mar brilhando, travesseiro, campo); título gigante condensado por trás do personagem (máscara), texto encaixado nas áreas livres da cena, rabiscos à mão, granulado. v1 (diorama de papel) reprovada em 07/12: fundos, encaixe de texto e qualidade das imagens",
+ "fontes": "big shoulders display + fraunces itálico + nunito + caveat",
  "refs": [
   "r129",
   "r123",
@@ -12,6 +12,7 @@
  "personagens": [
   "Nanami",
   "Shikamaru",
-  "Gintoki"
+  "Gintoki",
+  "Natsume"
  ]
 }
