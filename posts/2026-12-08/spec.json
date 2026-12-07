@@ -2,15 +2,15 @@
  "theme": "Quando você sente falta de quem você era",
  "formato": "personagem",
  "manual": true,
- "tema": "escuro/cinema (padrão oficial): frames reais de anime em alta com color grading (sombras azuladas, luz quente, vinheta), cada slide é uma \"cena\" com timecode em mono, título de cinema condensado (às vezes atrás do personagem), legenda amarela estilo filme, granulado e flare. versões VHS/mangá reprovadas em 07/12",
- "fontes": "bebas neue + playfair display itálico + barlow condensed + ibm plex mono",
+ "tema": "volta à fórmula de 01–06/12: papel amassado colorido (laranja, creme, roxo, azul), personagem recortado grande, título Poppins 800 minúsculo no alto com palavra atrás/na frente do personagem, notas em Caveat, sol/raios, ondas, estrelinhas e rabiscos. Versões cinema, VHS e mangá reprovadas em 07/12",
+ "fontes": "poppins 800 + caveat",
  "refs": [],
  "personagens": [
   "Geto",
-  "Kaneki",
+  "Kiki",
   "Mitsuha",
-  "Sasuke",
-  "Takaki"
+  "Chihiro",
+  "Jiji"
  ],
  "segurar": true
 }
