@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>vhs</title>
+<style>
+@font-face{font-family:H;src:url(archivo-black-latin-400-normal.woff2)}
+@font-face{font-family:O;src:url(vt323-latin-400-normal.woff2)}
+@font-face{font-family:W;font-weight:500;src:url(work-sans-latin-500-normal.woff2)}
+@font-face{font-family:W;font-weight:700;src:url(work-sans-latin-700-normal.woff2)}
+@font-face{font-family:W;font-weight:500;font-style:italic;src:url(work-sans-latin-500-italic.woff2)}
+:root{--pk:#ff4fa3;--cy:#3fe6ff;--yl:#ffe45c;--dp:#1d0f3a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;background:#111}
+.p>img{position:absolute;inset:0;width:1080px;height:1350px;display:block}
+.bg{z-index:1}.fg{z-index:20}
+.a{position:absolute}
+.scan{position:absolute;inset:0;z-index:58;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.20) 0 1px,transparent 1px 4px);mix-blend-mode:multiply}
+.grain{position:absolute;inset:0;z-index:59;pointer-events:none;opacity:.28;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.6 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.track{position:absolute;left:0;right:0;z-index:57;pointer-events:none;mix-blend-mode:screen;opacity:.55;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='40'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.02 1.4' numOctaves='2' seed='4'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 2.2 -1.1'/></filter><rect width='1080' height='40' filter='url(%23n)'/></svg>");background-size:100% 100%}
+.osd{font:400 54px/1 O;color:#fff;letter-spacing:.04em;text-shadow:0 0 8px rgba(255,255,255,.6),2px 2px 0 rgba(0,0,0,.6);z-index:40;display:flex;align-items:center;gap:14px}
+.osd svg{width:34px;height:34px;filter:drop-shadow(0 0 6px rgba(255,255,255,.6)) drop-shadow(2px 2px 0 rgba(0,0,0,.6))}
+.date{font:400 50px/1 O;color:#ffb347;text-shadow:0 0 10px rgba(255,160,60,.7),2px 2px 0 rgba(0,0,0,.6);z-index:40;letter-spacing:.05em}
+.H{font:400 120px/.95 H;text-transform:uppercase;letter-spacing:-.01em;color:#fff;
+ text-shadow:-5px 0 0 rgba(255,40,120,.85),5px 0 0 rgba(40,220,255,.85),0 10px 30px rgba(0,0,0,.45)}
+.it{font:italic 500 52px/1.15 W;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.t{font:500 31px/1.42 W;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.t b{font-weight:700;color:var(--yl)}
+.fit{white-space:nowrap;display:inline-block}
+.shade{position:absolute;left:0;right:0;bottom:0;z-index:22;pointer-events:none}
+.num{font:400 64px/1 O;color:var(--yl);text-shadow:0 0 10px rgba(255,228,92,.6)}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="play" viewBox="0 0 20 20"><path d="M4 2l14 8-14 8z" fill="#fff"/></symbol>
+ <symbol id="rew" viewBox="0 0 20 20"><path d="M10 3v14L1 10zM19 3v14l-9-7z" fill="#fff"/></symbol>
+ <symbol id="ff" viewBox="0 0 20 20"><path d="M1 3v14l9-7zM10 3v14l9-7z" fill="#fff"/></symbol>
+ <symbol id="pause" viewBox="0 0 20 20"><path d="M3 2h5v16H3zM12 2h5v16h-5z" fill="#fff"/></symbol>
+ <symbol id="rec" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="#ff3b3b"/></symbol>
+ <symbol id="stop" viewBox="0 0 20 20"><path d="M3 3h14v14H3z" fill="#fff"/></symbol>
+</defs></svg>
+
+<!-- A1 capa -->
+<section class="p" id="s1">
+ <img class="bg" src="g1.jpg">
+ <div class="shade" style="height:640px;background:linear-gradient(0deg,rgba(29,15,58,.92) 0%,rgba(29,15,58,.78) 45%,rgba(29,15,58,0) 100%)"></div>
+ <div class="a osd" style="left:56px;top:50px"><svg><use href="#play"/></svg>PLAY</div>
+ <div class="a osd" style="right:56px;top:50px">SP</div>
+ <div class="a it" style="z-index:30;left:62px;top:880px">você sente falta de</div>
+ <div class="a H fit" data-w="956" style="z-index:30;left:60px;top:958px">quem você</div>
+ <div class="a H fit" style="z-index:30;left:60px;top:1092px;font-size:150px;color:var(--yl)">era?</div>
+ <div class="a date" style="right:60px;bottom:66px;text-align:right">JUL. 23 2006<br>PM 4:17</div>
+ <div class="track" style="top:760px;height:34px"></div>
+ <div class="scan"></div><div class="grain"></div>
+</section>
+
+<!-- A2 Gojo e Geto apontando -->
+<section class="p" id="s2">
+ <img class="bg" src="g2.jpg">
+ <div class="a it" style="z-index:10;left:62px;top:96px;font-size:48px;left:330px">você não sente falta</div>
+ <div class="a H fit" data-w="700" style="z-index:10;left:330px;top:160px">do passado.</div>
+ <img class="fg" src="f2.png">
+ <div class="shade" style="height:560px;background:linear-gradient(0deg,rgba(29,15,58,.94) 0%,rgba(29,15,58,.8) 50%,rgba(29,15,58,0) 100%)"></div>
+ <div class="a osd" style="left:56px;top:50px;z-index:40"><svg><use href="#rew"/></svg>REW</div>
+ <div class="a it" style="z-index:30;left:62px;right:62px;top:1000px;font-size:50px">Sente falta de <span style="color:var(--yl)">como você se sentia</span> nele.</div>
+ <div class="a t" style="z-index:30;left:62px;right:62px;top:1140px">Mais leve, mais curioso, com menos peso nas costas. É isso que a saudade tenta te dizer.</div>
+ <div class="scan"></div><div class="grain"></div>
+</section>
+
+<!-- A3 Naruto no balanço -->
+<section class="p" id="s3">
+ <img class="bg" src="g3.jpg">
+ <div class="shade" style="top:0;bottom:auto;height:520px;background:linear-gradient(180deg,rgba(29,15,58,.8) 0%,rgba(29,15,58,.5) 55%,rgba(29,15,58,0) 100%)"></div>
+ <div class="shade" style="height:560px;background:linear-gradient(0deg,rgba(29,15,58,.95) 0%,rgba(29,15,58,.82) 50%,rgba(29,15,58,0) 100%)"></div>
+ <div class="a osd" style="left:56px;top:50px"><svg><use href="#pause"/></svg>PAUSE</div>
+ <div class="a H fit" data-w="956" style="z-index:30;left:60px;top:140px">a memória</div>
+ <div class="a H fit" style="z-index:30;left:60px;top:262px;color:var(--yl)">edita.</div>
+ <div class="a t" style="z-index:30;left:62px;right:62px;top:960px">A psicologia chama de <b>retrospecção rósea</b>: a gente lembra do passado mais bonito do que ele foi, e corta as partes chatas.</div>
+ <div class="a it" style="z-index:30;left:62px;right:62px;top:1160px;font-size:44px">O Naruto do balanço também tinha dias difíceis. Você também tinha.</div>
+ <div class="track" style="top:610px;height:28px"></div>
+ <div class="scan"></div><div class="grain"></div>
+</section>
+
+<!-- A4 Eren -->
+<section class="p" id="s4">
+ <img class="bg" src="g4.jpg">
+ <div class="shade" style="height:640px;background:linear-gradient(0deg,rgba(29,15,58,.96) 0%,rgba(29,15,58,.86) 55%,rgba(29,15,58,0) 100%)"></div>
+ <div class="a osd" style="left:56px;top:46px;z-index:40"><svg><use href="#ff"/></svg>FF</div>
+ <div class="a it" style="z-index:30;left:62px;top:842px;font-size:48px">quem você era</div>
+ <div class="a H fit" data-w="956" style="z-index:30;left:60px;top:910px;font-size:150px">não sumiu.</div>
+ <div class="a t" style="z-index:30;left:62px;right:62px;top:1070px"><b>Virou base.</b> O Eren de 10 anos não fazia ideia do que vinha. Você também não. E mesmo assim chegou até aqui, carregando o que aprendeu com aquela versão.</div>
+ <div class="scan"></div><div class="grain"></div>
+</section>
+
+<!-- A5 soquinho -->
+<section class="p" id="s5">
+ <img class="bg" src="g5.jpg">
+ <div class="shade" style="height:820px;background:linear-gradient(0deg,rgba(29,15,58,.96) 0%,rgba(29,15,58,.9) 62%,rgba(29,15,58,0) 100%)"></div>
+ <div class="a osd" style="left:56px;top:50px"><svg><use href="#rec"/></svg>REC</div>
+ <div class="a H fit" data-w="956" style="z-index:30;left:60px;top:640px">grave de novo</div>
+ <div class="a" style="z-index:30;left:62px;right:62px;top:800px;display:flex;flex-direction:column;gap:30px">
+  <div style="display:flex;gap:24px"><div class="num">01</div><div class="t"><b>Descubra do que é a saudade.</b> Da leveza? Dos amigos? Da curiosidade? Dá nome a ela.</div></div>
+  <div style="display:flex;gap:24px"><div class="num">02</div><div class="t"><b>Traga de volta uma coisa pequena.</b> A música, o desenho, o jogo, a caminhada sem rumo.</div></div>
+  <div style="display:flex;gap:24px"><div class="num">03</div><div class="t"><b>Chame alguém daquela época.</b> Uma mensagem já reabre a porta.</div></div>
+ </div>
+ <div class="scan"></div><div class="grain"></div>
+</section>
+
+<!-- A6 Gojo de costas -->
+<section class="p" id="s6">
+ <img class="bg" src="g6.jpg">
+ <div class="shade" style="top:0;bottom:auto;height:620px;background:linear-gradient(180deg,rgba(29,15,58,.8) 0%,rgba(29,15,58,.5) 60%,rgba(29,15,58,0) 100%);z-index:2"></div>
+ <div class="a" style="z-index:30;left:575px;top:130px;width:460px">
+  <div class="H fit" data-w="440">o que</div><br>
+  <div class="H fit" data-w="440" style="margin-top:6px;color:var(--yl)">você fazia</div>
+  <div class="it" style="font-size:44px;margin-top:16px">aos 15 anos e parou de fazer?</div>
+ </div>
+ <img class="fg" src="f6.png">
+ <div class="shade" style="height:330px;background:linear-gradient(0deg,rgba(29,15,58,.95) 0%,rgba(29,15,58,.8) 50%,rgba(29,15,58,0) 100%)"></div>
+ <div class="a osd" style="left:56px;top:50px;z-index:40"><svg><use href="#stop"/></svg>STOP</div>
+ <div class="a osd" style="z-index:40;right:56px;top:50px;color:var(--yl)">me conta ↓</div>
+ <div class="a t" style="z-index:30;left:62px;right:62px;bottom:120px;font-weight:700">Salva pra lembrar quem você é.</div>
+ <div class="a t" style="z-index:30;left:62px;right:62px;bottom:70px;font-size:26px;opacity:.9">Siga @darkgoodvibes</div>
+ <div class="a date" style="right:60px;bottom:70px">DEZ. 08 2026</div>
+ <div class="scan"></div><div class="grain"></div>
+</section>
+
+<script>
+document.fonts.ready.then(()=>{
+ document.querySelectorAll('[data-w]').forEach(el=>{
+  const w=+el.dataset.w; const fs=parseFloat(getComputedStyle(el).fontSize);
+  el.style.fontSize=(fs*w/el.getBoundingClientRect().width)+'px';
+ });
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=r))).then(()=>document.body.dataset.ready=1);
+});
+</script>
+</body></html>

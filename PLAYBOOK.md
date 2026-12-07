@@ -310,3 +310,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - Texto escuro em área clara com brilho branco suave; texto branco em área escura ou com degradê na base. Nunca retângulo.
 - Conferir recorte em 100% antes de enviar (sem serrilhado, sem halo).
 - 07/12 v2 (cenas claras full-bleed + texto) também reprovada ("sem graça, textos/fontes, imagens, cores"). Dono escolheu a direção ESCURO/CINEMA: frames reais escuros com color grading, slides como "cenas" com timecode, título de cinema, legenda amarela de filme, granulado. Fonte: assets/novo_estilo/descansar.html.
+- 07/12 v3 (escuro/cinema) APROVADA ("agora sim"). Dono pediu mais 2 "totalmente diferentes" pra ajustar: 08/12 em estilo VHS (assets/novo_estilo/saudade_vhs.html) e 09/12 em estilo mangá P&B + vermelho (assets/novo_estilo/ansiedade_manga.html). Esperar o retorno do dono sobre esses dois antes de definir o padrão dos próximos.
