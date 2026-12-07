@@ -24,6 +24,7 @@ Prefira imagens em que o personagem aparece inteiro (corpo inteiro ou meio corpo
 
 
 ## ROBÔ DE PUBLICAÇÃO NO GITHUB (04/12)
+- ATUALIZAÇÃO 07/12: o agendamento do GitHub chega ~5h atrasado todo dia (rodou 23:42/00:02), então não serve pra postar às 18:40. A rotina do Claude agora roda às 18:38 e PUBLICA ela mesma; o robô do GitHub fica só como reserva manual (Run workflow) e nunca publica fora das 18h–22h.
 - `.github/workflows/publicar.yml` roda todo dia às 18:40 (Brasília) e executa `tools/daily.py`: publica `posts/<hoje>/` se houver slides + legenda, sem `"segurar": true` e sem `published.json`; atualiza history.json, runs.json e o painel e faz commit. Usa o segredo do repositório `META_TOKEN`.
 - Em 04/12 o agendamento do GitHub não disparou (comum no primeiro dia ou com o GitHub sobrecarregado); por isso há uma 2ª tentativa às 18:55. Antes de publicar como reserva, conferir que não há execução do robô na fila/rodando (`gh api 'repos/jacksonarcanjo/insta-carrosseis/actions/runs?per_page=5'`).
 - O Claude roda às 19:10: faz `git pull`; se hoje já tem `published.json`, só confere. Se o robô falhou (sem segredo, erro de API), publica como reserva. Depois prepara o rascunho de AMANHÃ e envia ao dono.
