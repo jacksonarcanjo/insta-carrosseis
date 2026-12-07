@@ -2,9 +2,14 @@
  "theme": "Quando você sente falta de quem você era",
  "formato": "personagem",
  "manual": true,
- "tema": "volta à fórmula de 01–06/12: papel amassado colorido (laranja, creme, roxo, azul), personagem recortado grande, título Poppins 800 minúsculo no alto com palavra atrás/na frente do personagem, notas em Caveat, sol/raios, ondas, estrelinhas e rabiscos. Versões cinema, VHS e mangá reprovadas em 07/12",
+ "tema": "volta à fórmula de 01–06/12: papel amassado colorido (laranja, creme, roxo, azul), personagem recortado grande, título Poppins 800 minúsculo no alto com palavra atrás/na frente do personagem, notas em Caveat, sol/raios, ondas, estrelinhas e rabiscos. Versões cinema, VHS e mangá reprovadas em 07/12. v2 mais criativa a pedido do dono: recorte com contorno branco de adesivo, retícula, texto japonês vertical (título do anime), fita adesiva, folha de caderno com lista editada/riscada, ficha de pedido de entrega com carimbo, lua de pôster da Kiki, kanji do nome da Chihiro riscado, número gigante vazado atrás do Jiji, balão de fala e envelopes",
  "fontes": "poppins 800 + caveat",
- "refs": [],
+ "refs": [
+  "pinterest: pôsteres de anime com tipografia/recorte e retícula",
+  "pinterest: pôsteres Kiki (lua cheia + silhueta)",
+  "pinterest: pôster A Viagem de Chihiro com nome/kanji",
+  "pinterest: scrapbook de anime (fita, caderno, adesivos)"
+ ],
  "personagens": [
   "Geto",
   "Kiki",
