@@ -2,20 +2,14 @@
  "theme": "Quando você sente falta de quem você era",
  "formato": "personagem",
  "manual": true,
- "tema": "v4: cada slide reconstrói a ESTRUTURA de uma referência de designer/psicóloga do Pinterest (papel rasgado vermelho + print P&B + etiquetas; fundo de estrelas + foto com moldura + estrela dourada + laço + selo de cera; papel rosa + título serifado com capitular + janela em 3 painéis P&B com o do meio colorido + faixa ondulada; serifa verde/azul + flores azuis reais + cena em retícula azul + personagem; fundo verde + serifa itálica + etiqueta com seta + buquê; título arredondado + personagem grande + orquídeas, laço e estrelas douradas), com texto e cenas próprios",
- "fontes": "fraunces + nunito + lobster",
- "refs": [
-  "pinterest @psicobeatrizroberts (Kiki, Frieren, Totoro)",
-  "pinterest Psi Rosa Costa (Zenitsu, papel rasgado P&B)",
-  "pinterest Leticia Souza (Maomao P&B)",
-  "pinterest \"Não é sobre piratas\""
- ],
+ "tema": "colagem colorida (v1 aprovada pelo dono, \"curti bastante\"): papel amassado laranja/creme/roxo/azul, personagem recortado grande, título Poppins 800 minúsculo no alto com palavra atrás do personagem, notas em Caveat, ondas, estrelinhas e rabiscos. Sem sol/raios atrás do personagem (dono achou feio). v2 (efeitos), v3/v4 (estilo refs de designers) e capas A/B/C reprovadas em 07/12",
+ "fontes": "poppins 800 + caveat",
+ "refs": [],
  "personagens": [
   "Geto",
   "Kiki",
   "Mitsuha",
   "Chihiro",
   "Jiji"
- ],
- "segurar": true
+ ]
 }
