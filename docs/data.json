@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T22:47:05+00:00",
+ "gerado_em": "2026-12-07T22:55:06+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 33,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwGbK2G8&_nc_oc=AdpqqnTMVnWjDPu6N-pavCr8S-eB78aCx_NCGc-rUxTY1oaeWCThfAMjUdskhhq_tpw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=AwvzOSO6adZRb6u0CBp-7w&oh=00_AQXV-YlE48TH7u-IIl_9UEyJYTLhdwVXxg4AQbgD8DJ2Kw&oe=6B1D169E",
+  "media_count": 31,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwFr7p0h&_nc_oc=Adq0cMbmq4HCtk2OuEwr96uYlNfzRBWHCLO_8FmwpNYlODvp60_R3jiJrfpF82YCHDc&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=CJybaTOMXa6pRHfJP53Lcg&oh=00_AQVWMGJLI9D36cnOOhjclpLTxAf5FxOqAYSwNtNaG9hqtw&oe=6B1D169E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -98,16 +98,22 @@
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
+   "data": "2026-12-07",
+   "quando": "07/12/2026 (rascunho)",
+   "status": "rascunho",
+   "mensagem": "Procrastinar não é preguiça — novo, aguardando aprovação do dono para publicar hoje"
+  },
+  {
    "data": "2026-12-08",
    "quando": "08/12/2026 (rascunho)",
    "status": "rascunho",
    "mensagem": "Ansiedade antes de dormir — fórmula nova aprovada, antecipado: sai 08/12 às 18:38"
   },
   {
-   "data": "2026-12-07",
+   "data": "2026-12-07 (excluído 2)",
    "quando": "07/12/2026 19:46",
-   "status": "ok",
-   "mensagem": "Quando você sente falta de quem você era (publicado pelo Claude, no lugar do excluído)",
+   "status": "excluido",
+   "mensagem": "Quando você sente falta de quem você era — publicado e excluído pelo dono (já tinha sido excluído antes); pasta em arquivo/2026-12-07b_saudade_excluido",
    "link": "https://www.instagram.com/p/DgqiQ-5mJM1/"
   },
   {
@@ -342,25 +348,9 @@
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-07/slide_05.jpg",
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-07/slide_06.jpg"
    ],
-   "legenda": "Às vezes bate uma saudade estranha: não de um lugar ou de uma época, mas de você mesmo. Daquela versão que ria mais fácil, que tinha curiosidade por tudo, que não carregava tanto peso.\n\nNa maioria das vezes, a saudade não é do passado em si. É de como você se sentia nele. E ela costuma apontar pra algo que ficou pelo caminho: leveza, amigos, tempo livre, um hobby.\n\nMas sendo honesto: a memória edita. A gente lembra dos verões e esquece das inseguranças. Aquela versão também tinha dias difíceis. Você não precisa voltar a ser quem era, só pode trazer de volta o que te fazia bem.\n\nTeste essa semana: escolha uma coisa pequena que você fazia aos 15 anos e faça de novo, nem que seja por 20 minutos.\n\nO que você fazia aos 15 anos e parou de fazer? 👇\n\nSalva pra lembrar quem você é.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#saudade #nostalgia #saudemental #autoconhecimento #psicologia #anime #jujutsukaisen #geto #ghibli #kikisdeliveryservice #kiminonawa #spiritedaway",
-   "tema": "Quando você sente falta de quem você era",
-   "publicado": {
-    "id": "17896268118621671",
-    "permalink": "https://www.instagram.com/p/DgqiQ-5mJM1/",
-    "timestamp": "2026-12-07T22:46:53+0000",
-    "username": "darkgoodvibes"
-   },
-   "personagens": [
-    "Geto",
-    "Kiki",
-    "Mitsuha",
-    "Chihiro",
-    "Jiji"
-   ],
-   "metricas": {
-    "curtidas": 0,
-    "comentarios": 0
-   }
+   "legenda": "Você não é preguiçoso por deixar tudo pra depois. Na maioria das vezes, é outra coisa. 🍃\n\nSabe aquele dia em que você senta pra fazer e, cinco minutos depois, tá limpando o quarto, reorganizando a playlist, lendo sobre um assunto que nem te interessa? Não é falta de vontade de fazer as coisas. É falta de vontade de sentir o que aquela coisa traz.\n\nPor trás da enrolação quase sempre tem alguma emoção difícil: medo de entregar algo ruim, a sensação de que não vai dar conta, a cobrança de fazer perfeito, ou simplesmente um tédio que pesa. O cérebro aprende rápido que adiar dá um alívio imediato, e repete.\n\nO problema é que o alívio dura pouco. A tarefa continua lá, agora com prazo menor e com culpa junto. E é aí que muita gente erra o remédio: tenta resolver na base da bronca, se chamando de vagabundo, de fraco. Só que bronca é mais desconforto, e desconforto é justamente o que te faz fugir.\n\nIsso não significa passar pano pra tudo. Significa trocar a pergunta. Em vez de \"por que eu sou assim?\", tenta \"o que exatamente nessa tarefa me incomoda?\". Quando você dá nome, fica menor.\n\nSendo honesto: se a trava aparece em quase tudo, há muito tempo, pode ter cansaço, ansiedade ou TDAH no meio. Buscar ajuda profissional não é exagero.\n\nNinguém vence o medo de uma vez. Vence de cinco em cinco minutos.\n\nSalva pra ler da próxima vez que travar.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#procrastinacao #produtividade #saudemental #psicologia #autoconhecimento #anime #naruto #shikamaru #onepunchman #bocchitherock #gintama",
+   "tema": "Procrastinar não é preguiça",
+   "publicado": null
   },
   {
    "pasta": "2026-12-06",

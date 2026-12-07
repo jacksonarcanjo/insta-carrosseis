@@ -1,15 +1,15 @@
 {
- "theme": "Quando você sente falta de quem você era",
+ "theme": "Procrastinar não é preguiça",
  "formato": "personagem",
  "manual": true,
- "tema": "colagem colorida (v1 aprovada pelo dono, \"curti bastante\"): papel amassado laranja/creme/roxo/azul, personagem recortado grande, título Poppins 800 minúsculo no alto com palavra atrás do personagem, notas em Caveat, ondas, estrelinhas e rabiscos. Sem sol/raios atrás do personagem (dono achou feio). v2 (efeitos), v3/v4 (estilo refs de designers) e capas A/B/C reprovadas em 07/12",
+ "tema": "colagem colorida (padrão aprovado) laranja/creme/roxo/azul, recorte grande sem borda, poppins 800 + caveat, ondas e brilhos; fórmula nova 'uma cena' (14h → é emoção → o ciclo → pra hoje + nuance → fechamento), sem pergunta no final",
  "fontes": "poppins 800 + caveat",
  "refs": [],
  "personagens": [
-  "Geto",
-  "Kiki",
-  "Mitsuha",
-  "Chihiro",
-  "Jiji"
- ]
+  "Shikamaru",
+  "Saitama",
+  "Bocchi",
+  "Gintoki"
+ ],
+ "segurar": true
 }

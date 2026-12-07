@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>procrastinar</title>
+<style>
+@font-face{font-family:Po;font-weight:400;src:url(poppins-latin-400-normal.woff2)}
+@font-face{font-family:Po;font-weight:500;src:url(poppins-latin-500-normal.woff2)}
+@font-face{font-family:Po;font-weight:600;src:url(poppins-latin-600-normal.woff2)}
+@font-face{font-family:Po;font-weight:700;src:url(poppins-latin-700-normal.woff2)}
+@font-face{font-family:Po;font-weight:800;src:url(poppins-latin-800-normal.woff2)}
+@font-face{font-family:Cv;font-weight:700;src:url(caveat-latin-700-normal.woff2)}
+:root{--nv:#1f2552;--li:#b9a6e8;--cr:#fff1dc;--bu:#ffd84a;--pk:#ff9fc0;--sk:#7cc8f2;--or:#ff6a2b;--pl:#2b1240}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#555;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;flex:none}
+.a{position:absolute}
+.nv{background:#1f2552;color:var(--cr)}
+.li{background:#b9a6e8;color:var(--nv)}
+.crm{background:#fbe9cf;color:var(--nv)}
+.bu{background:#ffd84a;color:var(--nv)}
+.or{background:#ff6a2b;color:var(--cr)}
+.plm{background:#2b1240;color:var(--cr)}
+.sky{background:#78c2ee;color:var(--pl)}
+.crp{background:#fbe9cf;color:var(--pl)}
+.sh-p{text-shadow:7px 7px 0 var(--pl)}
+.sh-o{text-shadow:7px 7px 0 var(--or)}
+.crum{inset:0;z-index:1;pointer-events:none;mix-blend-mode:multiply;opacity:.5}
+.nv .crum{mix-blend-mode:soft-light;opacity:.7}
+.vig{inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 75% 70% at 50% 50%,transparent 50%,rgba(15,12,45,.34))}
+.grain{inset:0;z-index:40;pointer-events:none;opacity:.3;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.05' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.6 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+.hd{z-index:30;top:46px;font:600 21px Po;letter-spacing:.04em;opacity:.85}
+.T{font:800 120px/.95 Po;letter-spacing:-.045em;white-space:nowrap}
+.g{font:700 52px/1.05 Cv}
+.t{font:400 30px/1.42 Po}
+.t b{font-weight:700}
+.c{left:0;right:0;text-align:center}
+.ch{filter:drop-shadow(0 22px 34px rgba(15,12,45,.42))}
+.svg{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.mk{background:linear-gradient(transparent 52%,var(--bu) 52%,var(--bu) 90%,transparent 90%);padding:0 6px}
+.mkp{background:linear-gradient(transparent 52%,rgba(255,159,192,.95) 52%,rgba(255,159,192,.95) 90%,transparent 90%);padding:0 6px}
+.mkl{background:linear-gradient(transparent 52%,rgba(185,166,232,.95) 52%,rgba(185,166,232,.95) 90%,transparent 90%);padding:0 6px}
+.tag{z-index:30;font:600 22px Po;letter-spacing:.05em;opacity:.8}
+.sh-n{text-shadow:7px 7px 0 var(--nv)}
+.sh-l{text-shadow:7px 7px 0 #6b55b8}
+.q{font:700 40px/1.2 Po;letter-spacing:-.02em}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter>
+ <filter id="dsh"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0f0c2d" flood-opacity=".35"/></filter>
+ <symbol id="spark" viewBox="-50 -50 100 100"><path d="M0 -50 C6 -12 12 -6 50 0 C12 6 6 12 0 50 C-6 12 -12 6 -50 0 C-12 -6 -6 -12 0 -50Z" fill="currentColor"/></symbol>
+ <symbol id="heart" viewBox="-50 -50 100 100"><path d="M0 40 C-60 0 -40 -45 0 -18 C40 -45 60 0 0 40Z" fill="currentColor"/></symbol>
+ <symbol id="moon" viewBox="-50 -50 100 100"><path d="M18 -46 A48 48 0 1 0 46 22 A38 38 0 1 1 18 -46Z" fill="currentColor"/></symbol>
+</defs></svg>
+
+<!-- 1 capa -->
+<section class="p or" id="s1">
+ <div class="a crum" data-seed="12"></div><div class="a vig"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">1/6</div>
+ <div class="a g" style="left:90px;top:118px;font-size:66px;z-index:12;transform:rotate(-5deg);color:var(--bu)">spoiler:</div>
+ <div class="a T c" style="top:200px;font-size:158px;z-index:4">procrastinar</div>
+ <div class="a T c sh-p" style="top:368px;font-size:124px;z-index:4;color:var(--bu)">não é preguiça.</div>
+ <img class="a ch" src="shikagrass.png" style="right:0;bottom:0;height:820px;z-index:6">
+ <div class="a g" style="left:80px;top:700px;width:300px;font-size:46px;z-index:12;transform:rotate(-6deg);color:var(--cr)">(é outra coisa. e tem jeito.)</div>
+ <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><g fill="none" stroke="#fff1dc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#rough)">
+  <path d="M150 860 C170 930 230 980 330 990"/><path d="M306 972 l26 18 l-22 22"/>
+  <path d="M110 1120 l26 -30 l14 34 l26 -32"/></g>
+  <use href="#spark" x="960" y="560" width="56" height="56" style="color:#ffd84a"/><use href="#spark" x="70" y="1000" width="44" height="44" style="color:#2b1240"/><use href="#spark" x="420" y="1220" width="36" height="36" style="color:#fff1dc"/></svg>
+ <div class="a grain"></div>
+</section>
+
+<!-- 2 14h -->
+<section class="p crp" id="s2">
+ <div class="a crum" data-seed="25"></div><div class="a vig" style="opacity:.45"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">2/6</div>
+ <div class="a g" style="left:70px;top:110px;font-size:72px;z-index:12;transform:rotate(-3deg);color:var(--or)">14h.</div>
+ <div class="a T" style="left:62px;top:200px;font-size:106px;z-index:4">a tarefa tá aberta.</div>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><path d="M0 1170 C220 1120 420 1210 640 1170 S960 1100 1080 1140 V1350 H0Z" fill="#78c2ee" filter="url(#dsh)"/></svg>
+ <img class="a ch" src="saitama.png" style="right:30px;bottom:60px;height:740px;z-index:6">
+ <svg class="svg" style="z-index:7" viewBox="0 0 1080 1350"><path d="M0 1240 C240 1200 460 1280 700 1240 S980 1180 1080 1210 V1350 H0Z" fill="#78c2ee"/></svg>
+ <div class="a t" style="left:70px;top:390px;width:560px;z-index:12">Você abre, olha… e de repente tá arrumando a gaveta, vendo mais um vídeo, respondendo mensagem que nem era urgente.</div>
+ <div class="a" style="left:70px;top:650px;width:470px;z-index:12;font:800 44px/1.18 Po;letter-spacing:-.02em">Qualquer coisa.<br><span class="mk">Menos aquilo.</span></div>
+ <div class="a g" style="left:70px;top:830px;width:440px;font-size:46px;z-index:12;transform:rotate(-3deg);color:var(--or)">e depois ainda chama isso de preguiça.</div>
+ <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="960" y="420" width="50" height="50" style="color:#ff6a2b"/><use href="#spark" x="900" y="490" width="26" height="26" style="color:#2b1240"/></svg>
+ <div class="a tag" style="left:60px;bottom:44px">One Punch Man · Saitama</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 3 emoção -->
+<section class="p plm" id="s3">
+ <div class="a crum" data-seed="38" style="opacity:.35"></div><div class="a vig"></div>
+ <svg class="svg" style="z-index:2" viewBox="0 0 1080 1350"><g id="stars3"></g></svg>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">3/6</div>
+ <div class="a g" style="left:70px;top:116px;font-size:64px;z-index:12;transform:rotate(-4deg);color:var(--pk)">a verdade é que</div>
+ <div class="a T sh-o" style="left:60px;top:194px;font-size:190px;z-index:4;color:var(--bu)">é emoção.</div>
+ <img class="a ch" src="bocchi5.png" style="right:-20px;bottom:0;height:680px;z-index:6">
+ <div class="a t" style="left:70px;top:420px;width:580px;z-index:12">Na psicologia, procrastinar é visto como um jeito de fugir de um desconforto: medo de errar, de não ficar bom, de ser julgado. Ou só tédio.</div>
+ <div class="a t" style="left:70px;top:700px;width:400px;z-index:12">Você não foge da tarefa. <b style="color:var(--bu)">Foge do que ela te faz sentir.</b></div>
+ <div class="a g" style="left:70px;top:930px;width:400px;font-size:46px;z-index:12;transform:rotate(-3deg);color:var(--pk)">adiar dá alívio na hora. por isso vicia.</div>
+ <div class="a tag" style="left:60px;bottom:44px">Bocchi the Rock! · Bocchi</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 4 ciclo -->
+<section class="p sky" id="s4">
+ <div class="a crum" data-seed="47"></div><div class="a vig" style="opacity:.5"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">4/6</div>
+ <div class="a g" style="left:70px;top:114px;font-size:64px;z-index:12;transform:rotate(-3deg);color:var(--cr)">e aí vem a culpa.</div>
+ <div class="a T" style="left:62px;top:190px;font-size:190px;z-index:12">o ciclo.</div>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><path d="M0 1150 C220 1100 420 1190 640 1150 S960 1080 1080 1120 V1350 H0Z" fill="#fbe9cf" filter="url(#dsh)"/></svg>
+ <img class="a ch" src="gin5.png" style="right:0;top:800px;width:740px;z-index:6">
+ <div class="a t" style="left:70px;top:430px;width:620px;z-index:12">Você adia, se sente mal por ter adiado, e a tarefa fica ainda mais pesada. <b>Mais peso, mais vontade de fugir.</b></div>
+ <div class="a" style="left:70px;top:640px;width:620px;z-index:12;font:800 42px/1.18 Po;letter-spacing:-.02em">Se cobrar mais não resolve.<br><span class="mk">Entender o que trava, sim.</span></div>
+ <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="980" y="420" width="50" height="50" style="color:#fff1dc"/><use href="#heart" x="120" y="900" width="46" height="46" style="color:#ff6a2b"/></svg>
+ <div class="a tag" style="left:60px;bottom:44px">Gintama · Gintoki</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 5 pra hoje -->
+<section class="p crp" id="s5">
+ <div class="a crum" data-seed="58"></div><div class="a vig" style="opacity:.45"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">5/6</div>
+ <div class="a g" style="left:70px;top:112px;font-size:64px;z-index:12;transform:rotate(-3deg);color:var(--or)">pra hoje:</div>
+ <div class="a T" style="left:62px;top:196px;font-size:124px;z-index:12">diminui a porta.</div>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><path d="M0 1140 C200 1090 380 1170 560 1130 S900 1080 1080 1120 V1350 H0Z" fill="#ff6a2b" filter="url(#dsh)"/></svg>
+ <img class="a ch" src="saitread.png" style="right:0;bottom:0;height:640px;z-index:6">
+ <div class="a t" style="left:70px;top:390px;width:920px;z-index:12">Não pensa em “fazer o trabalho”. Pensa no menor passo possível: <b class="mk">abrir o arquivo</b>, escrever uma frase, separar o material.</div>
+ <div class="a t" style="left:70px;top:560px;width:520px;z-index:12">Põe 10 minutos no relógio e só começa. <b>Começar baixa o medo.</b> E depois de começar, continuar fica bem mais fácil.</div>
+ <div class="a g" style="left:70px;top:830px;font-size:46px;z-index:12;transform:rotate(-2deg);color:var(--or)">e sendo honesto...</div>
+ <div class="a t" style="left:70px;top:894px;width:500px;z-index:12;font-size:26px;line-height:1.4;opacity:.9">Se você trava em tudo, sempre, pode ser cansaço, ansiedade ou outra coisa, como TDAH. Vale conversar com um profissional.</div>
+ <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="980" y="130" width="46" height="46" style="color:#ff6a2b"/><use href="#spark" x="620" y="1180" width="36" height="36" style="color:#fff1dc"/></svg>
+ <div class="a tag" style="left:60px;bottom:44px;color:var(--cr)">One Punch Man · Saitama</div>
+ <div class="a grain"></div>
+</section>
+
+<!-- 6 fechamento -->
+<section class="p or" id="s6">
+ <div class="a crum" data-seed="69"></div><div class="a vig"></div>
+ <div class="a hd" style="left:60px">@darkgoodvibes</div><div class="a hd" style="right:60px">6/6</div>
+ <svg class="svg" style="z-index:3" viewBox="0 0 1080 1350"><circle cx="770" cy="1150" r="320" fill="#fff1dc" filter="url(#dsh)"/></svg>
+ <div class="a g" style="left:70px;top:116px;font-size:72px;z-index:12;transform:rotate(-4deg);color:var(--bu)">lembra disso:</div>
+ <div class="a T" style="left:66px;top:220px;font-size:80px;line-height:1.05;z-index:12;white-space:normal;width:960px">você não é preguiçoso. <span style="color:var(--bu)">só tá com medo</span> de alguma coisa.</div>
+ <img class="a ch" src="bocchi12.png" style="right:90px;bottom:0;height:700px;z-index:6">
+ <div class="a t" style="left:70px;top:580px;width:430px;z-index:12">E medo a gente não vence na marra. <b>Vence de pouquinho, um passo por vez.</b></div>
+ <div class="a g" style="left:70px;top:860px;width:400px;font-size:50px;z-index:12;transform:rotate(-4deg);color:var(--bu)">começar pequeno também é começar.</div>
+ <svg class="svg" style="z-index:8" viewBox="0 0 1080 1350"><use href="#spark" x="500" y="760" width="50" height="50" style="color:#ffd84a"/><use href="#heart" x="120" y="1060" width="56" height="56" style="color:#fff1dc"/><use href="#spark" x="980" y="560" width="40" height="40" style="color:#fff1dc"/></svg>
+ <div class="a t" style="left:70px;top:1200px;width:400px;font-size:24px;line-height:1.45;z-index:12;color:var(--cr)">salva pra ler quando travar<br>siga <b>@darkgoodvibes</b></div>
+ <div class="a grain"></div>
+</section>
+<script>
+document.querySelectorAll('.crum').forEach(el=>{const sd=el.dataset.seed;el.innerHTML=`<svg width="1080" height="1350"><filter id="cr${sd}" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".011" numOctaves="5" seed="${sd}"/><feDiffuseLighting lighting-color="#fff" surfaceScale="5" diffuseConstant="1.15"><feDistantLight azimuth="225" elevation="40"/></feDiffuseLighting></filter><rect width="1080" height="1350" filter="url(#cr${sd})"/></svg>`});
+function stars(id,n,h){const g=document.getElementById(id);let s='';for(let i=0;i<n;i++){const x=(i*397+53)%1080,y=(i*211+31)%h,r=(i%5==0)?3:1.6;s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff1dc" opacity="${.3+(i%4)*.15}"/>`}g.innerHTML=s}
+stars('stars3',60,800);
+document.fonts.ready.then(()=>{document.body.dataset.ready=1});
+</script>
+</body></html>

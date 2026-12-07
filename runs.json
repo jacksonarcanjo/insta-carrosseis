@@ -163,10 +163,10 @@
   "link": "https://www.instagram.com/p/Dgqag6QnCkn/"
  },
  {
-  "data": "2026-12-07",
+  "data": "2026-12-07 (excluído 2)",
   "quando": "07/12/2026 19:46",
-  "status": "ok",
-  "mensagem": "Quando você sente falta de quem você era (publicado pelo Claude, no lugar do excluído)",
+  "status": "excluido",
+  "mensagem": "Quando você sente falta de quem você era — publicado e excluído pelo dono (já tinha sido excluído antes); pasta em arquivo/2026-12-07b_saudade_excluido",
   "link": "https://www.instagram.com/p/DgqiQ-5mJM1/"
  },
  {
@@ -174,5 +174,11 @@
   "quando": "08/12/2026 (rascunho)",
   "status": "rascunho",
   "mensagem": "Ansiedade antes de dormir — fórmula nova aprovada, antecipado: sai 08/12 às 18:38"
+ },
+ {
+  "data": "2026-12-07",
+  "quando": "07/12/2026 (rascunho)",
+  "status": "rascunho",
+  "mensagem": "Procrastinar não é preguiça — novo, aguardando aprovação do dono para publicar hoje"
  }
 ]

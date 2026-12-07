@@ -327,4 +327,6 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - Evitar lista numerada "3 dicas" em todo post; dicas podem vir em prosa curta.
 - Nuance honesta num slide (ex.: "se acontece quase toda noite, vale conversar com um profissional").
 - Último slide: frase de fechamento + salva/siga. **Sem pergunta, sem "comenta aqui embaixo".**
+- 07/12: o dono excluiu o post "saudade de quem você era" (colagem v1) do Instagram duas vezes; NÃO republicar esse tema/esses slides.
+  Também evitar repetir tema dos últimos dias (ex.: "ansiedade antes de dormir" ficou parecido com o de 06/12 "A paz que não faz sentido").
 
