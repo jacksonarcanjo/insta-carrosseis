@@ -2,8 +2,8 @@
  "theme": "A culpa de descansar",
  "formato": "personagem",
  "manual": true,
- "tema": "cenas reais em alta resolução ocupando o slide inteiro (céu, mar brilhando, travesseiro, campo); título gigante condensado por trás do personagem (máscara), texto encaixado nas áreas livres da cena, rabiscos à mão, granulado. v1 (diorama de papel) reprovada em 07/12: fundos, encaixe de texto e qualidade das imagens",
- "fontes": "big shoulders display + fraunces itálico + nunito + caveat",
+ "tema": "escuro/cinema: frames reais de anime em alta com color grading (sombras azuladas, luz quente, vinheta), cada slide é uma \"cena\" com timecode em mono, título de cinema condensado (às vezes atrás do personagem), legenda amarela estilo filme, granulado e flare. v1 (diorama de papel) e v2 (cenas claras full-bleed) reprovadas em 07/12",
+ "fontes": "bebas neue + playfair display itálico + barlow condensed + ibm plex mono",
  "refs": [
   "r129",
   "r123",
@@ -11,8 +11,9 @@
  ],
  "personagens": [
   "Nanami",
-  "Shikamaru",
-  "Gintoki",
-  "Natsume"
+  "Spike Spiegel",
+  "Guts",
+  "Frieren",
+  "Thorfinn"
  ]
 }

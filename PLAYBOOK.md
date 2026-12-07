@@ -309,3 +309,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - Título gigante atrás do personagem só quando a sobreposição cobre no máx. ~30% das letras; se cobrir mais, o texto vai na frente (ou recorta a máscara só na parte que atrapalha).
 - Texto escuro em área clara com brilho branco suave; texto branco em área escura ou com degradê na base. Nunca retângulo.
 - Conferir recorte em 100% antes de enviar (sem serrilhado, sem halo).
+- 07/12 v2 (cenas claras full-bleed + texto) também reprovada ("sem graça, textos/fontes, imagens, cores"). Dono escolheu a direção ESCURO/CINEMA: frames reais escuros com color grading, slides como "cenas" com timecode, título de cinema, legenda amarela de filme, granulado. Fonte: assets/novo_estilo/descansar.html.
