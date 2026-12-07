@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>cine</title>
+<style>
+@font-face{font-family:B;src:url(bebas-neue-latin-400-normal.woff2)}
+@font-face{font-family:P;font-style:italic;font-weight:400;src:url(playfair-display-latin-400-italic.woff2)}
+@font-face{font-family:P;font-style:italic;font-weight:700;src:url(playfair-display-latin-700-italic.woff2)}
+@font-face{font-family:K;font-weight:500;src:url(barlow-condensed-latin-500-normal.woff2)}
+@font-face{font-family:K;font-weight:600;src:url(barlow-condensed-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(ibm-plex-mono-latin-500-normal.woff2)}
+:root{--w:#f4efe4;--y:#ffd54a;--am:#f0a83c}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;display:flex;flex-direction:column;gap:30px;padding:30px;align-items:center}
+.p{width:1080px;height:1350px;position:relative;overflow:hidden;color:var(--w);background:#05070c}
+.p>img{position:absolute;inset:0;width:1080px;height:1350px;display:block}
+.bg{z-index:1}.fg{z-index:20}
+.a{position:absolute}
+.grain{position:absolute;inset:0;z-index:60;pointer-events:none;opacity:.34;mix-blend-mode:overlay;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.6 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.leak{position:absolute;inset:0;z-index:55;pointer-events:none;mix-blend-mode:screen}
+.B{font:400 200px/.86 B;white-space:nowrap;display:inline-block;letter-spacing:.01em;color:var(--w);text-shadow:0 0 50px rgba(0,0,0,.45)}
+.P{font:italic 400 60px/1.1 P;color:var(--w);text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.P b{font-weight:700}
+.m{font:500 19px/1.3 M;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,239,228,.78)}
+.m i{font-style:normal;color:var(--am)}
+.k{font:500 31px/1.34 K;color:var(--w);text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.k b{font-weight:600;color:#fff}
+.sub{font:600 42px/1.22 K;color:var(--y);text-align:center;left:60px;right:60px;
+ text-shadow:0 0 2px #000,0 0 2px #000,2px 2px 0 #000,-2px 2px 0 #000,2px -1px 0 #000,-2px -1px 0 #000,0 4px 14px rgba(0,0,0,.8)}
+.sub.wh{color:#fff}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:#e0453a;margin-right:12px;vertical-align:1px;box-shadow:0 0 12px #e0453a}
+.flare{position:absolute;z-index:56;height:3px;pointer-events:none;mix-blend-mode:screen;
+ background:linear-gradient(90deg,transparent,rgba(120,180,255,.0) 10%,rgba(150,200,255,.85) 50%,rgba(120,180,255,0) 90%,transparent);filter:blur(1px);box-shadow:0 0 18px 4px rgba(110,170,255,.35)}
+.rule{display:inline-block;width:70px;height:2px;background:var(--am);vertical-align:middle;margin:0 16px 0 0}
+</style></head><body>
+
+
+<!-- 1 CAPA: Geto no fim de tarde -->
+<section class="p" id="s1">
+ <img class="bg" src="g1.jpg">
+ <div class="a m" style="z-index:30;left:70px;top:66px"><span class="dot"></span>cena 01 <i>·</i> 17:52 <i>·</i> fim de tarde</div>
+ <div class="a P" style="z-index:10;left:70px;top:150px;font-size:76px">saudade de</div>
+ <div class="a B" data-w="940" style="z-index:10;left:66px;top:250px">QUEM VOCÊ</div>
+ <div class="a B" style="z-index:10;left:66px;top:450px;font-size:230px;color:var(--am)">ERA</div>
+ <img class="fg" src="f1.png">
+ <div class="a sub" style="z-index:30;top:1150px">— Eu era mais leve antes.</div>
+ <div class="a m" style="z-index:30;left:70px;bottom:54px">@darkgoodvibes</div>
+ <div class="a m" style="z-index:30;right:70px;bottom:54px;color:var(--y)">arrasta →</div>
+ <div class="leak" style="background:radial-gradient(60% 40% at 100% 0%,rgba(240,140,90,.22),transparent 70%)"></div>
+ <div class="grain"></div>
+</section>
+
+<!-- 2 Kaneki antes -->
+<section class="p" id="s2">
+ <img class="bg" src="g2.jpg">
+ <div class="a m" style="z-index:30;left:66px;top:66px"><span class="dot"></span>cena 02 <i>·</i> antes de tudo</div>
+ <div class="a P" style="z-index:30;left:66px;top:130px;font-size:60px">você não sente falta</div>
+ <div class="a B" data-w="946" style="z-index:30;left:64px;top:208px">DO PASSADO.</div>
+ <div class="a P" style="z-index:30;left:66px;right:66px;top:1000px;font-size:50px">Sente falta de <b style="color:var(--am)">como você se sentia</b> nele.</div>
+ <div class="a k" style="z-index:30;left:66px;right:66px;top:1132px">Mais leve, mais curioso, com menos peso nas costas.</div>
+ <div class="a sub" style="z-index:30;top:1230px">A saudade aponta pro que ficou pelo caminho.</div>
+ <div class="grain"></div>
+</section>
+
+<!-- 3 Mitsuha e o cometa -->
+<section class="p" id="s3">
+ <img class="bg" src="g3.jpg">
+ <div class="a m" style="z-index:30;left:66px;top:66px"><span class="dot"></span>cena 03 <i>·</i> a noite do cometa</div>
+ <div class="a" style="z-index:30;left:56px;top:560px;width:460px">
+  <div class="B" data-w="430">A MEMÓRIA</div>
+  <div class="B" style="font-size:170px;color:var(--y);margin-top:6px">EDITA.</div>
+ </div>
+ <div class="a k" style="z-index:30;left:66px;width:480px;top:930px">A psicologia chama de <b>retrospecção rósea</b>: a gente lembra do passado mais bonito do que ele foi e corta as partes difíceis.</div>
+ <div class="a sub" style="z-index:30;top:1232px">Aquela versão também tinha dias ruins.</div>
+ <div class="flare" style="left:0;width:760px;top:300px;opacity:.6"></div>
+ <div class="grain"></div>
+</section>
+
+<!-- 4 Sasuke sob a lua -->
+<section class="p" id="s4">
+ <img class="bg" src="g4.jpg">
+ <div class="a m" style="z-index:30;left:66px;top:66px"><span class="dot"></span>cena 04 <i>·</i> lua cheia</div>
+ <div class="a" style="z-index:30;left:62px;top:420px;width:560px">
+  <div class="P" style="font-size:56px">quem você era</div>
+  <div class="B" data-w="540" style="margin-top:10px">NÃO SUMIU.</div>
+ </div>
+ <div class="a k" style="z-index:30;left:66px;right:66px;top:1060px"><b>Virou base.</b> Você chegou até aqui carregando o que aprendeu com aquela versão, inclusive o que doeu.</div>
+ <div class="a sub" style="z-index:30;top:1232px">Você não precisa voltar a ser. Só lembrar.</div>
+ <div class="leak" style="background:radial-gradient(35% 25% at 4% 10%,rgba(200,220,255,.2),transparent 70%)"></div>
+ <div class="grain"></div>
+</section>
+
+<!-- 5 estação na neve: 3 jeitos -->
+<section class="p" id="s5">
+ <img class="bg" src="g5.jpg">
+ <div class="a m" style="z-index:30;left:66px;top:66px"><span class="dot"></span>cena 05 <i>·</i> 23:10 <i>·</i> última estação</div>
+ <div class="a" style="z-index:30;left:64px;top:118px">
+  <div class="B" data-w="600">3 JEITOS DE TRAZER</div>
+  <div class="P" style="font-size:60px;margin-top:4px;color:var(--y)">de volta o que te fazia bem</div>
+ </div>
+ <div class="a" style="z-index:30;left:66px;right:66px;top:930px;display:flex;flex-direction:column;gap:22px">
+  <div style="display:flex;gap:26px;align-items:baseline"><div class="B" style="font-size:88px;color:var(--am);width:62px">01</div><div><div class="P" style="font-size:43px">dá nome à saudade.</div><div class="k" style="font-size:28px;opacity:.9">É da leveza? Dos amigos? Da curiosidade?</div></div></div>
+  <div style="display:flex;gap:26px;align-items:baseline"><div class="B" style="font-size:88px;color:var(--am);width:62px">02</div><div><div class="P" style="font-size:43px">traz de volta uma coisa pequena.</div><div class="k" style="font-size:28px;opacity:.9">A música, o desenho, o jogo, a caminhada sem rumo.</div></div></div>
+  <div style="display:flex;gap:26px;align-items:baseline"><div class="B" style="font-size:88px;color:var(--am);width:62px">03</div><div><div class="P" style="font-size:43px">chama alguém daquela época.</div><div class="k" style="font-size:28px;opacity:.9">Uma mensagem já reabre a porta.</div></div></div>
+ </div>
+ <div class="grain"></div>
+</section>
+
+<!-- 6 Takaki -->
+<section class="p" id="s6">
+ <img class="bg" src="g6.jpg">
+ <div class="a m" style="z-index:30;left:66px;top:66px"><span class="dot"></span>cena final</div>
+ <div class="a P" style="z-index:30;left:66px;right:66px;top:930px;font-size:58px">o que você fazia aos 15 anos e parou de fazer?</div>
+ <div class="a sub" style="z-index:30;top:1150px">me conta aqui embaixo ↓</div>
+ <div class="a m" style="z-index:30;left:0;right:0;text-align:center;bottom:50px">salva pra lembrar quem você é <i>·</i> siga @darkgoodvibes</div>
+ <div class="grain"></div>
+</section>
+
+<script>
+document.fonts.ready.then(()=>{
+ document.querySelectorAll('[data-w]').forEach(el=>{
+  const w=+el.dataset.w; const fs=parseFloat(getComputedStyle(el).fontSize);
+  el.style.fontSize=(fs*w/el.getBoundingClientRect().width)+'px';
+ });
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=r))).then(()=>document.body.dataset.ready=1);
+});
+</script>
+</body></html>

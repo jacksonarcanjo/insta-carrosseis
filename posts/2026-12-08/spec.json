@@ -2,14 +2,14 @@
  "theme": "Quando você sente falta de quem você era",
  "formato": "personagem",
  "manual": true,
- "tema": "fita VHS / memória: frames de anime em alta com cor de fita antiga (pretos levantados, magenta, RGB deslocado), scanlines, faixa de tracking, OSD de videocassete que muda a cada slide (PLAY, REW, PAUSE, FF, REC, STOP), data de filmadora, títulos grossos com aberração cromática, degradê roxo na base, texto atrás do personagem",
- "fontes": "archivo black + vt323 + work sans",
+ "tema": "escuro/cinema (padrão oficial): frames reais de anime em alta com color grading (sombras azuladas, luz quente, vinheta), cada slide é uma \"cena\" com timecode em mono, título de cinema condensado (às vezes atrás do personagem), legenda amarela estilo filme, granulado e flare. versões VHS/mangá reprovadas em 07/12",
+ "fontes": "bebas neue + playfair display itálico + barlow condensed + ibm plex mono",
  "refs": [],
  "personagens": [
-  "Gojo",
   "Geto",
-  "Naruto",
-  "Eren"
- ],
- "segurar": true
+  "Kaneki",
+  "Mitsuha",
+  "Sasuke",
+  "Takaki"
+ ]
 }

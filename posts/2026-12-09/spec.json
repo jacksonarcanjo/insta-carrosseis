@@ -2,12 +2,13 @@
  "theme": "Ansiedade antes de dormir",
  "formato": "personagem",
  "manual": true,
- "tema": "mangá preto e branco com vermelho: painéis reais de mangá em tela cheia, letreiro estilo mangá com contorno, onomatopeias em japonês em vermelho (ドクン, シーン, ぐるぐる, ゴロゴロ), balões de pensamento \"e se...?\", retícula vermelha, papel com granulado",
- "fontes": "bangers + zen kaku gothic new + reggae one",
+ "tema": "escuro/cinema (padrão oficial): frames reais de anime em alta com color grading (sombras azuladas, luz quente, vinheta), cada slide é uma \"cena\" com timecode em mono, título de cinema condensado (às vezes atrás do personagem), legenda amarela estilo filme, granulado e flare. versões VHS/mangá reprovadas em 07/12",
+ "fontes": "bebas neue + playfair display itálico + barlow condensed + ibm plex mono",
  "refs": [],
  "personagens": [
-  "Denji",
-  "Punpun"
- ],
- "segurar": true
+  "Shinji",
+  "Kousei",
+  "Bocchi",
+  "Taki"
+ ]
 }
