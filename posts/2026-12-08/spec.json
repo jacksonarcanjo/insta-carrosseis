@@ -1,14 +1,15 @@
 {
- "theme": "Ansiedade antes de dormir",
+ "theme": "Dizer não não é maldade",
  "formato": "personagem",
  "manual": true,
- "tema": "colagem colorida (padrão aprovado em 08/12), versão noite: papel amassado azul-marinho/lilás/creme/amarelo, recorte grande do personagem sem borda, título poppins 800 minúsculo com palavra atrás do personagem, anotações em caveat, ondas, brilhos e lua pequena. Sem sol/raios, sem borda de adesivo, sem texto japonês, sem código de barras, sem post-it",
+ "tema": "colagem colorida (padrão aprovado) rosa/creme/roxo/azul, recorte grande sem borda, poppins 800 + caveat, ondas e brilhos; fórmula 'uma cena' (sexta 22h → medo de perder → o preço → pra hoje + nuance → fechamento), sem pergunta no final",
  "fontes": "poppins 800 + caveat",
  "refs": [],
  "personagens": [
-  "Mob",
-  "Kenma",
-  "Anya"
+  "Tohru",
+  "Tanjiro",
+  "Yor",
+  "Frieren"
  ],
- "formula": "uma noite/uma cena: capa → 23h47 (a cena) → por que acontece → a armadilha (forçar piora) → o que fazer hoje + nuance honesta → frase de fechamento. Mais texto por slide, minimalista, sem pergunta/\"comenta\" no final"
+ "segurar": true
 }
