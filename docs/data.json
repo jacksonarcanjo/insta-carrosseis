@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T21:39:39+00:00",
+ "gerado_em": "2026-12-08T21:44:57+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 33,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=zmMdLAh85xEQ7kNvwHqc0d6&_nc_oc=AdoxB8BEgy_kkPkWq6SsqVKCw09EEtq6gGaR7_aHYZh6oR1Tt7iAo_5ZFQZhJqtT4ew&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=jiic9fTenUEk0G2y8nPVHw&oh=00_AQWTQ46JBDIomR8frPHZ7qxM6d0vqqxryyHTZ9mF9akcgQ&oe=6B1E2FDE",
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=zmMdLAh85xEQ7kNvwErBXcM&_nc_oc=AdpNlqDLdSCMZ5tom3Uc3_gDnu2B3t3KZ1lLcob1lMQpQ3R6eS53NdImHM5u5FXa7Hk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=QXLhDuvOBoN9icfTwGLePA&oh=00_AQWrVB_3LQsnFVHA-n3GIqZFEh_PGJP2_owGqD0iayl5Mg&oe=6B1E681E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -105,6 +105,12 @@
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-09",
+   "quando": "09/12/2026 (rascunho)",
+   "status": "rascunho",
+   "mensagem": "Quando a amizade acaba sem briga — rascunho, aguardando aprovação do dono"
+  },
   {
    "data": "2026-12-07",
    "quando": "07/12/2026 21:57",
@@ -334,6 +340,20 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-12-09",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-09/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-09/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-09/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-09/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-09/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-09/slide_06.jpg"
+   ],
+   "legenda": "Nem toda amizade termina com uma briga. Algumas só vão ficando em silêncio. 🍃\n\nVocê talvez conheça essa: alguém que já soube tudo da sua vida, com quem você falava todo dia, e que hoje virou um nome lá embaixo na lista de conversas. Não teve traição, não teve discussão. Teve rotina, mudança, cansaço, e um \"a gente se fala\" que ficou pra depois.\n\nIsso é muito mais comum do que parece. Boa parte das amizades nasce da convivência: mesma sala, mesmo bairro, mesmo trabalho. Quando a vida muda de endereço, o laço precisa de cuidado ativo, e nem sempre as duas pessoas têm energia pra isso ao mesmo tempo.\n\nA parte difícil é que, sem um motivo claro, a mente cria um. A gente começa a desconfiar de si, a reler mensagens antigas procurando o erro, ou a concluir que nunca foi tão importante assim pro outro. Quase sempre essa história é mais cruel do que a realidade.\n\nIsso não significa que toda amizade precisa ser resgatada, nem que você deve correr atrás sozinho pra sempre. Significa reconhecer que um afastamento pode ser só um afastamento, sem vilão. Às vezes uma mensagem curta reabre a porta. Às vezes não, e tudo bem também.\n\nSe você sente que sempre acaba ficando sozinho, vale conversar sobre isso com um profissional. Entender o padrão ajuda a mudar a história.\n\nO que foi bom continua tendo sido bom.\n\nSalva pra lembrar de alguém hoje.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#amizade #saudade #saudemental #psicologia #autoconhecimento #anime #anohana #menma #avozdosilencio #koenokatachi #animebrasil",
+   "tema": "Quando a amizade acaba sem briga",
+   "publicado": null
+  },
   {
    "pasta": "2026-12-08",
    "slides": [
