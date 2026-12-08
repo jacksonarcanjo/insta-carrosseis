@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T07:19:00+00:00",
+ "gerado_em": "2026-12-08T21:39:39+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 32,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwF9zqcv&_nc_oc=AdoQWsotWn0ju9w6wBhdWcuu5gJ4g0qUljGdBdcePn2I1eH6gF_V-cmgUGFz8jHaBUw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=3Hb3KkVrjqQS_oc0pip5aQ&oh=00_AQWdezOJTJW90zBtXCZt0kBDb7HPUJc1hGjtLuV9q0R74w&oe=6B1D169E",
+  "media_count": 33,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=zmMdLAh85xEQ7kNvwHqc0d6&_nc_oc=AdoxB8BEgy_kkPkWq6SsqVKCw09EEtq6gGaR7_aHYZh6oR1Tt7iAo_5ZFQZhJqtT4ew&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=jiic9fTenUEk0G2y8nPVHw&oh=00_AQWTQ46JBDIomR8frPHZ7qxM6d0vqqxryyHTZ9mF9akcgQ&oe=6B1E2FDE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -97,9 +97,13 @@
   "18132338135513960": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18134823532695769": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
    "data": "2026-12-07",
@@ -110,9 +114,10 @@
   },
   {
    "data": "2026-12-08",
-   "quando": "08/12/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "Dizer não não é maldade — aprovado, sai às 18:38"
+   "quando": "08/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Dizer não não é maldade (publicado pelo Claude)",
+   "link": "https://www.instagram.com/p/Dgs_V85DDJU/"
   },
   {
    "data": "2026-12-07 (excluído 2)",
@@ -341,7 +346,22 @@
    ],
    "legenda": "Tem gente que pede desculpa até quando é a outra pessoa que pisou no seu pé. 🤍\n\nVocê conhece o roteiro: alguém pede um favor, você já está no limite, e mesmo assim a resposta sai no automático. Depois vem aquele aperto, uma mistura de cansaço com irritação, e a sensação de que de novo ficou por último na sua própria lista.\n\nIsso tem raiz. Muita gente cresce num ambiente em que ser querido dependia de não incomodar: tirar boa nota, não reclamar, resolver tudo sozinho. O corpo aprende que agradar mantém as pessoas por perto. Por isso um simples \"não\" pode disparar culpa, coração acelerado, vontade de explicar demais.\n\nO detalhe é que ninguém consegue ser sempre disponível sem pagar com alguma coisa. Geralmente a conta chega em forma de cansaço, de impaciência com quem você ama, de relações em que você dá muito mais do que recebe.\n\nColocar limite não significa virar uma pessoa fria. Significa ser sincero sobre o que dá e o que não dá, antes que o ressentimento fale por você. E dá pra treinar aos poucos, começando pelos pedidos pequenos, com gente em quem você confia.\n\nSe mesmo assim a culpa for enorme toda vez, vale olhar pra isso com um profissional. Às vezes esse padrão tem história, e entender a história alivia.\n\nSer gentil com os outros não deveria custar sumir de você.\n\nSalva pra ler antes do próximo \"sim\" no automático.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#limites #autocuidado #saudemental #psicologia #autoconhecimento #anime #fruitsbasket #demonslayer #spyxfamily #frieren #animebrasil",
    "tema": "Dizer não não é maldade",
-   "publicado": null
+   "publicado": {
+    "id": "18134823532695769",
+    "permalink": "https://www.instagram.com/p/Dgs_V85DDJU/",
+    "timestamp": "2026-12-08T21:39:31+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Tohru",
+    "Tanjiro",
+    "Yor",
+    "Frieren"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-07",
