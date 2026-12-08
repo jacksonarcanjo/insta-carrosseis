@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T23:24:38+00:00",
+ "gerado_em": "2026-12-08T00:57:27+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 31,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwEFBRdC&_nc_oc=AdpnxpMgjknzA0yh8bSjEp2_EHdkrOFfQKYLBPu0ZMNkrZr2D6onCqw8o_WqcEXfEoM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=gVDZAuqgGg-0ej5IcBDylA&oh=00_AQWwQnxbq9f2MckAjd_ofQh-vuA2pkxz0MUS3wQAoSBn8w&oe=6B1D169E",
+  "media_count": 32,
+  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=vNF2jdYG-L8Q7kNvwF9zqcv&_nc_oc=AdoQWsotWn0ju9w6wBhdWcuu5gJ4g0qUljGdBdcePn2I1eH6gF_V-cmgUGFz8jHaBUw&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=3Hb3KkVrjqQS_oc0pip5aQ&oh=00_AQWdezOJTJW90zBtXCZt0kBDb7HPUJc1hGjtLuV9q0R74w&oe=6B1D169E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -93,21 +93,26 @@
   "17896268118621671": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18132338135513960": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
    "data": "2026-12-07",
-   "quando": "07/12/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "Procrastinar não é preguiça — novo, aguardando aprovação do dono para publicar hoje"
+   "quando": "07/12/2026 21:57",
+   "status": "ok",
+   "mensagem": "Procrastinar não é preguiça (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DgqxLZMDG2L/"
   },
   {
    "data": "2026-12-08",
    "quando": "08/12/2026 (rascunho)",
    "status": "rascunho",
-   "mensagem": "Dizer não não é maldade — novo (substitui \"ansiedade antes de dormir\", parecido demais com 06/12), aguardando aprovação"
+   "mensagem": "Dizer não não é maldade — aprovado, sai às 18:38"
   },
   {
    "data": "2026-12-07 (excluído 2)",
@@ -350,7 +355,22 @@
    ],
    "legenda": "Você não é preguiçoso por deixar tudo pra depois. Na maioria das vezes, é outra coisa. 🍃\n\nSabe aquele dia em que você senta pra fazer e, cinco minutos depois, tá limpando o quarto, reorganizando a playlist, lendo sobre um assunto que nem te interessa? Não é falta de vontade de fazer as coisas. É falta de vontade de sentir o que aquela coisa traz.\n\nPor trás da enrolação quase sempre tem alguma emoção difícil: medo de entregar algo ruim, a sensação de que não vai dar conta, a cobrança de fazer perfeito, ou simplesmente um tédio que pesa. O cérebro aprende rápido que adiar dá um alívio imediato, e repete.\n\nO problema é que o alívio dura pouco. A tarefa continua lá, agora com prazo menor e com culpa junto. E é aí que muita gente erra o remédio: tenta resolver na base da bronca, se chamando de vagabundo, de fraco. Só que bronca é mais desconforto, e desconforto é justamente o que te faz fugir.\n\nIsso não significa passar pano pra tudo. Significa trocar a pergunta. Em vez de \"por que eu sou assim?\", tenta \"o que exatamente nessa tarefa me incomoda?\". Quando você dá nome, fica menor.\n\nSendo honesto: se a trava aparece em quase tudo, há muito tempo, pode ter cansaço, ansiedade ou TDAH no meio. Buscar ajuda profissional não é exagero.\n\nNinguém vence o medo de uma vez. Vence de cinco em cinco minutos.\n\nSalva pra ler da próxima vez que travar.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#procrastinacao #produtividade #saudemental #psicologia #autoconhecimento #anime #naruto #shikamaru #onepunchman #bocchitherock #gintama",
    "tema": "Procrastinar não é preguiça",
-   "publicado": null
+   "publicado": {
+    "id": "18132338135513960",
+    "permalink": "https://www.instagram.com/p/DgqxLZMDG2L/",
+    "timestamp": "2026-12-08T00:57:16+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Shikamaru",
+    "Saitama",
+    "Bocchi",
+    "Gintoki"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-06",

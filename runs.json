@@ -173,12 +173,13 @@
   "data": "2026-12-08",
   "quando": "08/12/2026 (rascunho)",
   "status": "rascunho",
-  "mensagem": "Dizer não não é maldade — novo (substitui \"ansiedade antes de dormir\", parecido demais com 06/12), aguardando aprovação"
+  "mensagem": "Dizer não não é maldade — aprovado, sai às 18:38"
  },
  {
   "data": "2026-12-07",
-  "quando": "07/12/2026 (rascunho)",
-  "status": "rascunho",
-  "mensagem": "Procrastinar não é preguiça — novo, aguardando aprovação do dono para publicar hoje"
+  "quando": "07/12/2026 21:57",
+  "status": "ok",
+  "mensagem": "Procrastinar não é preguiça (publicado pelo Claude, aprovado pelo dono)",
+  "link": "https://www.instagram.com/p/DgqxLZMDG2L/"
  }
 ]
