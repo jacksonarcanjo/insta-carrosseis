@@ -2,12 +2,10 @@
  "theme": "Quando a amizade acaba sem briga",
  "formato": "personagem",
  "manual": true,
- "tema": "conversa de celular (nova ref Pinterest: iMessage/notas): cenas inteiras de anime em tela cheia (sem recorte), notificação, balões azul/cinza, digitando…, rascunho riscado, app Notas no fechamento; Inter Display 800 branco + cartões de vidro; fórmula uma cena, sem pergunta no final",
- "fontes": "inter display 800 + inter",
+ "tema": "cena de anime em tela cheia sem caixas/molduras; título gigante em serifa branca (Gloock) atrás dos personagens (recorte por cima = profundidade); frases curtas à mão (Nanum Pen) e corpo em Fraunces direto na imagem; fórmula uma cena, sem pergunta no final",
+ "fontes": "gloock + nanum pen script + fraunces",
  "refs": [],
  "personagens": [
-  "Jinta",
-  "Naruko",
   "Shoko",
   "Shoya",
   "Menma"
