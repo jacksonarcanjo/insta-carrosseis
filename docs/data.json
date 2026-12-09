@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T06:14:24+00:00",
+ "gerado_em": "2026-12-09T21:39:31+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 33,
-  "profile_picture_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=zmMdLAh85xEQ7kNvwErBXcM&_nc_oc=AdpNlqDLdSCMZ5tom3Uc3_gDnu2B3t3KZ1lLcob1lMQpQ3R6eS53NdImHM5u5FXa7Hk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=QXLhDuvOBoN9icfTwGLePA&oh=00_AQWrVB_3LQsnFVHA-n3GIqZFEh_PGJP2_owGqD0iayl5Mg&oe=6B1E681E",
+  "media_count": 34,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=zmMdLAh85xEQ7kNvwHSGm7p&_nc_oc=AdpCeFgvFAF_KogS6f_wrdG9UmcTyGwbB7urRf0TELCpJRbP9Ahi2XrvHa9NU-P9PEs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=IKCTQ3CIa3Eu2ymWNEn7kw&oh=00_AQW24Swn1qq8hxwGfMzlhxIo5yt0l66OWV4bvMBVYuAl6Q&oe=6B1F815E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -101,15 +101,20 @@
   "18134823532695769": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18083777627392990": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
   {
    "data": "2026-12-09",
-   "quando": "09/12/2026 (rascunho)",
-   "status": "rascunho",
-   "mensagem": "Quando a amizade acaba sem briga — rascunho, aguardando aprovação do dono"
+   "quando": "09/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "publicado pelo Claude",
+   "link": "https://www.instagram.com/p/DgvkHPID3Nl/"
   },
   {
    "data": "2026-12-07",
@@ -352,7 +357,21 @@
    ],
    "legenda": "Nem toda amizade termina com uma briga. Algumas só vão ficando em silêncio. 🍃\n\nVocê talvez conheça essa: alguém que já soube tudo da sua vida, com quem você falava todo dia, e que hoje virou um nome lá embaixo na lista de conversas. Não teve traição, não teve discussão. Teve rotina, mudança, cansaço, e um \"a gente se fala\" que ficou pra depois.\n\nIsso é muito mais comum do que parece. Boa parte das amizades nasce da convivência: mesma sala, mesmo bairro, mesmo trabalho. Quando a vida muda de endereço, o laço precisa de cuidado ativo, e nem sempre as duas pessoas têm energia pra isso ao mesmo tempo.\n\nA parte difícil é que, sem um motivo claro, a mente cria um. A gente começa a desconfiar de si, a reler mensagens antigas procurando o erro, ou a concluir que nunca foi tão importante assim pro outro. Quase sempre essa história é mais cruel do que a realidade.\n\nIsso não significa que toda amizade precisa ser resgatada, nem que você deve correr atrás sozinho pra sempre. Significa reconhecer que um afastamento pode ser só um afastamento, sem vilão. Às vezes uma mensagem curta reabre a porta. Às vezes não, e tudo bem também.\n\nSe você sente que sempre acaba ficando sozinho, vale conversar sobre isso com um profissional. Entender o padrão ajuda a mudar a história.\n\nO que foi bom continua tendo sido bom.\n\nSalva pra lembrar de alguém hoje.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#amizade #saudade #saudemental #psicologia #autoconhecimento #anime #anohana #menma #avozdosilencio #koenokatachi #animebrasil",
    "tema": "Quando a amizade acaba sem briga",
-   "publicado": null
+   "publicado": {
+    "id": "18083777627392990",
+    "permalink": "https://www.instagram.com/p/DgvkHPID3Nl/",
+    "timestamp": "2026-12-09T21:39:16+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Shoko",
+    "Shoya",
+    "Menma"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-08",
