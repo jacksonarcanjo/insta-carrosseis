@@ -330,3 +330,9 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - 07/12: o dono excluiu o post "saudade de quem você era" (colagem v1) do Instagram duas vezes; NÃO republicar esse tema/esses slides.
   Também evitar repetir tema dos últimos dias (ex.: "ansiedade antes de dormir" ficou parecido com o de 06/12 "A paz que não faz sentido").
 
+
+## Notas do dono (09/12)
+- REPROVADO: fontes "sem graça" (Inter/sans genérica no corpo do slide) e QUALQUER caixa/cartão/moldura/polaroid/balão sobre a imagem. Também reprovou o estilo "conversa de celular" (balões iMessage + cartões de vidro).
+- APROVADO (09/12, "amizade"): cena de anime em TELA CHEIA (frame real ampliado, sem recorte isolado), título GIGANTE em serifa branca (Gloock) ATRÁS dos personagens, com o recorte do personagem por cima para dar profundidade (cuidar para a palavra continuar legível); frases curtas à mão (Nanum Pen Script) e corpo em Fraunces direto na imagem, só com degradê escuro por baixo. Fonte: assets/novo_estilo/amizade_profundidade.html.
+- O dono gosta de títulos enormes que ocupam a tela, mas não gostou do vermelho nem da Bebas no teste. Testar fontes com personalidade (fontsource via npm pack) em vez de Inter/Poppins.
+- Não repetir o mesmo layout dois dias seguidos: variar a composição mantendo "sem caixas" e tipografia expressiva.
