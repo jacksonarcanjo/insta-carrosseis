@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T21:44:57+00:00",
+ "gerado_em": "2026-12-09T06:06:50+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -103,7 +103,7 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 400: Bad Request",
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-09",
