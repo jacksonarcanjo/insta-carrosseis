@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-09T21:39:31+00:00",
+ "gerado_em": "2026-12-10T09:56:46+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -107,13 +107,13 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 400: Bad Request",
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-09",
    "quando": "09/12/2026 18:39",
    "status": "ok",
-   "mensagem": "publicado pelo Claude",
+   "mensagem": "Quando a amizade acaba sem briga (publicado pelo Claude, aprovado pelo dono)",
    "link": "https://www.instagram.com/p/DgvkHPID3Nl/"
   },
   {
@@ -345,6 +345,20 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-12-10",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_06.jpg"
+   ],
+   "legenda": "Você não precisa fechar o ano com tudo resolvido. 🌌\n\nDezembro tem esse jeito de virar boletim. A gente pega a lista de janeiro (academia, livros, emprego novo, \"virar outra pessoa\") e confere item por item. O que não foi riscado vira prova de que o ano não valeu.\n\nSó que essa lista não mede o principal. Não mede a semana em que levantar da cama já foi uma vitória. Não mede a conversa difícil que você finalmente teve, o hábito ruim que você largou em silêncio, a vez em que você pediu ajuda em vez de aguentar sozinho.\n\nE tem as retrospectivas. Você vê o ano dos outros resumido em 15 segundos, com música bonita e só as melhores partes, e compara com o seu inteiro, com os dias ruins incluídos. Não é uma comparação justa. Ninguém posta o que doeu.\n\nUma troca que ajuda: em vez de listar o que você não conquistou, escreve o que você atravessou. Do que sobreviveu, o que aprendeu, quem ficou do seu lado.\n\nE sendo honesto: tem meta que vale levar pra janeiro. Fechar o ano em paz não é desistir dela. É parar de se punir por ela.\n\nSobreviver a um ano difícil também é vencer.\n\nSalva pra reler no dia 31.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#fimdeano #saudemental #autoconhecimento #ansiedade #psicologia #autocuidado #anime #frieren #violetevergarden #animebrasil",
+   "tema": "Você não precisa fechar o ano com tudo resolvido",
+   "publicado": null
+  },
   {
    "pasta": "2026-12-09",
    "slides": [
