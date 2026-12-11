@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T11:12:59+00:00",
+ "gerado_em": "2026-12-11T21:39:02+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 34,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=zmMdLAh85xEQ7kNvwHSGm7p&_nc_oc=AdpCeFgvFAF_KogS6f_wrdG9UmcTyGwbB7urRf0TELCpJRbP9Ahi2XrvHa9NU-P9PEs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=IKCTQ3CIa3Eu2ymWNEn7kw&oh=00_AQW24Swn1qq8hxwGfMzlhxIo5yt0l66OWV4bvMBVYuAl6Q&oe=6B1F815E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=xtfPyKJSuNMQ7kNvwFasUP9&_nc_oc=AdpgKrBOY_1TqyQJEJWo2oeK0UXJ606wRRMexw8LN8AGj5gh181wXjsLq-Tolqe5Wa0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=VsmePfVJMMQ1yzIFm2BuJQ&oh=00_AQUxz9fBcbgBvBPMyjtQ8yACGrOaQSEvK24RH72luoUyqw&oe=6B22245E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -67,7 +67,7 @@
    "comentarios": 0
   },
   "17935031661162482": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   "18402431560166066": {
@@ -83,7 +83,7 @@
    "comentarios": 0
   },
   "18472764868137848": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   },
   "17981744733172245": {
@@ -107,8 +107,22 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-11",
+   "quando": "11/12/2026 18:38",
+   "status": "pulado",
+   "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
+   "link": ""
+  },
+  {
+   "data": "2026-12-10",
+   "quando": "10/12/2026 18:38",
+   "status": "pulado",
+   "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
+   "link": ""
+  },
   {
    "data": "2026-12-09",
    "quando": "09/12/2026 18:39",
@@ -346,14 +360,14 @@
  ],
  "posts": [
   {
-   "pasta": "2026-12-10",
+   "pasta": "2026-12-12",
    "slides": [
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_01.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_02.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_03.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_04.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_05.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-10/slide_06.jpg"
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_06.jpg"
    ],
    "legenda": "Você não precisa fechar o ano com tudo resolvido. 🌌\n\nDezembro tem esse jeito de virar boletim. A gente pega a lista de janeiro (academia, livros, emprego novo, \"virar outra pessoa\") e confere item por item. O que não foi riscado vira prova de que o ano não valeu.\n\nSó que essa lista não mede o principal. Não mede a semana em que levantar da cama já foi uma vitória. Não mede a conversa difícil que você finalmente teve, o hábito ruim que você largou em silêncio, a vez em que você pediu ajuda em vez de aguentar sozinho.\n\nE tem as retrospectivas. Você vê o ano dos outros resumido em 15 segundos, com música bonita e só as melhores partes, e compara com o seu inteiro, com os dias ruins incluídos. Não é uma comparação justa. Ninguém posta o que doeu.\n\nUma troca que ajuda: em vez de listar o que você não conquistou, escreve o que você atravessou. Do que sobreviveu, o que aprendeu, quem ficou do seu lado.\n\nE sendo honesto: tem meta que vale levar pra janeiro. Fechar o ano em paz não é desistir dela. É parar de se punir por ela.\n\nSobreviver a um ano difícil também é vencer.\n\nSalva pra reler no dia 31.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#fimdeano #saudemental #autoconhecimento #ansiedade #psicologia #autocuidado #anime #frieren #violetevergarden #animebrasil",
    "tema": "Você não precisa fechar o ano com tudo resolvido",
@@ -468,7 +482,7 @@
     "Totoro"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
   },
@@ -582,7 +596,7 @@
     "Gojo"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
   },
