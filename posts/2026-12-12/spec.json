@@ -2,10 +2,11 @@
  "theme": "O forte também cansa",
  "formato": "personagem",
  "manual": true,
- "tema": "pôster de cores chapadas (vermelho/amarelo, um slide preto e o final amarelo) com grão; título gigante em Archivo Black condensado atrás do personagem recortado, com o mesmo título só em contorno por cima pra continuar legível; textos pequenos em Archivo Narrow; brilhinhos; ref escolhida pelo dono (pôster Gojo Satoru, nº 9); fórmula uma cena, sem pergunta no final",
- "fontes": "archivo 900 + archivo narrow 500/700",
+ "tema": "cenas de anime em tela cheia com tom de cinema azulado e grão; título que mistura serifa elegante (Instrument Serif, verde-limão) com palavra manuscrita brilhante e aberração cromática (Great Vibes); rótulos pequenos espaçados nos cantos, setinhas e pílulas; refs 6 e 7 escolhidas pelo dono; fórmula uma cena, sem pergunta no final",
+ "fontes": "instrument serif + great vibes + archivo 700",
  "refs": [
-  "pôster Gojo Satoru (ref 9 escolhida pelo dono)"
+  "ref 6 (cena azul com serifa + itálico e rótulos)",
+  "ref 7 (pôster de filme com título manuscrito brilhante)"
  ],
  "personagens": [
   "Gojo",

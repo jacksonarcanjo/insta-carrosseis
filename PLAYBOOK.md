@@ -340,4 +340,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 ## Notas do dono (12/12)
 - O rascunho "fim de ano" (Frieren, Fraunces editorial) foi reprovado: visual E texto.
 - Funcionou melhor mostrar um quadro numerado de referências e deixar o dono escolher antes de montar.
-- Referência escolhida: pôster de duas cores chapadas (vermelho + amarelo), título gigante em letra grossa condensada, personagem recortado na frente quebrando o título, título repetido só em contorno por cima pra continuar legível, textinhos pequenos e brilhos. Sem caixas.
+- 1ª tentativa (pôster vermelho/amarelo, ref 9) reprovada: "n curti". Depois o dono escolheu as refs 6 + 7: cena em tela cheia com tom de cinema, serifa elegante + palavra manuscrita brilhando, rótulos pequenos nos cantos.
