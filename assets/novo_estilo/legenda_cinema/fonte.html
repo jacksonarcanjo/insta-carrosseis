@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:QB;src:url(../fonts/fontsource-quicksand-5.3.1/files/quicksand-latin-700-normal.woff2)}
+@font-face{font-family:QL;src:url(../fonts/fontsource-quicksand-5.3.1/files/quicksand-latin-300-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;display:flex;flex-direction:column;gap:40px;padding:40px}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:#000}
+.s img{position:absolute;left:0;width:1080px;height:450px;display:block}
+.band{position:absolute;left:0;right:0;height:52px;background:rgba(38,36,34,.86);display:flex;align-items:center;justify-content:center;
+ font-family:QB;font-size:37px;letter-spacing:.035em;color:#F6E3BE;text-transform:uppercase;white-space:nowrap}
+.vt{position:absolute;font-family:QL;font-size:30px;line-height:1.18;color:rgba(255,248,236,.92);text-align:center;width:30px;text-shadow:0 1px 6px rgba(0,0,0,.35)}
+</style></head><body>
+<script>
+const S=[
+ {f:['c1a','c1b','c1c'],b:['as vitórias que ninguém vê','também contam.'],vl:'Fujino',vr:'Look Back'},
+ {f:['c2a','c2b','c2c'],b:['tem dia que vencer','é só não desistir de novo.'],vl:'Fujino',vr:'Kyomoto'},
+ {f:['c3a','c3b','c3c'],b:['ninguém aplaude','quem continua em silêncio.'],vl:'Fujino',vr:'Kyomoto'},
+ {f:['c4a','c4b','c4c'],b:['mas você sabe','o quanto custou chegar aqui.'],vl:'Fujino',vr:'Kyomoto'},
+ {f:['c5a','c5b','c5c'],b:['e sendo honesto: tem dia que não dá.','e tudo bem parar pra respirar.'],vl:'Fujino',vr:'Kyomoto'},
+ {f:['c6a','c6b','c6c'],b:['comemora o que só você viu.','continuar já é vencer.'],vl:'siga',vr:'@darkgoodvibes'},
+];
+S.forEach((d,i)=>{const s=document.createElement('div');s.className='s';s.id='s'+(i+1);
+ const vt=(w)=>[...w].map(c=>c===' '?'&nbsp;':c).join('<br>');
+ s.innerHTML=d.f.map((k,j)=>`<img src="fr/${k}.jpg" style="top:${j*450}px">`).join('')+
+ `<div class="band" style="top:${450-26}px"><span>${d.b[0]}</span></div><div class="band" style="top:${900-26}px"><span>${d.b[1]}</span></div>
+ <div class="vt" style="left:10px;top:14px">${vt(d.vl)}</div><div class="vt" style="right:10px;bottom:14px">${vt(d.vr)}</div>`;
+ document.body.appendChild(s);});
+document.fonts.ready.then(()=>{document.querySelectorAll('.band span').forEach(e=>{const w=e.getBoundingClientRect().width;if(w>1010){e.style.fontSize=(37*1010/w)+'px'}});
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.body.dataset.ready=1);});
+</script></body></html>
