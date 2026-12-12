@@ -341,3 +341,5 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - O rascunho "fim de ano" (Frieren, Fraunces editorial) foi reprovado: visual E texto.
 - Funcionou melhor mostrar um quadro numerado de referências e deixar o dono escolher antes de montar.
 - 1ª tentativa (pôster vermelho/amarelo, ref 9) reprovada: "n curti". Depois o dono escolheu as refs 6 + 7: cena em tela cheia com tom de cinema, serifa elegante + palavra manuscrita brilhando, rótulos pequenos nos cantos.
+- Estilos 6 e 7 feitos separados (cada um com cenas próprias; reaproveitar as mesmas imagens nos dois foi criticado: "as imagens não combinam"). APROVADO o estilo 7 (pôster de filme: rostos grandes esmaecidos em cima + silhuetas embaixo, brilho/RGB/glitch, título manuscrito fino com glow e traços de luz, textinhos em máquina de escrever). Pedido do dono: tirar "salva pra mandar pro forte do grupo" do último slide.
+- Lição: replicar a referência a fundo (posição de cada texto, efeito das fontes, edição da foto) e escolher imagens que sirvam pra aquele estilo específico.

@@ -2,16 +2,14 @@
  "theme": "O forte também cansa",
  "formato": "personagem",
  "manual": true,
- "tema": "cenas de anime em tela cheia com tom de cinema azulado e grão; título que mistura serifa elegante (Instrument Serif, verde-limão) com palavra manuscrita brilhante e aberração cromática (Great Vibes); rótulos pequenos espaçados nos cantos, setinhas e pílulas; refs 6 e 7 escolhidas pelo dono; fórmula uma cena, sem pergunta no final",
- "fontes": "instrument serif + great vibes + archivo 700",
+ "tema": "estilo pôster de filme (ref 7 'Fading Moment' escolhida e aprovada pelo dono): montagem com rostos grandes esmaecidos em cima e silhuetas/cena embaixo contra horizonte claro; brilho, separação RGB, faixa de glitch, vinheta e grão (tratamento em Python); título manuscrito fino (Ephesis) com glow e traços de luz; textinhos em fonte máquina de escrever (Courier Prime); fórmula uma cena, sem pergunta no final",
+ "fontes": "ephesis + courier prime",
  "refs": [
-  "ref 6 (cena azul com serifa + itálico e rótulos)",
-  "ref 7 (pôster de filme com título manuscrito brilhante)"
+  "ref 7 (pôster 'Fading Moment')"
  ],
  "personagens": [
   "Gojo",
   "Geto",
   "Yuji"
- ],
- "segurar": true
+ ]
 }
