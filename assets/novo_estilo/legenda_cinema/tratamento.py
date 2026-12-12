@@ -1,7 +1,7 @@
 import sys,numpy as np
 from PIL import Image,ImageFilter,ImageEnhance
 D=sys.argv[1]
-CY={'c1a':.45,'c1b':.5,'c1c':.5,'c2a':.5,'c2b':.5,'c2c':.5,'c3a':.6,'c3b':.55,'c3c':.55,'c4a':.4,'c4b':.45,'c4c':.6,'c5a':.45,'c5b':.5,'c5c':.5,'c6a':.5,'c6b':.5,'c6c':0.0}
+CY={'c1a':.45,'c1b':.5,'c1c':.5,'c2a':.5,'c2b':.5,'c2c':.5,'c3a':.6,'c3b':.55,'c3c':.55,'c4a':.4,'c4b':.45,'c4c':.6,'c5a':.45,'c5b':.5,'c5c':.5,'c6a':.5,'c6b':.5,'c6c':0.0,'x1':0.0}
 rng=np.random.default_rng(3)
 for k,cy in CY.items():
     im=Image.open(f'{D}/raw/{k}.png').convert('RGB')
