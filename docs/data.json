@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11T21:39:02+00:00",
+ "gerado_em": "2026-12-12T07:20:21+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 34,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=xtfPyKJSuNMQ7kNvwFasUP9&_nc_oc=AdpgKrBOY_1TqyQJEJWo2oeK0UXJ606wRRMexw8LN8AGj5gh181wXjsLq-Tolqe5Wa0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=VsmePfVJMMQ1yzIFm2BuJQ&oh=00_AQUxz9fBcbgBvBPMyjtQ8yACGrOaQSEvK24RH72luoUyqw&oe=6B22245E",
+  "media_count": 35,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=xtfPyKJSuNMQ7kNvwFdTwTy&_nc_oc=AdoyJWd9lkDt4THDVCuLrM6YcpKdwoIMarl3YDgt3X_krx7Y-sk-uZZFC9iAFUF08WY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=zhlK4EQaC9IVzljbCelvaQ&oh=00_AQV3W5YQn6lVl-p7Dxg6_SxH-a_w3EtQmrCuWM0C_HjZAA&oe=6B22CD1E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -105,10 +105,21 @@
   "18083777627392990": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18084236945561036": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-12",
+   "quando": "12/12/2026 04:20",
+   "status": "ok",
+   "mensagem": "O forte também cansa (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/Dg1wK-VDWpd/"
+  },
   {
    "data": "2026-12-11",
    "quando": "11/12/2026 18:38",
@@ -306,13 +317,6 @@
    "quando": "18/11/2026 18:41",
    "status": "erro",
    "mensagem": "Não publicado: a Meta bloqueou o acesso do app à API (erro 200 / 5258005 \"API access blocked\"). Sessão automática também não tinha permissão de push (corrigido)."
-  },
-  {
-   "data": "2026-11-18",
-   "quando": "18/11/2026 00:42",
-   "status": "ok",
-   "mensagem": "Post de estreia (publicado manualmente na configuração): Por que anime te motiva tanto?",
-   "link": "https://www.instagram.com/p/Df3kI8Doa1D/"
   }
  ],
  "fila": [
@@ -369,9 +373,23 @@
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_05.jpg",
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-12/slide_06.jpg"
    ],
-   "legenda": "Você não precisa fechar o ano com tudo resolvido. 🌌\n\nDezembro tem esse jeito de virar boletim. A gente pega a lista de janeiro (academia, livros, emprego novo, \"virar outra pessoa\") e confere item por item. O que não foi riscado vira prova de que o ano não valeu.\n\nSó que essa lista não mede o principal. Não mede a semana em que levantar da cama já foi uma vitória. Não mede a conversa difícil que você finalmente teve, o hábito ruim que você largou em silêncio, a vez em que você pediu ajuda em vez de aguentar sozinho.\n\nE tem as retrospectivas. Você vê o ano dos outros resumido em 15 segundos, com música bonita e só as melhores partes, e compara com o seu inteiro, com os dias ruins incluídos. Não é uma comparação justa. Ninguém posta o que doeu.\n\nUma troca que ajuda: em vez de listar o que você não conquistou, escreve o que você atravessou. Do que sobreviveu, o que aprendeu, quem ficou do seu lado.\n\nE sendo honesto: tem meta que vale levar pra janeiro. Fechar o ano em paz não é desistir dela. É parar de se punir por ela.\n\nSobreviver a um ano difícil também é vencer.\n\nSalva pra reler no dia 31.\nSiga @darkgoodvibes pra mais reflexões com anime.\n\n#fimdeano #saudemental #autoconhecimento #ansiedade #psicologia #autocuidado #anime #frieren #violetevergarden #animebrasil",
-   "tema": "Você não precisa fechar o ano com tudo resolvido",
-   "publicado": null
+   "legenda": "O forte também cansa.\n\nTodo grupo tem um. Aquele que resolve, que escuta, que faz piada quando o clima pesa. O que todo mundo procura quando dá ruim.\n\nE justamente por isso, quase ninguém pergunta como ele tá.\n\nO Gojo é \"o mais forte\" e sorri o tempo todo. O Geto também era forte, e foi quebrando por dentro sem que ninguém percebesse a tempo. Força não impede o cansaço, só esconde melhor.\n\nCarregar o peso dos outros junto com o seu, sem pausa, uma hora cobra. E normalmente não avisa antes.\n\nPor isso, se você é o forte do seu grupo: pede ajuda também. Ser forte não é aguentar tudo sozinho.\n\nE sendo honesto: nem todo mundo vai saber te segurar de volta. Tudo bem. Procura quem sabe, e se o peso estiver grande demais, um profissional.\n\nVocê não precisa ser o mais forte. Só precisa não carregar sozinho.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#jujutsukaisen #gojo #gojosatoru #geto #itadori #anime #animebrasil #saudemental #reflexao #amizade #darkgoodvibes",
+   "tema": "O forte também cansa",
+   "publicado": {
+    "id": "18084236945561036",
+    "permalink": "https://www.instagram.com/p/Dg1wK-VDWpd/",
+    "timestamp": "2026-12-12T07:20:02+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Gojo",
+    "Geto",
+    "Yuji"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-09",

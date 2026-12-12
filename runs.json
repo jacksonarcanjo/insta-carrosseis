@@ -203,5 +203,12 @@
   "status": "pulado",
   "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
   "link": ""
+ },
+ {
+  "data": "2026-12-12",
+  "quando": "12/12/2026 04:20",
+  "status": "ok",
+  "mensagem": "O forte também cansa (publicado pelo Claude, aprovado pelo dono)",
+  "link": "https://www.instagram.com/p/Dg1wK-VDWpd/"
  }
 ]
