@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:EP;src:url(../fonts/fontsource-ephesis-5.3.1/files/ephesis-latin-400-normal.woff2)}
+@font-face{font-family:CP;src:url(../fonts/fontsource-courier-prime-5.3.1/files/courier-prime-latin-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;display:flex;flex-direction:column;gap:40px;padding:40px}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:#0a0e1c;color:#fff}
+.s>img{position:absolute;inset:0;width:100%;height:100%}
+.tb{position:absolute;left:0;top:0;width:1080px}
+.ln{position:absolute;font-family:EP;white-space:nowrap;line-height:1;color:#fff;
+ text-shadow:-3px 0 rgba(255,70,110,.55),3px 0 rgba(70,200,255,.55),0 0 4px #fff,0 0 14px rgba(220,232,255,.95),0 0 38px rgba(150,180,255,.8),0 0 80px rgba(110,140,255,.55)}
+.stk{position:absolute;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95) 25%,#fff 60%,transparent);box-shadow:0 0 10px #fff,0 0 26px rgba(160,190,255,.9)}
+.cp{position:absolute;font-family:CP;font-size:25px;line-height:1.12;color:rgba(255,255,255,.92);text-shadow:0 0 8px rgba(160,190,255,.6),0 1px 6px rgba(0,0,0,.7)}
+</style></head><body>
+<script>
+const S=[
+ {l1:'O forte',l2:'também cansa',cy:560,fs:200,cl:['12.12 - 2026'],cr:['pra quem','segura todo mundo'],ly:880,ry:930},
+ {l1:'Todo grupo',l2:'tem um',cy:430,fs:190,cl:['resolve, escuta,','faz piada.'],cr:['ninguém pergunta','como ele tá.'],ly:720,ry:770},
+ {l1:'O peso',l2:'não aparece',cy:560,fs:190,cl:['sorri por fora.'],cr:['por dentro carrega','o dos outros','e o dele.'],ly:880,ry:930},
+ {l1:'Até que',l2:'quebra',cy:500,fs:210,cl:['força sem descanso','vira esgotamento.'],cr:['e não avisa','antes de chegar.'],ly:820,ry:870,shift:-150},
+ {l1:'Pede ajuda',l2:'também',cy:470,fs:190,cl:['e sendo honesto:','nem todo mundo vai','saber te segurar.'],cr:['procura quem sabe,','ou um profissional.'],ly:760,ry:830,shift:150},
+ {l1:'Você não precisa',l2:'ser o mais forte',cy:520,fs:150,cl:['salva pra mandar','pro forte do grupo.'],cr:['siga','@darkgoodvibes'],ly:840,ry:890},
+];
+S.forEach((d,i)=>{const s=document.createElement('div');s.className='s';s.id='s'+(i+1);
+ s.innerHTML=`<img src="out7/s${i+1}.jpg"><div class="tb"><div class="ln a">${d.l1}</div><div class="ln b">${d.l2}</div><div class="stk k1"></div><div class="stk k2"></div>
+ <div class="cp sig">${i==5?'':'@darkgoodvibes'}</div></div>
+ <div class="cp" style="left:100px;top:${d.ly}px">${d.cl.join('<br>')}</div>
+ <div class="cp" style="right:100px;top:${d.ry}px;text-align:left">${d.cr.join('<br>')}</div>
+ <div class="cp" style="left:0;right:0;bottom:44px;text-align:center;font-size:20px;opacity:.7">${'0'+(i+1)} / 06</div>`;
+ s._d=d;document.body.appendChild(s);});
+document.fonts.ready.then(()=>{
+ document.querySelectorAll('.s').forEach(s=>{const d=s._d,sh=d.shift||0;
+  const a=s.querySelector('.a'),b=s.querySelector('.b');[a,b].forEach(e=>e.style.fontSize=d.fs+'px');
+  const wa=a.getBoundingClientRect().width,wb=b.getBoundingClientRect().width;
+  // stagger: line1 right of center, line2 left of center (like ref)
+  const ax=Math.min(Math.max(540+sh-wa/2+90,60),1020-wa), bx=Math.min(Math.max(540+sh-wb/2-70,50),1030-wb);
+  const ay=d.cy-d.fs*0.95, by=d.cy-d.fs*0.25;
+  a.style.left=ax+'px';a.style.top=ay+'px';b.style.left=bx+'px';b.style.top=by+'px';
+  const k1=s.querySelector('.k1'),k2=s.querySelector('.k2');
+  k1.style.left=(ax-230)+'px';k1.style.top=(ay+d.fs*0.40)+'px';k1.style.width='250px';k1.style.transform='scaleX(-1)';
+  k2.style.left=(bx+wb-25)+'px';k2.style.top=(by+d.fs*0.66)+'px';k2.style.width=Math.max(120,Math.min(260,1080-(bx+wb-25)))+'px';
+  const g=s.querySelector('.sig');g.style.left=Math.min(ax+wa-120,830)+'px';g.style.top=(ay-8)+'px';
+ });
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.body.dataset.ready=1);
+});
+</script></body></html>

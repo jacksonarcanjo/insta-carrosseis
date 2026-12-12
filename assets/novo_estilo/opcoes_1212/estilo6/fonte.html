@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PF;src:url(../fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-400-normal.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:PF;src:url(../fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-ext-400-normal.woff2);unicode-range:U+0100-024F}
+@font-face{font-family:PFI;src:url(../fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-400-italic.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:PFI;src:url(../fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-ext-400-italic.woff2);unicode-range:U+0100-024F}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;display:flex;flex-direction:column;gap:40px;padding:40px}
+.s{--ac:#DCE854;--L:178px;--R:178px;position:relative;width:1080px;height:1350px;overflow:hidden;color:var(--ac);font-family:Inter;background:#1a2534}
+.s>img{position:absolute;inset:0;width:100%;height:100%}
+.dk{position:absolute;inset:0;background:linear-gradient(rgba(18,28,40,var(--d)) 0%,rgba(18,28,40,calc(var(--d)*.8)) 45%,rgba(18,28,40,calc(var(--d)*.3)) 70%,rgba(18,28,40,calc(var(--d)*.9)) 100%)}
+.sm{font-size:17px;letter-spacing:.01em;text-transform:uppercase;line-height:1.18}
+.sm b{font-weight:700}
+.topr{position:absolute;top:62px;left:81px;right:81px;display:flex;align-items:center}
+.topr .st{font-size:22px;letter-spacing:.02em;width:96px}
+.topr .st.r{text-align:right}
+.topr .mid{flex:1;display:flex;justify-content:space-between;align-items:center;padding:0 0 0 7px}
+.arr{position:absolute;font-size:24px;line-height:1;font-weight:300}
+.blk{position:absolute;left:var(--L);right:var(--R);top:250px;text-align:center}
+.blk .ln{width:86px;height:2px;background:var(--ac);margin:0 auto 18px}
+.ttl{font-family:PF;white-space:nowrap;letter-spacing:-.025em;line-height:1;margin-top:4px}
+.ttl i{font-family:PFI;font-style:normal;letter-spacing:-.02em}
+.ttl .dl{position:relative;display:inline-block}
+.ttl .dl svg{position:absolute;left:50%;top:.02em;width:.24em;height:.24em;transform:translateX(-50%)}
+.row{display:flex;justify-content:space-between;margin-top:14px}
+.mrow{position:absolute;left:var(--L);right:var(--R);display:flex;justify-content:space-between}
+.mrow div:last-child{text-align:right}
+.it{position:absolute;left:var(--L);right:var(--R);text-align:center;font-family:PF;font-size:38px;letter-spacing:-.01em;line-height:1.1}
+.it i{font-family:PFI;font-style:normal}
+.bot{position:absolute;left:81px;right:81px;bottom:62px;display:flex;justify-content:space-between;align-items:flex-end}
+.bot div{display:flex;flex-direction:column;gap:22px;width:300px}
+.bot div::before{content:"";width:30px;height:15px;border-radius:15px;background:var(--ac)}
+.bot div:nth-child(2){align-items:center;text-align:center}.bot div:nth-child(3){align-items:flex-end;text-align:right}
+.s .txt{text-shadow:0 1px 12px rgba(10,18,28,.45)}
+</style></head><body>
+<script>
+const SP='<svg viewBox="0 0 40 40"><path d="M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z" fill="#DCE854"/></svg>';
+const S=[
+ {img:'s1',d:.4,lab:'o forte do grupo',t:'Também <i>cansa</i>',row:['aquele','que','aguenta','tudo'],ml:['resolve, escuta,','<b>segura todo mundo</b>'],mr:['e quase ninguém','<b>segura ele</b>'],my:1010,it:'esse post é <i>pra ele</i>.',ity:1128},
+ {img:'s2',d:.42,lab:'repara no seu grupo',t:'Todo grupo tem <i>um</i>',row:['resolve','escuta','faz','piada'],ml:['sempre','<b>disponível</b>'],mr:['nunca','<b>pede nada</b>'],my:640,it:'e ninguém pergunta <i>como ele tá</i>.',ity:1128},
+ {img:'s3',d:.5,lab:'por fora, tudo bem',t:'O peso não <i>aparece</i>',row:['sorri','segue','aguenta'],ml:['por fora','<b>tudo certo</b>'],mr:['por dentro','<b>carregando dois</b>'],my:700,it:'carrega o <i>dos outros</i> e o <i>dele</i>.',ity:1128},
+ {img:'s4',d:.25,lab:'um dia',t:'Até que <i>quebra</i>',row:['força','sem','descanso','vira','esgotamento'],ml:['sem aviso,','<b>sem barulho</b>'],mr:['só para','<b>de aguentar</b>'],my:720,it:'e ninguém <i>viu chegar</i>.',ity:1128},
+ {img:'s5',d:.55,lab:'se você é o forte',t:'Pede ajuda <i>também</i>',row:['ser','forte','não','é','aguentar','sozinho'],ml:['e sendo','<b>honesto:</b>'],mr:['nem todo mundo','<b>vai saber te segurar</b>'],my:540,it:'procura <i>quem sabe</i>, ou <i>um profissional</i>.',ity:1128},
+ {img:'s6',d:.2,lab:'você não precisa ser o mais forte',t:'Div{i}de o <i>peso</i>',row:['ninguém','aguenta','tudo','sozinho'],ml:['salva pra mandar','<b>pro forte do grupo</b>'],mr:['e segue','<b>@darkgoodvibes</b>'],my:620,it:'você não precisa ser <i>o mais forte</i>.',ity:1128},
+];
+S.forEach((d,i)=>{const s=document.createElement('div');s.className='s';s.id='s'+(i+1);s.style.setProperty('--d',d.d);
+ const t=d.t.replace('{i}',`<span class="dl">ı${SP}</span>`);
+ s.innerHTML=`<img src="out6/${d.img}.jpg"><div class="dk"></div>
+ <div class="topr sm txt"><span class="st">✲✲✲</span><div class="mid"><span>sábado</span><span style="font-size:20px">❖</span><span>12/12</span></div><span class="st r">✲✲✲</span></div>
+ <div class="arr" style="left:178px;top:192px">↘</div><div class="arr" style="right:178px;top:192px">↙</div>
+ <div class="arr" style="left:178px;top:1136px">↗</div><div class="arr" style="right:178px;top:1136px">↖</div>
+ <div class="blk txt"><div class="ln"></div><div class="sm">${d.lab}</div><div class="ttl">${t}</div><div class="row sm">${d.row.map(w=>'<span>'+w+'</span>').join('')}</div></div>
+ <div class="mrow sm txt" style="top:${d.my}px"><div>${d.ml.join('<br>')}</div><div>${d.mr.join('<br>')}</div></div>
+ <div class="it txt" style="top:${d.ity}px">${d.it}</div>
+ <div class="bot sm txt"><div>o forte também cansa</div><div>© darkgoodvibes</div><div>jujutsu kaisen</div></div>`;
+ document.body.appendChild(s);});
+document.fonts.ready.then(()=>{
+ document.querySelectorAll('.ttl').forEach(e=>{e.style.fontSize='100px';e.style.display='inline-block';const w=e.getBoundingClientRect().width;e.style.fontSize=Math.min(100*724/w,150)+'px';e.style.display='block';});
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.body.dataset.ready=1);
+});
+</script></body></html>
