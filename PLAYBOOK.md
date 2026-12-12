@@ -336,3 +336,8 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - APROVADO (09/12, "amizade"): cena de anime em TELA CHEIA (frame real ampliado, sem recorte isolado), título GIGANTE em serifa branca (Gloock) ATRÁS dos personagens, com o recorte do personagem por cima para dar profundidade (cuidar para a palavra continuar legível); frases curtas à mão (Nanum Pen Script) e corpo em Fraunces direto na imagem, só com degradê escuro por baixo. Fonte: assets/novo_estilo/amizade_profundidade.html.
 - O dono gosta de títulos enormes que ocupam a tela, mas não gostou do vermelho nem da Bebas no teste. Testar fontes com personalidade (fontsource via npm pack) em vez de Inter/Poppins.
 - Não repetir o mesmo layout dois dias seguidos: variar a composição mantendo "sem caixas" e tipografia expressiva.
+
+## Notas do dono (12/12)
+- O rascunho "fim de ano" (Frieren, Fraunces editorial) foi reprovado: visual E texto.
+- Funcionou melhor mostrar um quadro numerado de referências e deixar o dono escolher antes de montar.
+- Referência escolhida: pôster de duas cores chapadas (vermelho + amarelo), título gigante em letra grossa condensada, personagem recortado na frente quebrando o título, título repetido só em contorno por cima pra continuar legível, textinhos pequenos e brilhos. Sem caixas.

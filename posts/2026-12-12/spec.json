@@ -1,15 +1,16 @@
 {
- "theme": "Você não precisa fechar o ano com tudo resolvido",
+ "theme": "O forte também cansa",
  "formato": "personagem",
  "manual": true,
- "tema": "cenas de anime em tela cheia sem caixas; tipografia editorial alinhada à esquerda misturando Fraunces Black + Instrument Serif itálico, anotações à mão (Reenie Beanie) com riscos desenhados; profundidade só onde o título fica legível; fórmula uma cena, sem pergunta no final",
- "fontes": "fraunces 900 + instrument serif italic + reenie beanie",
- "refs": [],
+ "tema": "pôster de cores chapadas (vermelho/amarelo, um slide preto e o final amarelo) com grão; título gigante em Archivo Black condensado atrás do personagem recortado, com o mesmo título só em contorno por cima pra continuar legível; textos pequenos em Archivo Narrow; brilhinhos; ref escolhida pelo dono (pôster Gojo Satoru, nº 9); fórmula uma cena, sem pergunta no final",
+ "fontes": "archivo 900 + archivo narrow 500/700",
+ "refs": [
+  "pôster Gojo Satoru (ref 9 escolhida pelo dono)"
+ ],
  "personagens": [
-  "Frieren",
-  "Violet",
-  "Fern",
-  "Stark"
+  "Gojo",
+  "Geto",
+  "Yuji"
  ],
  "segurar": true
 }

@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:A9;src:url(../fonts/fontsource-archivo-5.3.1/files/archivo-latin-900-normal.woff2)}
+@font-face{font-family:A7;src:url(../fonts/fontsource-archivo-5.3.1/files/archivo-latin-700-normal.woff2)}
+@font-face{font-family:AN;src:url(../fonts/fontsource-archivo-narrow-5.3.1/files/archivo-narrow-latin-500-normal.woff2)}
+@font-face{font-family:AN7;src:url(../fonts/fontsource-archivo-narrow-5.3.1/files/archivo-narrow-latin-700-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;display:flex;flex-direction:column;gap:40px;padding:40px}
+.s{--bg:#D8261C;--fg:#FFE500;position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--bg);color:var(--fg)}
+.s.dark{--bg:#14100f;--fg:#FFE500}
+.s.yel{--bg:#FFE500;--fg:#D8261C}
+.vig{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 50% 40%,transparent 45%,rgba(0,0,0,.28));pointer-events:none}
+.t{position:absolute;left:50px;z-index:2;font-family:A9;text-transform:uppercase;letter-spacing:-.05em;line-height:.86;transform:scaleY(1.16);transform-origin:top left;white-space:nowrap}
+.t span{display:block}
+.t.o{z-index:4;color:transparent;-webkit-text-stroke:2.5px var(--fg)}
+.fg{position:absolute;z-index:3;filter:contrast(1.06) saturate(.92)}
+.micro{position:absolute;top:46px;left:50px;right:50px;z-index:5;display:flex;justify-content:space-between;font-family:A7;font-size:15px;line-height:1.15}
+.micro div{width:210px}
+.micro div::after{content:"";display:block;width:10px;height:10px;background:var(--fg);margin-top:10px}
+.micro div:nth-child(2)::after{margin:10px auto 0}.micro div:nth-child(2){text-align:center}
+.micro div:nth-child(3)::after{margin:10px 0 0 auto}.micro div:nth-child(3){text-align:right}
+.b{position:absolute;z-index:5;font-family:AN;font-size:31px;line-height:1.18;width:430px}
+.b strong{font-family:AN7;font-weight:normal}
+.lab{position:absolute;z-index:5;font-family:A9;font-size:24px;letter-spacing:.02em;line-height:1}
+.lab small{display:block;font-family:A7;font-size:15px;letter-spacing:0;margin-top:5px}
+.lab::after{content:"";display:block;width:130px;height:2px;background:var(--fg);margin-top:8px}
+.lab.r{text-align:right}.lab.r::after{margin-left:auto}
+.num{position:absolute;z-index:5;font-family:A9;font-size:34px;line-height:.9;letter-spacing:-.02em}
+.sp{position:absolute;z-index:5;width:44px;height:44px}
+.grain{position:absolute;inset:0;z-index:9;pointer-events:none;opacity:.22;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.2 -.1'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.cta{position:absolute;z-index:5;font-family:A9;font-size:30px;line-height:1.05;letter-spacing:-.01em}
+</style></head><body>
+<!-- slides built by script -->
+<script>
+const SP='<svg viewBox="0 0 40 40"><path d="M20 0C21 13 27 19 40 20C27 21 21 27 20 40C19 27 13 21 0 20C13 19 19 13 20 0Z" fill="currentColor"/></svg>';
+const MICRO=['nem todo mundo que segura<br>está sendo segurado.','o mais forte do grupo<br>também tem dia ruim.','força não é<br>ausência de cansaço.'];
+const S=[
+ {cls:'',lines:['O forte','também','cansa.'],ttop:330,w:890,
+  img:{src:'c1.png',h:1480,left:250,bottom:-130},
+  b:[{x:50,y:1040,w:330,h:'Todo grupo tem<br>aquele que aguenta tudo.'},{x:700,y:1040,w:330,h:'Esse post é<br><strong>pra ele.</strong>',al:'right'}],
+  lab:['Aviso:','para quem segura todo mundo'],labr:['@darkgoodvibes','jujutsu kaisen'],num:'.01<br>/06',sp:[[520,262],[90,1180]]},
+ {cls:'',lines:['Todo','grupo','tem um.'],ttop:330,w:890,
+  img:{src:'c2.png',h:1050,left:120,bottom:0},
+  b:[{x:50,y:150,w:430,h:'Resolve, escuta,<br>faz piada.'},{x:600,y:150,w:430,h:'Ninguém pergunta<br><strong>como ele tá.</strong>',al:'right'}],
+  num:'.02<br>/06',sp:[[518,170]]},
+ {cls:'',lines:['O peso','não','aparece.'],ttop:330,w:890,
+  img:{src:'c3.png',h:1010,left:60,bottom:0},
+  b:[{x:50,y:150,w:430,h:'Sorri, faz joinha,<br>segue.'},{x:600,y:150,w:430,h:'Por dentro carrega<br><strong>o dos outros e o dele.</strong>',al:'right'}],
+  num:'.03<br>/06',sp:[[518,170]]},
+ {cls:'dark',lines:['Até que','quebra.'],ttop:380,w:890,
+  img:{src:'c4.png',h:1000,left:160,bottom:0},
+  b:[{x:50,y:150,w:430,h:'Força sem descanso<br>vira esgotamento.'},{x:600,y:150,w:430,h:'E ele não avisa<br><strong>antes de chegar.</strong>',al:'right'}],
+  num:'.04<br>/06',sp:[[518,170]]},
+ {cls:'',lines:['Pede','ajuda','também.'],ttop:330,w:890,
+  img:{src:'c5.png',h:1100,left:70,bottom:0},
+  b:[{x:50,y:150,w:430,h:'Ser forte não é<br><strong>aguentar sozinho.</strong>'},{x:560,y:150,w:470,h:'E sendo honesto: nem todo mundo vai saber te segurar. Procura quem sabe, ou um profissional.',al:'right'}],
+  num:'.05<br>/06',sp:[[518,170]]},
+ {cls:'yel',lines:['Você não','precisa ser','o mais forte.'],ttop:330,w:890,
+  img:{src:'c6.png',h:800,left:-192,bottom:0},
+  b:[{x:50,y:150,w:420,h:'Só precisa<br><strong>não carregar sozinho.</strong>'}],
+  ctar:'salva pra mandar<br>pro forte do seu grupo<br><span style="font-family:A7;font-size:22px">siga @darkgoodvibes</span>',
+  num:'.06<br>/06',sp:[[520,170]]},
+];
+S.forEach((d,i)=>{
+ const s=document.createElement('div');s.className='s '+d.cls;s.id='s'+(i+1);
+ let h='<div class="vig"></div>';
+ const tl=d.lines.map(l=>'<span>'+l+'</span>').join('');
+ h+=`<div class="t" data-w="${d.w}" style="top:${d.ttop}px">${tl}</div>`;
+ const im=d.img;h+=`<img class="fg" src="img/${im.src}" style="height:${im.h}px;left:${im.left}px;bottom:${im.bottom}px">`;
+ h+=`<div class="t o" data-w="${d.w}" style="top:${d.ttop}px">${tl}</div>`;
+ if(false)h+='<div class="micro">'+MICRO.map(m=>'<div>'+m+'</div>').join('')+'</div>';
+ (d.b||[]).forEach(b=>h+=`<div class="b" style="left:${b.x}px;top:${b.y}px;width:${b.w}px;text-align:${b.al||'left'}">${b.h}</div>`);
+ if(d.lab)h+=`<div class="lab" style="left:50px;top:250px">${d.lab[0]}<small>${d.lab[1]}</small></div>`;
+ if(d.labr)h+=`<div class="lab r" style="right:50px;top:250px">${d.labr[0]}<small>${d.labr[1]}</small></div>`;
+ h+=`<div class="num" data-num></div>`;
+ (d.sp||[]).forEach(p=>h+=`<div class="sp" style="left:${p[0]}px;top:${p[1]}px">${SP}</div>`);
+ if(d.ctar)h+=`<div class="cta" style="right:50px;top:150px;text-align:right">${d.ctar}</div>`;
+ h+='<div class="grain"></div>';
+ s.innerHTML=h;s.querySelector('[data-num]').innerHTML=d.num;s._d=d;document.body.appendChild(s);
+});
+document.fonts.ready.then(()=>{
+ document.querySelectorAll('.s').forEach(s=>{
+  s.querySelectorAll('.t').forEach(t=>{
+   const sp=[...t.children];t.style.fontSize='100px';
+   const mw=Math.max(...sp.map(x=>{x.style.display='inline-block';const w=x.getBoundingClientRect().width;x.style.display='block';return w}));
+   t.style.fontSize=(100*(+t.dataset.w)/mw)+'px';
+  });
+  // number next to end of title
+  const t=s.querySelector('.t'),r=t.getBoundingClientRect(),sr=s.getBoundingClientRect(),n=s.querySelector('.num');
+  const last=t.lastElementChild.getBoundingClientRect();
+  n.style.left=Math.min(last.right-sr.left+8,1080-90)+'px';n.style.top=(last.bottom-sr.top-80)+'px';
+ });
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.body.dataset.ready=1);
+});
+</script></body></html>
