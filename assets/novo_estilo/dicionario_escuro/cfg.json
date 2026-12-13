@@ -1,0 +1,74 @@
+{
+ "b1": {
+  "src": "cut/f1b.png",
+  "scale": 0.55,
+  "cx": 850,
+  "top": -154,
+  "fade": [
+   980,
+   1330
+  ],
+  "gmin": 0.06,
+  "mid": 0.58,
+  "gexp": 1.2
+ },
+ "b2": {
+  "src": "cut/v2.png",
+  "scale": 0.74,
+  "cx": 787,
+  "top": 284,
+  "floor": 1,
+  "gmin": 0.06,
+  "mid": 0.58,
+  "gexp": 1.2
+ },
+ "b3": {
+  "src": "cut2/t4c.png",
+  "scale": 0.4,
+  "cx": 396,
+  "top": 123,
+  "fade": [
+   640,
+   880
+  ],
+  "gmin": 0.06,
+  "mid": 0.58,
+  "gexp": 1.2
+ },
+ "b4": {
+  "src": "cut/tj.png",
+  "scale": 0.488,
+  "cx": 780,
+  "top": 178,
+  "floor": 1,
+  "gmin": 0.06,
+  "mid": 0.58,
+  "gexp": 1.2
+ },
+ "b5": {
+  "src": "cut/fl2c.png",
+  "scale": 0.6,
+  "cx": 817,
+  "top": -39,
+  "fade": [
+   620,
+   860
+  ],
+  "gmin": 0.06,
+  "mid": 0.58,
+  "gexp": 1.2
+ },
+ "b6": {
+  "src": "cut/m.png",
+  "scale": 0.55,
+  "cx": 700,
+  "top": -670,
+  "fade": [
+   700,
+   920
+  ],
+  "gmin": 0.06,
+  "mid": 0.58,
+  "gexp": 1.2
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "theme": "Palavras japonesas pra quando a vida pesa",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "estilo dicionário no escuro (ref 10 do quadro de referências): fundo preto, personagem recortado em preto e branco de alto contraste com luz lateral vindo da direita, névoa suave e reflexo no chão; à esquerda, embaixo, a palavra em serifa (Cormorant Garamond), pronúncia entre colchetes e definição de dicionário curta; sem kanji; nuance honesta no slide 4 (gaman tem limite); último slide com frase de fechamento + siga, sem pergunta",
+ "fontes": "cormorant garamond 500 (+ itálico no siga)",
+ "refs": ["ref 10 (Kaizen, personagem P&B com definição de dicionário)"],
+ "personagens": ["Frieren", "Violet Evergarden", "Thorfinn", "Tanjiro", "Mitsuha"],
+ "obra": "Frieren, Violet Evergarden, Vinland Saga, Demon Slayer, Your Name"
+}
