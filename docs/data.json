@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T09:19:19+00:00",
+ "gerado_em": "2026-12-13T21:39:57+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 35,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=xtfPyKJSuNMQ7kNvwFdTwTy&_nc_oc=AdoyJWd9lkDt4THDVCuLrM6YcpKdwoIMarl3YDgt3X_krx7Y-sk-uZZFC9iAFUF08WY&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=zhlK4EQaC9IVzljbCelvaQ&oh=00_AQV3W5YQn6lVl-p7Dxg6_SxH-a_w3EtQmrCuWM0C_HjZAA&oe=6B22CD1E",
+  "media_count": 36,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=xtfPyKJSuNMQ7kNvwF9aMjY&_nc_oc=AdoM69sO2zIDLG0lylsbFln-pPyE26Zqy5bjmK6vY1_T2VDcew-PIl2nu4XlbvEiwTo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=84edJt8_6yT0h9_H3V-iXA&oh=00_AQVfXifKRk_0MK7HJSY20PMaWQGaugDG4w7KZOTCRkzG3A&oe=6B24C75E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -109,10 +109,21 @@
   "18084236945561036": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17974296639198922": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-13",
+   "quando": "13/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "As vitórias que ninguém vê (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/Dg53V0iERVR/"
+  },
   {
    "data": "2026-12-12",
    "quando": "12/12/2026 04:20",
@@ -311,12 +322,6 @@
    "status": "ok",
    "mensagem": "Deus não desiste de você (publicado manualmente após a Meta liberar a API)",
    "link": "https://www.instagram.com/p/Df5yXieIWHC/"
-  },
-  {
-   "data": "2026-11-18",
-   "quando": "18/11/2026 18:41",
-   "status": "erro",
-   "mensagem": "Não publicado: a Meta bloqueou o acesso do app à API (erro 200 / 5258005 \"API access blocked\"). Sessão automática também não tinha permissão de push (corrigido)."
   }
  ],
  "fila": [
@@ -375,7 +380,20 @@
    ],
    "legenda": "As vitórias que ninguém vê também contam.\n\nNinguém viu quando você levantou da cama num dia em que tudo pesava. Ninguém aplaudiu quando você terminou aquilo que ia largar pela metade, ou quando segurou a vontade de desistir pela décima vez.\n\nEm Look Back, a Fujino passa anos desenhando sozinha no quarto. Dia após dia, sem plateia. O que muda a vida dela não é um grande momento, é a soma de todos os dias que ninguém estava olhando.\n\nCom a gente é igual. Tem dia que vencer é só não desistir de novo. E isso não é pouco.\n\nE sendo honesto: tem dia que não dá. Tudo bem parar, respirar e voltar amanhã. Descansar não apaga o caminho que você já fez.\n\nComemora o que só você viu. Continuar já é vencer.\n\nSalva esse post pra um dia difícil e segue @darkgoodvibes pra mais.\n\n#lookback #fujino #kyomoto #anime #animebrasil #reflexao #saudemental #motivacao #persistencia #darkgoodvibes",
    "tema": "As vitórias que ninguém vê",
-   "publicado": null
+   "publicado": {
+    "id": "17974296639198922",
+    "permalink": "https://www.instagram.com/p/Dg53V0iERVR/",
+    "timestamp": "2026-12-13T21:39:39+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Fujino",
+    "Kyomoto"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-12",
