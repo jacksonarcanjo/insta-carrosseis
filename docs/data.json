@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T09:43:58+00:00",
+ "gerado_em": "2026-12-14T21:39:18+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 36,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=xtfPyKJSuNMQ7kNvwF9aMjY&_nc_oc=AdoM69sO2zIDLG0lylsbFln-pPyE26Zqy5bjmK6vY1_T2VDcew-PIl2nu4XlbvEiwTo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=84edJt8_6yT0h9_H3V-iXA&oh=00_AQVfXifKRk_0MK7HJSY20PMaWQGaugDG4w7KZOTCRkzG3A&oe=6B24C75E",
+  "media_count": 37,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=2r8pSg1TGisQ7kNvwE2GB38&_nc_oc=Adq6NQyeiuYm2Tf3y0dCUAkNLy-UrG8TgNRAFv1vJlvvSMfxmsXWdj-mJYZgFA3d0jI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=WCmtEy-oPuI0b1XrejsZ-A&oh=00_AQXxi5U7ijCCorsiJvhnS0UkWMNMbbQAtZjm1taH09yOGA&oe=6B2618DE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -113,10 +113,21 @@
   "17974296639198922": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18167495947434379": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-14",
+   "quando": "14/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Palavras japonesas pra quando a vida pesa (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/Dg8cEOnm7y1/"
+  },
   {
    "data": "2026-12-13",
    "quando": "13/12/2026 18:39",
@@ -315,13 +326,6 @@
    "status": "ok",
    "mensagem": "Amizade que salva",
    "link": "https://www.instagram.com/p/Df8E5BDF3Q8/"
-  },
-  {
-   "data": "2026-11-18",
-   "quando": "18/11/2026 21:24",
-   "status": "ok",
-   "mensagem": "Deus não desiste de você (publicado manualmente após a Meta liberar a API)",
-   "link": "https://www.instagram.com/p/Df5yXieIWHC/"
   }
  ],
  "fila": [
@@ -380,7 +384,23 @@
    ],
    "legenda": "5 palavras japonesas pra quando a vida pesa.\n\nWabi-sabi: a beleza do que é imperfeito. A Violet aprendeu a escrever sobre amor com as mãos que a guerra tirou dela. Você não precisa estar inteiro pra ter valor.\n\nKaizen: melhorar um pouco a cada dia. O Thorfinn recomeçou do zero, plantando num campo que nem era dele. Ninguém muda a vida numa segunda-feira. Muda no acumulado.\n\nGaman: aguentar o difícil com paciência e dignidade. O Tanjiro é o retrato disso.\nE sendo honesto: aguentar não é engolir tudo calado. Pedir ajuda também é força. Até o gaman tem limite.\n\nMono no aware: a tristeza doce de saber que tudo passa. A Frieren só entendeu o valor dos dias com os amigos depois que eles passaram. Inclusive essa fase difícil vai passar.\n\nIchigo ichie: cada encontro acontece uma vez só. Ninguém volta igual pro mesmo momento. Então vive esse.\n\nSalva esse post pra quando a vida pesar e segue @darkgoodvibes pra mais.\n\n#frieren #violetevergarden #vinlandsaga #demonslayer #yourname #anime #animebrasil #reflexao #saudemental #darkgoodvibes",
    "tema": "Palavras japonesas pra quando a vida pesa",
-   "publicado": null
+   "publicado": {
+    "id": "18167495947434379",
+    "permalink": "https://www.instagram.com/p/Dg8cEOnm7y1/",
+    "timestamp": "2026-12-14T21:39:02+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Frieren",
+    "Violet Evergarden",
+    "Thorfinn",
+    "Tanjiro",
+    "Mitsuha"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-13",
