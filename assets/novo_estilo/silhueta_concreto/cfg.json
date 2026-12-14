@@ -1,38 +1,50 @@
 {
  "b1": {
   "src": "cut/it.png",
-  "scale": 0.6,
-  "x": 440,
-  "y": 470
+  "scale": 0.66,
+  "x": 102,
+  "y": 440,
+  "ratio": 0.62,
+  "close": 11
  },
  "b2": {
   "src": "cut/zo.png",
-  "scale": 0.55,
-  "x": 400,
-  "y": 470
+  "scale": 0.6,
+  "x": 172,
+  "y": 440,
+  "ratio": 0.62,
+  "close": 11
  },
  "b3": {
   "src": "cut/le3.png",
-  "scale": 0.6,
-  "x": 420,
-  "y": 400
+  "scale": 0.62,
+  "x": 278,
+  "y": 400,
+  "ratio": 0.62,
+  "close": 11
  },
  "b4": {
   "src": "cut/gu3.png",
-  "scale": 0.55,
-  "x": 380,
-  "y": 380
+  "scale": 0.58,
+  "x": 259,
+  "y": 380,
+  "ratio": 0.62,
+  "close": 11
  },
  "b5": {
   "src": "cut/ki.png",
-  "scale": 0.7,
-  "x": 500,
-  "y": 450
+  "scale": 0.78,
+  "x": 234,
+  "y": 430,
+  "ratio": 0.62,
+  "close": 11
  },
  "b6": {
   "src": "cut/lu.png",
-  "scale": 0.5,
-  "x": 430,
-  "y": 470
+  "scale": 0.55,
+  "x": 286,
+  "y": 440,
+  "ratio": 0.62,
+  "close": 11
  }
 }

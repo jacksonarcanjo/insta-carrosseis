@@ -1,31 +1,34 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
-@font-face{font-family:CG;font-weight:400;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-400-normal.woff2)}
-@font-face{font-family:CG;font-weight:600;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-600-normal.woff2)}
-@font-face{font-family:SC;font-weight:500;src:url(../fonts/fontsource-cormorant-sc-5.2.5/files/cormorant-sc-latin-500-normal.woff2)}
+@font-face{font-family:EB;font-weight:400;font-style:italic;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-400-italic.woff2)}
+@font-face{font-family:EB;font-weight:500;font-style:italic;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-500-italic.woff2)}
+@font-face{font-family:EB;font-weight:600;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-600-normal.woff2)}
 @font-face{font-family:SC;font-weight:600;src:url(../fonts/fontsource-cormorant-sc-5.2.5/files/cormorant-sc-latin-600-normal.woff2)}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#111;display:flex;flex-direction:column;gap:40px;padding:40px}
 .s{position:relative;width:1080px;height:1350px;overflow:hidden;background:#2a2a28}
 .s>img{position:absolute;inset:0;width:1080px;height:1350px}
-.s div{position:absolute;color:#E4DFCF;text-shadow:0 0 10px rgba(20,20,18,.6)}
-.tl{left:75px;top:150px;font-family:CG;font-weight:400;font-size:46px;letter-spacing:0}
-.r{right:80px;top:345px;font-family:CG;font-weight:600;font-size:31px;color:#DCD6C4;text-align:right}
-.p{left:75px;top:535px;width:345px;font-family:SC;font-weight:500;font-size:23px;line-height:1.26;letter-spacing:.045em;text-align:justify;hyphens:auto;color:#D9D4C3}
-.bl{left:75px;top:985px;font-family:SC;font-weight:600;font-size:24px;letter-spacing:.02em}
-.s div.br{right:140px;top:1180px;font-family:SC;font-weight:600;font-size:22px;letter-spacing:.1em;color:#2E2D2A;text-shadow:none}
-.s div.br.lt{color:#D6D0BE;text-shadow:0 0 10px rgba(20,20,18,.6)}
+.s>img.fg{filter:drop-shadow(0 14px 26px rgba(8,8,7,.6)) drop-shadow(0 0 3px rgba(8,8,7,.35))}
+.s div{position:absolute;left:0;right:0;text-align:center}
+.in{font-family:EB;font-style:italic;font-weight:400;font-size:46px;color:#E4DFCF;text-shadow:0 0 14px rgba(0,0,0,.5)}
+.g{font-family:EB;font-weight:600;line-height:.8;color:#DCD7C5;letter-spacing:-.005em;white-space:nowrap}
+.fr{font-family:EB;font-style:italic;font-weight:500;font-size:50px;line-height:1.15;color:#EDE9DB;margin:0 auto;mix-blend-mode:difference}
+.sg{font-family:SC;font-weight:600;font-size:26px;letter-spacing:.14em;color:#EDE9DB;mix-blend-mode:difference}
 </style></head><body>
 <script>
 const S=[
- {tl:'Calma..',r:'você não precisa provar nada',p:'Itachi Uchiha – carregou anos de julgamento em silêncio, sem nunca se explicar. Nem todo mundo vai conhecer a sua história inteira. E tudo bem: quem precisa entender, entende com o tempo.',br:'SILÊNCIO'},
- {tl:'Sério..',r:'não explica demais',p:'Roronoa Zoro – não perde tempo se justificando pra quem já decidiu duvidar dele. Quem quer te entender pergunta uma vez. Quem não quer, não entende nem com cem explicações.',br:'DISCIPLINA'},
- {tl:'Deixa..',r:'o resultado falar por você',p:'Levi Ackerman – nunca anunciou o que ia fazer. Só fez, e seguiu em frente. Barulho não prova nada. Constância prova.',br:'CONSTÂNCIA'},
- {tl:'Mas..',r:'não é engolir tudo calado',p:'Guts – carrega o mundo nas costas, mas nunca deixou ninguém pisar nele. E sendo honesto: não provar nada não é aceitar desrespeito. Limite também se coloca, às vezes em voz alta.',br:'LIMITE'},
- {tl:'Lembra..',r:'a sua paz vale mais',p:'Killua Zoldyck – teve que se afastar de casa pra descobrir quem era de verdade. Cada vez que você corre pra se justificar, entrega um pedaço da sua paz pra quem nem estava ouvindo.',br:'PAZ',lt:1},
- {tl:'Enfim..',r:'segue o seu caminho',p:'Monkey D. Luffy – nunca pediu permissão pra sonhar alto. Quem tem que entender, entende no caminho. O resto é só barulho.',br:'CAMINHO',sg:1,brr:215},
+ {in:'você não precisa',g:'PROVAR',fr:'nada pra ninguém.',fy:1140,fw:900,gy:300},
+ {in:'você não precisa',g:'EXPLICAR',fr:'quem quer entender, entende.',fy:1140,fw:900,gy:300},
+ {in:'deixa o',g:'RESULTADO',fr:'falar por você.',fy:1140,fw:900,gy:270},
+ {in:'e sendo honesto:',g:'LIMITE',fr:'não provar nada não é<br>engolir desrespeito calado.',fy:1085,fw:900,gy:250},
+ {in:'a sua',g:'PAZ',fr:'vale mais que qualquer<br>explicação.',fy:1085,fw:900,gy:280},
+ {in:'segue o seu',g:'CAMINHO',fr:'quem tem que entender,<br>entende no caminho.',fy:1060,fw:900,gy:300,sg:1},
 ];
 S.forEach((d,i)=>{const s=document.createElement('div');s.className='s';s.id='s'+(i+1);
- s.innerHTML=`<img src="bg/b${i+1}.png"><div class="tl">${d.tl}</div><div class="r">${d.r}</div><div class="p">${d.p}</div><div class="bl">${d.sg?'Siga @darkgoodvibes':'Por @darkgoodvibes'}</div><div class="br${d.lt?' lt':''}" style="${d.brr?'right:'+d.brr+'px':''}">${d.br}</div>`;
+ s.innerHTML=`<img src="bgc/b${i+1}.png"><div class="in" style="top:${(d.gy||235)-95}px">${d.in}</div><div class="g" style="top:${d.gy||235}px">${d.g}</div><img class="fg" src="bgc/b${i+1}_fg.png">`+
+ `<div class="fr" style="top:${d.fy}px;width:${d.fw}px">${d.fr}</div>`+(d.sg?`<div class="sg" style="top:1240px">siga @darkgoodvibes</div>`:'');
  document.body.appendChild(s);});
-document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.body.dataset.ready=1));
+document.fonts.ready.then(()=>{document.querySelectorAll('.g').forEach(e=>{e.style.fontSize='300px';const w=e.scrollWidth;const r=e.getBoundingClientRect().width;
+  const sp=document.createElement('span');sp.textContent=e.textContent;sp.style.font=getComputedStyle(e).font;sp.style.position='absolute';sp.style.visibility='hidden';document.body.appendChild(sp);
+  const tw=sp.getBoundingClientRect().width;sp.remove();e.style.fontSize=Math.min(300,300*990/tw)+'px';});
+ Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r))).then(()=>document.body.dataset.ready=1);});
 </script></body></html>

@@ -92,6 +92,8 @@ def compose(cfg, out, seed):
     img += rng.normal(0, .014, (H, W, 1)).astype(np.float32)
     img = np.clip(img * np.array([1.012, 1.0, .975], np.float32), 0, 1)
     Image.fromarray((img * 255).astype(np.uint8)).save(out)
+    fg = np.dstack([img, np.clip(m * 1.05, 0, 1)])
+    Image.fromarray((fg * 255).astype(np.uint8), 'RGBA').save(out.replace('.png', '_fg.png'))
 
 if __name__ == '__main__':
     cfgs = json.load(open(sys.argv[1]))
