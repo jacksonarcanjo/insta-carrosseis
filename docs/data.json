@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13T21:39:57+00:00",
+ "gerado_em": "2026-12-14T09:41:08+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -115,7 +115,7 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 400: Bad Request",
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-13",
@@ -368,6 +368,20 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-12-14",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-14/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-14/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-14/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-14/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-14/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-14/slide_06.jpg"
+   ],
+   "legenda": "5 palavras japonesas pra quando a vida pesa.\n\nWabi-sabi: a beleza do que é imperfeito. A Violet aprendeu a escrever sobre amor com as mãos que a guerra tirou dela. Você não precisa estar inteiro pra ter valor.\n\nKaizen: melhorar um pouco a cada dia. O Thorfinn recomeçou do zero, plantando num campo que nem era dele. Ninguém muda a vida numa segunda-feira. Muda no acumulado.\n\nGaman: aguentar o difícil com paciência e dignidade. O Tanjiro é o retrato disso.\nE sendo honesto: aguentar não é engolir tudo calado. Pedir ajuda também é força. Até o gaman tem limite.\n\nMono no aware: a tristeza doce de saber que tudo passa. A Frieren só entendeu o valor dos dias com os amigos depois que eles passaram. Inclusive essa fase difícil vai passar.\n\nIchigo ichie: cada encontro acontece uma vez só. Ninguém volta igual pro mesmo momento. Então vive esse.\n\nSalva esse post pra quando a vida pesar e segue @darkgoodvibes pra mais.\n\n#frieren #violetevergarden #vinlandsaga #demonslayer #yourname #anime #animebrasil #reflexao #saudemental #darkgoodvibes",
+   "tema": "Palavras japonesas pra quando a vida pesa",
+   "publicado": null
+  },
   {
    "pasta": "2026-12-13",
    "slides": [
