@@ -1,0 +1,11 @@
+{
+ "theme": "Você não precisa provar nada",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "estilo silhueta no concreto (ref 8 do quadro de referências): fundo carvão com textura de concreto riscado e pintas, personagem como silhueta creme chapada (só as sombras fortes viram escuro), textos pequenos em serifa espalhados como na ref: palavra com reticências no alto à esquerda, frase à direita, parágrafo em versalete justificado à esquerda, assinatura embaixo à esquerda e uma palavra-tema embaixo à direita; nuance honesta no slide 4 (limite se coloca); último slide com frase de fechamento + siga, sem pergunta",
+ "fontes": "eb garamond 400/600 + cormorant sc 500/600",
+ "refs": ["ref 8 (silhueta creme do Gojo no concreto escuro)"],
+ "personagens": ["Itachi", "Zoro", "Levi", "Guts", "Killua", "Luffy"],
+ "obra": "Naruto, One Piece, Attack on Titan, Berserk, Hunter x Hunter"
+}
