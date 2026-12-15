@@ -7,7 +7,7 @@ busca curtidas/comentarios/seguidores na Graph API (token injetado pelo proxy) e
 grava docs/data.json + docs/index.html. Se a API falhar, reaproveita os numeros
 do data.json anterior.
 """
-import datetime as dt, glob, json, os, sys, urllib.request
+import datetime as dt, glob, json, os, sys, urllib.error, urllib.request
 
 TOKEN = os.environ.get('META_TOKEN', '').strip()
 
@@ -57,7 +57,14 @@ def main(use_api):
             conta = api(cfg['ig_user_id'], 'username,followers_count,media_count,profile_picture_url')
             for p in posts:
                 if p['publicado']:
-                    m = api(p['publicado']['id'], 'like_count,comments_count')
+                    # post apagado do Instagram dá 400 (code 100): pula só ele e marca como removido
+                    try:
+                        m = api(p['publicado']['id'], 'like_count,comments_count')
+                    except urllib.error.HTTPError as e:
+                        if e.code == 400:
+                            p['removido'] = True
+                            continue
+                        raise
                     metr[p['publicado']['id']] = {'curtidas': m.get('like_count', 0), 'comentarios': m.get('comments_count', 0)}
         except Exception as e:
             erro_api = str(e)[:200]
