@@ -1,0 +1,11 @@
+{
+ "theme": "Cansado de parecer bem",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "estilo faixa do olhar (ref 12 do quadro de referências): fundo preto, faixa de painel de mangá só com os olhos do personagem centralizada, topo e laterais se dissolvendo no preto e base com corte reto; abaixo, frase curta em serifa (EB Garamond) e complemento em itálico cinza; sem kanji; nuance honesta no slide 4; último slide com frase de fechamento + siga, sem pergunta",
+ "fontes": "eb garamond 400 + itálico, cormorant sc 600 (siga)",
+ "refs": ["ref 12 (olhos em faixa de mangá no preto)"],
+ "personagens": ["Eren", "Kaneki", "Musashi", "Denji", "Shinji", "Mikasa"],
+ "obra": "Attack on Titan, Tokyo Ghoul, Vagabond, Chainsaw Man, Evangelion"
+}
