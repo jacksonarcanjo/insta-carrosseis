@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-15T15:49:06+00:00",
+ "gerado_em": "2026-12-15T21:39:31+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 37,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_eui2=AeGdHoS0VHMt5eXveAn5pdsq2kRdb1OdgrbaRF1vU52Ctl2KQ4wdOQR0aoosEzH1S-itp8hiUdb9ic2W-RylKyfC&_nc_ohc=2r8pSg1TGisQ7kNvwE2GB38&_nc_oc=Adq6NQyeiuYm2Tf3y0dCUAkNLy-UrG8TgNRAFv1vJlvvSMfxmsXWdj-mJYZgFA3d0jI&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=WCmtEy-oPuI0b1XrejsZ-A&oh=00_AQXxi5U7ijCCorsiJvhnS0UkWMNMbbQAtZjm1taH09yOGA&oe=6B2618DE",
+  "media_count": 38,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2r8pSg1TGisQ7kNvwHQ_4M1&_nc_oc=AdpS63B8wldGdQCO_Dpj3EfRr3PaLdX1qzr5H5aeQ55IZeJ4bJsjJ4HqbW2P7GzcVxU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=1KOZpyvGqm5BYYYxf3vKlw&oh=00_AQVbXwWGHdyP6e3lSxHCUK_PNnrJ7d5nuaDW_2JRMp-V1A&oe=6B276A5E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -117,10 +117,21 @@
   "18167495947434379": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18350163292274183": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": "HTTP Error 400: Bad Request",
  "execucoes": [
+  {
+   "data": "2026-12-15",
+   "quando": "15/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Você não precisa provar nada (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/Dg_A4tnj2DA/"
+  },
   {
    "data": "2026-12-14",
    "quando": "14/12/2026 18:39",
@@ -319,13 +330,6 @@
    "status": "ok",
    "mensagem": "Quando a ansiedade aperta",
    "link": "https://www.instagram.com/p/Df-pz1fDQ2M/"
-  },
-  {
-   "data": "2026-11-19",
-   "quando": "19/11/2026 18:45",
-   "status": "ok",
-   "mensagem": "Amizade que salva",
-   "link": "https://www.instagram.com/p/Df8E5BDF3Q8/"
   }
  ],
  "fila": [
@@ -384,7 +388,24 @@
    ],
    "legenda": "Você não precisa provar nada pra ninguém.\n\nTem gente que já decidiu o que pensa de você antes de você abrir a boca. Pra essas pessoas, nenhuma explicação vai ser suficiente. E pra quem quer te entender de verdade, nenhuma vai ser necessária.\n\nO Itachi carregou anos de julgamento em silêncio. O Zoro nunca perdeu tempo se justificando. O Levi só fazia e seguia em frente.\n\nE sendo honesto: não provar nada não é engolir desrespeito calado. Limite também se coloca, às vezes em voz alta. A diferença é que você coloca limite por você, não pra ganhar a aprovação de ninguém.\n\nCada vez que você corre pra se justificar, entrega um pedaço da sua paz pra quem nem estava ouvindo. Segue o seu caminho. Quem tem que entender, entende no caminho.\n\nSalva esse post pra quando bater a vontade de se explicar e segue @darkgoodvibes pra mais.\n\n#itachi #zoro #levi #guts #killua #luffy #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Você não precisa provar nada",
-   "publicado": null
+   "publicado": {
+    "id": "18350163292274183",
+    "permalink": "https://www.instagram.com/p/Dg_A4tnj2DA/",
+    "timestamp": "2026-12-15T21:39:16+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Itachi",
+    "Zoro",
+    "Levi",
+    "Guts",
+    "Killua",
+    "Luffy"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-14",
