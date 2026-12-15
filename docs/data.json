@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T21:39:18+00:00",
+ "gerado_em": "2026-12-15T15:41:13+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -119,7 +119,7 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 400: Bad Request",
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-14",
@@ -372,6 +372,20 @@
   }
  ],
  "posts": [
+  {
+   "pasta": "2026-12-15",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-15/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-15/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-15/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-15/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-15/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-15/slide_06.jpg"
+   ],
+   "legenda": "Você não precisa provar nada pra ninguém.\n\nTem gente que já decidiu o que pensa de você antes de você abrir a boca. Pra essas pessoas, nenhuma explicação vai ser suficiente. E pra quem quer te entender de verdade, nenhuma vai ser necessária.\n\nO Itachi carregou anos de julgamento em silêncio. O Zoro nunca perdeu tempo se justificando. O Levi só fazia e seguia em frente.\n\nE sendo honesto: não provar nada não é engolir desrespeito calado. Limite também se coloca, às vezes em voz alta. A diferença é que você coloca limite por você, não pra ganhar a aprovação de ninguém.\n\nCada vez que você corre pra se justificar, entrega um pedaço da sua paz pra quem nem estava ouvindo. Segue o seu caminho. Quem tem que entender, entende no caminho.\n\nSalva esse post pra quando bater a vontade de se explicar e segue @darkgoodvibes pra mais.\n\n#itachi #zoro #levi #guts #killua #luffy #anime #animebrasil #reflexao #darkgoodvibes",
+   "tema": "Você não precisa provar nada",
+   "publicado": null
+  },
   {
    "pasta": "2026-12-14",
    "slides": [
