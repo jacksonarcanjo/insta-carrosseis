@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T21:50:52+00:00",
+ "gerado_em": "2026-12-16T21:51:08+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 38,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2r8pSg1TGisQ7kNvwGpGYw3&_nc_oc=AdrOkltFi4MvFUKUxq018d2mm0ZRz3fFNAtMINECuMoH75cLj07sOqOhIXs7MVFXjjQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=z9q8cdc5hkQo9ojI0F3AOg&oh=00_AQWa8xbPaNqbyunRLF_oXP3izWwOpPcAsoZhvWq2xcCcHA&oe=6B28F41E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2r8pSg1TGisQ7kNvwGpGYw3&_nc_oc=AdrOkltFi4MvFUKUxq018d2mm0ZRz3fFNAtMINECuMoH75cLj07sOqOhIXs7MVFXjjQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=bMTH-mGK-WI7pXCGx2J1gQ&oh=00_AQXoEehjDOTacpUW4mzAjWoSN26SnpiP23V7-HmU77b9Aw&oe=6B28F41E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -130,6 +130,12 @@
    "quando": "16/12/2026 19:20",
    "status": "rascunho",
    "mensagem": "Você não é o seu pior erro (rascunho no estilo pôster mangá kraft, aguardando aprovação do dono)"
+  },
+  {
+   "data": "2026-12-16",
+   "quando": "16/12/2026 18:39",
+   "status": "pulado",
+   "mensagem": "Cansado de parecer bem: não publicado, rascunho ainda sem aprovação do dono (segurar)"
   },
   {
    "data": "2026-12-15",
@@ -322,13 +328,6 @@
    "status": "ok",
    "mensagem": "Pare de se comparar",
    "link": "https://www.instagram.com/p/DgDzdJaIET4/"
-  },
-  {
-   "data": "2026-11-21",
-   "quando": "21/11/2026 18:48",
-   "status": "ok",
-   "mensagem": "Recomeçar não é fracasso",
-   "link": "https://www.instagram.com/p/DgBO0XvlDP6/"
   }
  ],
  "fila": [
