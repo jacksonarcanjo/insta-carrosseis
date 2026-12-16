@@ -3,10 +3,10 @@
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "estilo recorte colorido: cada slide com fundo de cor saturada própria (teal, cobalto, coral, violeta, lima, amarelo) com gradiente, brilho suave e granulação; personagem recortado em cores, centralizado, sombra suave na cor do fundo (sem borda branca), base do corpo se dissolvendo no fundo; palavra gigante em Gloock minúscula ATRÁS da cabeça (profundidade, como o 15/12 aprovado); frase curta em EB Garamond itálico com uma palavra destacada em cor de contraste + sublinhado à mão; nuance honesta no slide 4; último slide frase de fechamento + siga, sem pergunta",
- "fontes": "gloock 400 (palavra gigante), eb garamond itálico 500/600",
+ "tema": "estilo retícula rosa e roxo (ref 7 do quadro do Pinterest, escolhida pelo dono): papel lilás dobrado; dois personagens por slide em retícula de uma cor só (o da frente rosa com contorno azul-marinho anguloso, o de trás roxo sangrando pela borda); título com inicial em script (Ephesis) + Instrument Sans, 2ª linha rosa em faixa azul-marinho com marcação de seleção (linha contínua, sem tracejado) e pílula rosa embaixo; nuance honesta no slide 4; último slide frase de fechamento + siga, sem pergunta",
+ "fontes": "ephesis (inicial), instrument sans 400",
  "refs": [
-  "pedido do dono: 'mais colorido, destacado' (o preto saturou)"
+  "Pinterest: carrossel 'Você não dá conta de tudo e tá tudo bem' (assets/novo_estilo/reticula_rosa_roxo/referencia.jpg)"
  ],
  "personagens": [
   "Eren",
