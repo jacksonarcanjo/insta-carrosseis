@@ -1,0 +1,35 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:EB;font-weight:500;font-style:italic;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-500-italic.woff2)}
+@font-face{font-family:EB;font-weight:600;font-style:italic;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-600-italic.woff2)}
+@font-face{font-family:EB;font-weight:500;src:url(../fonts/fontsource-eb-garamond-5.3.1/files/eb-garamond-latin-500-normal.woff2)}
+@font-face{font-family:GL;src:url(../fonts/fontsource-gloock-5.3.1/files/gloock-latin-400-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;display:flex;flex-direction:column;gap:40px;padding:40px}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden}
+.s>img{position:absolute;inset:0;width:1080px;height:1350px}
+.s>img.fg{filter:drop-shadow(0 22px 30px var(--sh))}
+.s div{position:absolute;left:0;right:0;text-align:center}
+.g{font-family:GL;line-height:.78;letter-spacing:-.035em;white-space:nowrap;color:var(--gc)}
+.fr{font-family:EB;font-style:italic;font-weight:500;font-size:54px;line-height:1.14;color:var(--tx)}
+.fr em{font-weight:600;color:var(--ac);position:relative;white-space:nowrap}
+.fr em svg{position:absolute;left:-2%;width:104%;bottom:-16px;height:22px;overflow:visible}
+.lb{font-family:EB;font-weight:500;font-size:25px;letter-spacing:.08em;color:var(--lb);top:44px!important;padding:0 52px;display:flex;justify-content:space-between}
+.sg{font-family:EB;font-style:italic;font-weight:600;font-size:34px;color:var(--ac)}
+</style></head><body>
+<script>
+const P=[
+ {g:'cansado',fr:'de <em>parecer</em> bem.',fy:1150,v:['#062d2b','#b9f2e6','#FFF6E6','#ffcf6b','#d9fff7']},
+ {g:'sorriso',fr:'o rosto sorri.<br>o olho conta <em>outra história</em>.',fy:1095,v:['#08134f','#8fa7ff','#FFF6E6','#ffd34d','#dfe6ff']},
+ {g:'ontem',fr:'o corpo segue em frente.<br>a cabeça ficou <em>lá atrás</em>.',fy:1095,v:['#7a2212','#ffd8c2','#2b0f08','#1d2a8a','#4a1a0e']},
+ {g:'disfarçar',fr:'e sendo honesto: nem todo dia<br>dá pra disfarçar. <em>e não precisa.</em>',fy:1095,v:['#1c0752','#c9b6ff','#FFF6E6','#ffe066','#efe8ff']},
+ {g:'descansar',fr:'não é desistir.<br>é o que deixa você <em>continuar</em>.',fy:1095,v:['#3d5507','#f6ffd0','#1f2a05','#5b1fa8','#2c3a08']},
+ {g:'calma',fr:'olha pra você com a mesma calma<br>que você <em>olha pros outros</em>.',fy:1060,v:['#7a4a00','#fff4c4','#3a1d00','#1d3fc4','#5a3300'],sg:1},
+];
+const U='<svg viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M1 6 C 20 2, 35 9, 52 5 S 82 2, 99 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke" style="stroke-width:5px"/></svg>';
+P.forEach((d,i)=>{const s=document.createElement('div');s.className='s';s.id='s'+(i+1);
+ const [sh,gc,tx,ac,lb]=d.v;s.style.cssText=`--sh:${sh}cc;--gc:${gc};--tx:${tx};--ac:${ac};--lb:${lb}`;
+ s.innerHTML=`<img src="l/b${i+1}.png"><div class="lb"><span>darkgoodvibes</span><span>${i+1} / 6</span></div><div class="g" style="top:${d.gy||150}px">${d.g}</div><img class="fg" src="l/f${i+1}.png">`+
+ `<div class="fr" style="top:${d.fy}px">${d.fr.replace(/<\/em>/,U+'</em>')}</div>`+(d.sg?`<div class="sg" style="top:1238px">siga @darkgoodvibes</div>`:'');
+ document.body.appendChild(s);});
+document.fonts.ready.then(()=>{document.querySelectorAll('.g').forEach(e=>{e.style.fontSize='300px';const sp=document.createElement('span');sp.textContent=e.textContent;e.textContent='';e.appendChild(sp);const w=sp.getBoundingClientRect().width;e.style.fontSize=Math.min(420,300*1000/w)+'px';});document.body.dataset.ready=1;});
+</script></body></html>

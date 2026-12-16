@@ -3,9 +3,18 @@
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "estilo faixa do olhar (ref 12 do quadro de referências): fundo preto, faixa de painel de mangá só com os olhos do personagem centralizada, topo e laterais se dissolvendo no preto e base com corte reto; abaixo, frase curta em serifa (EB Garamond) e complemento em itálico cinza; sem kanji; nuance honesta no slide 4; último slide com frase de fechamento + siga, sem pergunta",
- "fontes": "eb garamond 400 + itálico, cormorant sc 600 (siga)",
- "refs": ["ref 12 (olhos em faixa de mangá no preto)"],
- "personagens": ["Eren", "Kaneki", "Musashi", "Denji", "Shinji", "Mikasa"],
- "obra": "Attack on Titan, Tokyo Ghoul, Vagabond, Chainsaw Man, Evangelion"
+ "tema": "estilo recorte colorido: cada slide com fundo de cor saturada própria (teal, cobalto, coral, violeta, lima, amarelo) com gradiente, brilho suave e granulação; personagem recortado em cores, centralizado, sombra suave na cor do fundo (sem borda branca), base do corpo se dissolvendo no fundo; palavra gigante em Gloock minúscula ATRÁS da cabeça (profundidade, como o 15/12 aprovado); frase curta em EB Garamond itálico com uma palavra destacada em cor de contraste + sublinhado à mão; nuance honesta no slide 4; último slide frase de fechamento + siga, sem pergunta",
+ "fontes": "gloock 400 (palavra gigante), eb garamond itálico 500/600",
+ "refs": [
+  "pedido do dono: 'mais colorido, destacado' (o preto saturou)"
+ ],
+ "personagens": [
+  "Eren",
+  "Denji",
+  "Shoya",
+  "Kaneki",
+  "Frieren",
+  "Mikasa"
+ ],
+ "obra": "Attack on Titan, Chainsaw Man, A Silent Voice, Tokyo Ghoul, Frieren"
 }
