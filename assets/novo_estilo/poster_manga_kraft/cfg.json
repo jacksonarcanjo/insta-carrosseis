@@ -1,0 +1,85 @@
+{
+ "paper": "scratchpad/p17/7/o12.jpg",
+ "slides": {
+  "1": {
+   "src": "scratchpad/d17/cut/s1.png",
+   "w": 860,
+   "x": -60,
+   "y": 329,
+   "gam": 1.0,
+   "brush": {
+    "len": 760,
+    "th": 380,
+    "x": 330,
+    "y": 640,
+    "ang": 8
+   }
+  },
+  "2": {
+   "src": "scratchpad/d17/cut/s2.png",
+   "w": 820,
+   "x": 340,
+   "y": 439,
+   "brush": {
+    "len": 760,
+    "th": 360,
+    "x": 720,
+    "y": 640,
+    "ang": -6
+   }
+  },
+  "3": {
+   "src": "scratchpad/d17/cut/s3.png",
+   "w": 980,
+   "x": 180,
+   "y": 335,
+   "brush": {
+    "len": 760,
+    "th": 380,
+    "x": 780,
+    "y": 620,
+    "ang": 6
+   }
+  },
+  "4": {
+   "src": "scratchpad/d17/cut/s4.png",
+   "w": 660,
+   "x": 500,
+   "y": 424,
+   "brush": {
+    "len": 760,
+    "th": 360,
+    "x": 830,
+    "y": 780,
+    "ang": -8
+   }
+  },
+  "5": {
+   "src": "scratchpad/d17/cut/s5.png",
+   "w": 860,
+   "x": 330,
+   "y": 401,
+   "brush": {
+    "len": 760,
+    "th": 380,
+    "x": 720,
+    "y": 640,
+    "ang": 7
+   }
+  },
+  "6": {
+   "src": "scratchpad/d17/cut/s6.png",
+   "w": 600,
+   "x": 440,
+   "y": 275,
+   "brush": {
+    "len": 640,
+    "th": 340,
+    "x": 760,
+    "y": 640,
+    "ang": -7
+   }
+  }
+ },
+ "distress": "scratchpad/d17/l/distress.png"
+}

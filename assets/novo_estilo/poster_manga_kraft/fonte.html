@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Abril;src:url(../fonts/fontsource-abril-fatface-5.3.1/files/abril-fatface-latin-400-normal.woff2)}
+@font-face{font-family:Play;font-weight:900;src:url(../fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-900-normal.woff2)}
+@font-face{font-family:Play;font-weight:700;font-style:italic;src:url(../fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-700-italic.woff2)}
+@font-face{font-family:Cour;font-weight:400;src:url(../fonts/fontsource-courier-prime-5.3.1/files/courier-prime-latin-400-normal.woff2)}
+@font-face{font-family:Cour;font-weight:700;src:url(../fonts/fontsource-courier-prime-5.3.1/files/courier-prime-latin-700-normal.woff2)}
+body{margin:0;background:#222}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:0 0 20px}
+.s img.l{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.top{position:absolute;top:44px;left:60px;right:60px;display:flex;align-items:center;gap:26px;
+ font:700 25px Cour;letter-spacing:.62em;color:#1c1715;white-space:nowrap}
+.top i{flex:1;height:3px;background:#1c1715;border-radius:2px}
+.title{position:absolute;left:40px;top:62px;width:1000px;height:360px;font:400 330px/1 Abril;color:#a3211c;
+ white-space:nowrap;transform-origin:0 0;letter-spacing:-.01em;
+mix-blend-mode:multiply}
+.side{position:absolute;color:#1c1715}
+.num{font:900 54px/1 Play;color:#a3211c;letter-spacing:.02em}
+.nm{font:900 33px/1.1 Play;margin:12px 0 22px}
+.nm em{font:700 italic 27px Play;display:block;margin-top:4px;color:#3a2f2a}
+.tx{white-space:nowrap;font:700 34px/1.4 Cour;letter-spacing:-.01em}
+.tx s{color:#a3211c;text-decoration-thickness:4px}
+.tx b{color:#a3211c}
+.stroke{height:6px;background:#a3211c;border-radius:4px;margin-top:22px;width:62%;transform:rotate(-2.5deg);
+ -webkit-mask-image:linear-gradient(90deg,#000 70%,transparent)}
+.foot{position:absolute;font:900 40px Play;color:#a3211c}
+.grain{mix-blend-mode:multiply;opacity:.10}
+</style></head><body>
+<script>
+const D=[
+ {t:'ERREI.',num:'01',nm:'Thorfinn',ob:'Vinland Saga',tx:'e a cena não sai<br>da cabeça.<br>você apaga a luz<br>e ela começa<br>de novo.',side:{left:740,top:520,width:310}},
+ {t:'DE NOVO',num:'02',nm:'Edward Elric',ob:'Fullmetal Alchemist',tx:'a gente repassa<br>o erro mil vezes,<br>como se dessa vez<br>desse pra mudar<br>o final.',side:{left:50,top:500,width:330}},
+ {t:'CULPA',num:'03',nm:'Kenshin',ob:'Rurouni Kenshin',tx:'culpa serve pra<br>avisar que algo<br>importa pra você.<br>não foi feita<br>pra virar casa.',side:{left:50,top:860,width:400}},
+ {t:'CONSERTA',num:'04',nm:'Vegeta',ob:'Dragon Ball',tx:'e sendo honesto:<br>tem erro que pede<br>desculpa<br>e conserto.<br><s>sumir</s> não<br>apaga nada.',side:{left:50,top:500,width:330}},
+ {t:'DEPOIS',num:'05',nm:'Thorfinn',ob:'Vinland Saga',tx:'você não é o<br>seu pior dia.<br>você é o que<br>escolhe fazer<br><b>depois</b> dele.',side:{left:50,top:500,width:330}},
+ {t:'RECOMEÇA',num:'06',nm:'Vash',ob:'Trigun',tx:'errar faz parte.<br>ficar preso<br>nisso, não.',side:{left:50,top:520,width:380},foot:'siga @darkgoodvibes'},
+];
+D.forEach((d,i)=>{const k=i+1;document.write(`<div class="s" id="s${k}">
+<img class="l" src="l/paper.png"><img class="l" src="l/r${k}.png">
+<div class="top"><i></i>DARKGOODVIBES<i></i></div>
+<div class="title">${d.t}</div><img class="l" src="l/speckle.png">
+<img class="l" src="l/f${k}.png">
+<div class="side" style="left:${d.side.left}px;top:${d.side.top}px;width:${d.side.width}px">
+<div class="num">${d.num}</div><div class="nm">${d.nm}<em>${d.ob}</em></div><div class="tx">${d.tx}</div><div class="stroke"></div></div>
+${d.foot?`<div class="foot" style="left:${d.side.left}px;top:1180px">${d.foot}</div>`:''}
+<img class="l grain" src="l/paper.png"></div>`)});
+document.fonts.ready.then(()=>{document.querySelectorAll('.title').forEach(t=>{
+ const r=document.createRange();r.selectNodeContents(t);const w=r.getBoundingClientRect().width;
+ if(w>1000){t.style.transform=`scaleX(${1000/w})`}});
+ document.body.dataset.ready=1});
+</script></body></html>

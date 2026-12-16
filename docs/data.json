@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T09:38:46+00:00",
+ "gerado_em": "2026-12-16T21:50:52+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 38,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2r8pSg1TGisQ7kNvwHQ_4M1&_nc_oc=AdpS63B8wldGdQCO_Dpj3EfRr3PaLdX1qzr5H5aeQ55IZeJ4bJsjJ4HqbW2P7GzcVxU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=ghFQPrjmwd0VYpUii5smXQ&oh=00_AQUp0vUh-WIz3F217XyzVOOJX10vM_4U-GYCF0MVFb_y3g&oe=6B276A5E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2r8pSg1TGisQ7kNvwGpGYw3&_nc_oc=AdrOkltFi4MvFUKUxq018d2mm0ZRz3fFNAtMINECuMoH75cLj07sOqOhIXs7MVFXjjQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=z9q8cdc5hkQo9ojI0F3AOg&oh=00_AQWa8xbPaNqbyunRLF_oXP3izWwOpPcAsoZhvWq2xcCcHA&oe=6B28F41E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -123,8 +123,14 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-17",
+   "quando": "16/12/2026 19:20",
+   "status": "rascunho",
+   "mensagem": "Você não é o seu pior erro (rascunho no estilo pôster mangá kraft, aguardando aprovação do dono)"
+  },
   {
    "data": "2026-12-15",
    "quando": "15/12/2026 18:39",
@@ -323,13 +329,6 @@
    "status": "ok",
    "mensagem": "Recomeçar não é fracasso",
    "link": "https://www.instagram.com/p/DgBO0XvlDP6/"
-  },
-  {
-   "data": "2026-11-20",
-   "quando": "20/11/2026 18:46",
-   "status": "ok",
-   "mensagem": "Quando a ansiedade aperta",
-   "link": "https://www.instagram.com/p/Df-pz1fDQ2M/"
   }
  ],
  "fila": [
@@ -377,6 +376,20 @@
  ],
  "posts": [
   {
+   "pasta": "2026-12-17",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_06.jpg"
+   ],
+   "legenda": "Errei. E a cena não sai da cabeça.\n\nVocê apaga a luz e ela começa de novo: o que você disse, o que devia ter feito, a cara da pessoa. A gente repassa o erro mil vezes, como se dessa vez desse pra mudar o final.\n\nCulpa tem uma função: avisar que aquilo importa pra você. Ela só não foi feita pra virar casa.\n\nE sendo honesto: tem erro que pede desculpa e conserto. Sumir não apaga nada. Se dá pra reparar, repara. Se não dá, aprende e não repete.\n\nVocê não é o seu pior dia. Você é o que escolhe fazer depois dele.\n\nErrar faz parte. Ficar preso nisso, não.\n\nSalva esse post pra quando a cabeça não largar o erro e segue @darkgoodvibes pra mais.\n\n#vinlandsaga #fullmetalalchemist #rurounikenshin #dragonball #trigun #anime #animebrasil #reflexao #darkgoodvibes",
+   "tema": "Você não é o seu pior erro",
+   "publicado": null
+  },
+  {
    "pasta": "2026-12-16",
    "slides": [
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_01.jpg",
@@ -386,7 +399,7 @@
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_05.jpg",
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_06.jpg"
    ],
-   "legenda": "Cansado de parecer bem.\n\nNão é cansaço de fazer as coisas. É o cansaço de sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nO rosto até disfarça. O olho conta outra história. O corpo segue em frente, mas a cabeça ficou presa numa conversa de ontem.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem depois de descansar, vale conversar com alguém de confiança ou com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#attackontitan #tokyoghoul #vagabond #chainsawman #evangelion #manga #anime #animebrasil #reflexao #darkgoodvibes",
+   "legenda": "Cansado de parecer bem.\n\nNão é cansaço de fazer as coisas. É o cansaço de sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nO rosto até sorri. O olho conta outra história. O corpo segue em frente, mas a cabeça ficou presa numa conversa de ontem.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem depois de descansar, vale conversar com alguém de confiança ou com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#attackontitan #chainsawman #asilentvoice #tokyoghoul #frieren #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Cansado de parecer bem",
    "publicado": null
   },
@@ -782,6 +795,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -839,6 +853,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -899,6 +914,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -961,6 +977,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -990,6 +1007,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1020,6 +1038,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1052,6 +1071,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
