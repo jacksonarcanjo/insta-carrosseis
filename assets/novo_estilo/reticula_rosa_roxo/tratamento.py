@@ -27,26 +27,31 @@ def paper(k):
     img += rng.normal(0, 3.2, (H, W, 1))
     return np.clip(img, 0, 255).astype('uint8')
 
-def halftone(rgb, alpha, ink, cell=9.0, ang=45, ss=2, lo=.12, hi=.93, gam=1.0):
+def halftone(rgb, alpha, ink, cell=6.0, ang=45, ss=3, lo=None, hi=None, gam=.8, floor=.10, lk=5.0, lt=.06):
     h, w = alpha.shape
     L = (rgb[..., 0] * .3 + rgb[..., 1] * .59 + rgb[..., 2] * .11) / 255
     m = alpha > .5
-    if lo is None: lo = np.percentile(L[m], 4)
-    if hi is None: hi = np.percentile(L[m], 98)
-    L = np.clip((L - lo) / max(hi - lo, .05), 0, 1) ** gam
-    D = 1 - L
-    D = ndimage.gaussian_filter(D, cell * .35)
+    if lo is None: lo = np.percentile(L[m], 3)
+    if hi is None: hi = np.percentile(L[m], 98.5)
+    Ln = np.clip((L - lo) / max(hi - lo, .05), 0, 1)
+    # traço (line art): pixel bem mais escuro que a vizinhança vira tinta sólida
+    loc = ndimage.gaussian_filter(Ln, 3.0)
+    line = np.clip((loc - Ln - lt) * lk, 0, 1)
+    line = np.maximum(line, np.clip((.16 - Ln) * 8, 0, 1))
+    D = 1 - Ln ** gam
+    D = floor + (1 - floor) * ndimage.gaussian_filter(D, cell * .22)
     Hs, Ws = h * ss, w * ss
-    yy, xx = np.mgrid[0:Hs, 0:Ws].astype(float) / ss
+    yy, xx = np.mgrid[0:Hs, 0:Ws].astype(np.float32) / ss
     t = np.deg2rad(ang); c = cell
     u = xx * np.cos(t) + yy * np.sin(t); v = -xx * np.sin(t) + yy * np.cos(t)
     uc = np.round(u / c) * c; vc = np.round(v / c) * c
     cx = uc * np.cos(t) - vc * np.sin(t); cy = uc * np.sin(t) + vc * np.cos(t)
     dist = np.hypot(u - uc, v - vc)
     Dc = D[np.clip(cy.round().astype(int), 0, h - 1), np.clip(cx.round().astype(int), 0, w - 1)]
-    r = c * .74 * np.sqrt(Dc)
-    cov = np.clip((r - dist) * ss / 1.2 + .5, 0, 1)
+    r = c * .72 * np.sqrt(Dc)
+    cov = np.clip((r - dist) * ss / 1.1 + .5, 0, 1)
     cov = np.array(Image.fromarray((cov * 255).astype('uint8')).resize((w, h), Image.LANCZOS)) / 255
+    cov = np.maximum(cov, line)
     white = np.array([255, 253, 255], float)
     col = white[None, None] * (1 - cov[..., None]) + hx(ink)[None, None] * cov[..., None]
     return np.dstack([col, alpha * 255]).clip(0, 255).astype('uint8')
@@ -81,7 +86,7 @@ for k, sl in enumerate(cfg, 1):
         al = (al > .5).astype(float)
         al = ndimage.binary_closing(al > .5, iterations=4).astype(float)
         al = ndimage.binary_fill_holes(al > .5).astype(float)
-        ht = halftone(rgb, ndimage.gaussian_filter(al, .7), d['ink'], lo=d.get('lo'), hi=d.get('hi'), gam=d.get('gam', .8))
+        ht = halftone(rgb, ndimage.gaussian_filter(al, .7), d['ink'], lo=d.get('lo'), hi=d.get('hi'), gam=d.get('gam', .8), floor=d.get('floor', .10), lt=d.get('lt', .06))
         res = Image.fromarray(ht, 'RGBA')
         if d.get('outline'):
             o = d['outline']
