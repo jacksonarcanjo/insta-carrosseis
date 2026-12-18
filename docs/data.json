@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T00:58:28+00:00",
+ "gerado_em": "2026-12-18T01:03:23+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -125,6 +125,12 @@
  },
  "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
+  {
+   "data": "2026-12-17",
+   "quando": "17/12/2026 22:03",
+   "status": "pulado",
+   "mensagem": "Robô do GitHub: \"Você não é o seu pior erro\" está marcado para segurar. Nenhum post foi feito."
+  },
   {
    "data": "2026-12-16",
    "quando": "16/12/2026 22:57",
@@ -320,13 +326,6 @@
    "quando": "25/11/2026 18:40",
    "status": "pulado",
    "mensagem": "Execução não rodou: a sessão que dispara a tarefa ficou parada e o aviso só chegou em 27/11. Nenhum post foi feito."
-  },
-  {
-   "data": "2026-11-24",
-   "quando": "24/11/2026 18:42",
-   "status": "ok",
-   "mensagem": "Saudade de quem se foi",
-   "link": "https://www.instagram.com/p/DgI8ifdl2Dq/"
   }
  ],
  "fila": [
