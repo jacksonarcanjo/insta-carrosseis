@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T01:03:23+00:00",
+ "gerado_em": "2026-12-18T21:39:07+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 38,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=2r8pSg1TGisQ7kNvwGpGYw3&_nc_oc=AdrOkltFi4MvFUKUxq018d2mm0ZRz3fFNAtMINECuMoH75cLj07sOqOhIXs7MVFXjjQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=bMTH-mGK-WI7pXCGx2J1gQ&oh=00_AQXoEehjDOTacpUW4mzAjWoSN26SnpiP23V7-HmU77b9Aw&oe=6B28F41E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFk1oid&_nc_oc=Adrf7PyLnelsdjK_KhJE3xaQ2KEYNnDXrzKDIBq_m3zK5Gu1AyR5JqOZdqP9tDBKm90&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=Rm-17Pov5e1srwg_gs5h5Q&oh=00_AQWt7dSAFLq2IA5XckT8n7qAmPz6sjhBt_GLww_r6huRYA&oe=6B2B5EDE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -123,8 +123,20 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-18",
+   "quando": "18/12/2026 18:39",
+   "status": "pulado",
+   "mensagem": "Sem post aprovado para 18/12 (rascunhos de 16/12 e 17/12 aguardando o dono)"
+  },
+  {
+   "data": "2026-12-17",
+   "quando": "17/12/2026 18:39",
+   "status": "pulado",
+   "mensagem": "Você não é o seu pior erro: não publicado, rascunho ainda sem aprovação do dono (segurar)"
+  },
   {
    "data": "2026-12-17",
    "quando": "17/12/2026 22:03",
@@ -314,18 +326,6 @@
    "status": "ok",
    "mensagem": "Disciplina vence talento (rascunho aprovado de 25/11, publicado hoje)",
    "link": "https://www.instagram.com/p/DgQrCDWD29q/"
-  },
-  {
-   "data": "2026-11-26",
-   "quando": "26/11/2026 18:40",
-   "status": "pulado",
-   "mensagem": "Execução não rodou (mesmo motivo de 25/11). Nenhum post foi feito."
-  },
-  {
-   "data": "2026-11-25",
-   "quando": "25/11/2026 18:40",
-   "status": "pulado",
-   "mensagem": "Execução não rodou: a sessão que dispara a tarefa ficou parada e o aviso só chegou em 27/11. Nenhum post foi feito."
   }
  ],
  "fila": [
@@ -792,6 +792,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -849,6 +850,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -909,6 +911,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -971,6 +974,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1000,6 +1004,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1030,6 +1035,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1062,6 +1068,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
