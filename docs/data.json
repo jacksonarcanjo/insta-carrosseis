@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T21:39:07+00:00",
+ "gerado_em": "2026-12-18T22:46:43+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -123,13 +123,13 @@
    "comentarios": 0
   }
  },
- "erro_api": null,
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-18",
-   "quando": "18/12/2026 18:39",
-   "status": "pulado",
-   "mensagem": "Sem post aprovado para 18/12 (rascunhos de 16/12 e 17/12 aguardando o dono)"
+   "quando": "18/12/2026 19:46",
+   "status": "erro",
+   "mensagem": "Robô do GitHub: falha ao publicar \"Você não é o seu pior erro\": ERRO API GET 17841467782877912: 401 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 04-Dec-26 12:00:00 PST. The current time is Friday, 18-Dec-26 14:46:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AomRUIQ5bRJZMhuKHCRzQjA\"}}"
   },
   {
    "data": "2026-12-17",
@@ -373,14 +373,14 @@
  ],
  "posts": [
   {
-   "pasta": "2026-12-17",
+   "pasta": "2026-12-18",
    "slides": [
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_01.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_02.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_03.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_04.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_05.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-17/slide_06.jpg"
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_06.jpg"
    ],
    "legenda": "Errei. E a cena não sai da cabeça.\n\nVocê apaga a luz e ela começa de novo: o que você disse, o que devia ter feito, a cara da pessoa. A gente repassa o erro mil vezes, como se dessa vez desse pra mudar o final.\n\nCulpa tem uma função: avisar que aquilo importa pra você. Ela só não foi feita pra virar casa.\n\nE sendo honesto: tem erro que pede desculpa e conserto. Sumir não apaga nada. Se dá pra reparar, repara. Se não dá, aprende e não repete.\n\nVocê não é o seu pior dia. Você é o que escolhe fazer depois dele.\n\nErrar faz parte. Ficar preso nisso, não.\n\nSalva esse post pra quando a cabeça não largar o erro e segue @darkgoodvibes pra mais.\n\n#vinlandsaga #fullmetalalchemist #rurounikenshin #dragonball #trigun #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Você não é o seu pior erro",
@@ -792,7 +792,6 @@
     "Hinata",
     "Usopp"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -850,7 +849,6 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -911,7 +909,6 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -974,7 +971,6 @@
     "Sakura",
     "Deku"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1004,7 +1000,6 @@
     "Mob",
     "Kaori"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1035,7 +1030,6 @@
     "Anya",
     "Nagi"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1068,7 +1062,6 @@
     "Reigen",
     "Shoya"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
