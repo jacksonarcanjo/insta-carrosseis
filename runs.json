@@ -270,8 +270,9 @@
  },
  {
   "data": "2026-12-18",
-  "quando": "18/12/2026 19:46",
-  "status": "erro",
-  "mensagem": "Robô do GitHub: falha ao publicar \"Você não é o seu pior erro\": ERRO API GET 17841467782877912: 401 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 04-Dec-26 12:00:00 PST. The current time is Friday, 18-Dec-26 14:46:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AomRUIQ5bRJZMhuKHCRzQjA\"}}"
+  "quando": "18/12/2026 19:48",
+  "status": "ok",
+  "mensagem": "Você não é o seu pior erro (publicado pelo Claude, aprovado pelo dono)",
+  "link": "https://www.instagram.com/p/DhG3IgmmlwF/"
  }
 ]

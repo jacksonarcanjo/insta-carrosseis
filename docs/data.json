@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-18T22:46:43+00:00",
+ "gerado_em": "2026-12-18T22:48:15+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 38,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFk1oid&_nc_oc=Adrf7PyLnelsdjK_KhJE3xaQ2KEYNnDXrzKDIBq_m3zK5Gu1AyR5JqOZdqP9tDBKm90&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=Rm-17Pov5e1srwg_gs5h5Q&oh=00_AQWt7dSAFLq2IA5XckT8n7qAmPz6sjhBt_GLww_r6huRYA&oe=6B2B5EDE",
+  "media_count": 39,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFEz3Hu&_nc_oc=AdpszJs-Ql4xxV7dcuHLdtV3jvitvm0omAcJpmjpTk_KozxqOJ95NYvXd-QqP2oH_uA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=2L74TWh9HStbwLzOrIcMmw&oh=00_AQWQ8kUR7x9AeqwtNVv2KPyI92VZmuA2fQAugqi-VXPltQ&oe=6B2B971E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -121,15 +121,20 @@
   "18350163292274183": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18022525418745719": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
   {
    "data": "2026-12-18",
-   "quando": "18/12/2026 19:46",
-   "status": "erro",
-   "mensagem": "Robô do GitHub: falha ao publicar \"Você não é o seu pior erro\": ERRO API GET 17841467782877912: 401 {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 04-Dec-26 12:00:00 PST. The current time is Friday, 18-Dec-26 14:46:43 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":463,\"fbtrace_id\":\"AomRUIQ5bRJZMhuKHCRzQjA\"}}"
+   "quando": "18/12/2026 19:48",
+   "status": "ok",
+   "mensagem": "Você não é o seu pior erro (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhG3IgmmlwF/"
   },
   {
    "data": "2026-12-17",
@@ -384,7 +389,24 @@
    ],
    "legenda": "Errei. E a cena não sai da cabeça.\n\nVocê apaga a luz e ela começa de novo: o que você disse, o que devia ter feito, a cara da pessoa. A gente repassa o erro mil vezes, como se dessa vez desse pra mudar o final.\n\nCulpa tem uma função: avisar que aquilo importa pra você. Ela só não foi feita pra virar casa.\n\nE sendo honesto: tem erro que pede desculpa e conserto. Sumir não apaga nada. Se dá pra reparar, repara. Se não dá, aprende e não repete.\n\nVocê não é o seu pior dia. Você é o que escolhe fazer depois dele.\n\nErrar faz parte. Ficar preso nisso, não.\n\nSalva esse post pra quando a cabeça não largar o erro e segue @darkgoodvibes pra mais.\n\n#vinlandsaga #fullmetalalchemist #rurounikenshin #dragonball #trigun #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Você não é o seu pior erro",
-   "publicado": null
+   "publicado": {
+    "id": "18022525418745719",
+    "permalink": "https://www.instagram.com/p/DhG3IgmmlwF/",
+    "timestamp": "2026-12-18T22:47:58+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Thorfinn",
+    "Edward Elric",
+    "Kenshin",
+    "Vegeta",
+    "Thorfinn",
+    "Vash"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-16",
@@ -792,6 +814,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -849,6 +872,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -909,6 +933,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -971,6 +996,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1000,6 +1026,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1030,6 +1057,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1062,6 +1090,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
