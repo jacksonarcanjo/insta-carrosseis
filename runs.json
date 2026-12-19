@@ -274,5 +274,17 @@
   "status": "ok",
   "mensagem": "Você não é o seu pior erro (publicado pelo Claude, aprovado pelo dono)",
   "link": "https://www.instagram.com/p/DhG3IgmmlwF/"
+ },
+ {
+  "data": "2026-12-19",
+  "quando": "19/12/2026 18:39",
+  "status": "pulado",
+  "mensagem": "Sem post aprovado para 19/12"
+ },
+ {
+  "data": "2026-12-20",
+  "quando": "19/12/2026 18:40",
+  "status": "rascunho",
+  "mensagem": "Cansado de parecer bem (rascunho de 16/12 remarcado para 20/12, aguardando aprovação do dono)"
  }
 ]

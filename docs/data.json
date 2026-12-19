@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-19T00:55:51+00:00",
+ "gerado_em": "2026-12-19T21:38:51+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 39,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFEz3Hu&_nc_oc=AdpszJs-Ql4xxV7dcuHLdtV3jvitvm0omAcJpmjpTk_KozxqOJ95NYvXd-QqP2oH_uA&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=2L74TWh9HStbwLzOrIcMmw&oh=00_AQWQ8kUR7x9AeqwtNVv2KPyI92VZmuA2fQAugqi-VXPltQ&oe=6B2B971E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwGCJWCs&_nc_oc=AdqvufyvdKHVwU52PRjTi6OoO2CeoO7Q7W2Q8DOzuDciIPRxI-3jrGaqhfISSBxE2hQ&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=tCW2iRaBJvNKyWMctfmrAQ&oh=00_AQVWdZ7FpZNMV67L0AehBJb8qoMrrPfBYRT2WklygzXwDA&oe=6B2CB05E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -123,12 +123,24 @@
    "comentarios": 0
   },
   "18022525418745719": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-20",
+   "quando": "19/12/2026 18:40",
+   "status": "rascunho",
+   "mensagem": "Cansado de parecer bem (rascunho de 16/12 remarcado para 20/12, aguardando aprovação do dono)"
+  },
+  {
+   "data": "2026-12-19",
+   "quando": "19/12/2026 18:39",
+   "status": "pulado",
+   "mensagem": "Sem post aprovado para 19/12"
+  },
   {
    "data": "2026-12-18",
    "quando": "18/12/2026 19:48",
@@ -317,20 +329,6 @@
    "status": "ok",
    "mensagem": "Fé quando tudo parece silêncio (tema ocaso)",
    "link": "https://www.instagram.com/p/DgV0e6DGDZO/"
-  },
-  {
-   "data": "2026-11-28",
-   "quando": "28/11/2026 18:41",
-   "status": "ok",
-   "mensagem": "Você merece descanso (tema oceano)",
-   "link": "https://www.instagram.com/p/DgTPm9Zj31W/"
-  },
-  {
-   "data": "2026-11-27",
-   "quando": "27/11/2026 18:43",
-   "status": "ok",
-   "mensagem": "Disciplina vence talento (rascunho aprovado de 25/11, publicado hoje)",
-   "link": "https://www.instagram.com/p/DgQrCDWD29q/"
   }
  ],
  "fila": [
@@ -378,6 +376,20 @@
  ],
  "posts": [
   {
+   "pasta": "2026-12-20",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_06.jpg"
+   ],
+   "legenda": "Cansado de parecer bem.\n\nNão é cansaço de fazer as coisas. É o cansaço de sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nO rosto até sorri. O olho conta outra história. O corpo segue em frente, mas a cabeça ficou presa numa conversa de ontem.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem depois de descansar, vale conversar com alguém de confiança ou com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#attackontitan #chainsawman #asilentvoice #tokyoghoul #frieren #anime #animebrasil #reflexao #darkgoodvibes",
+   "tema": "Cansado de parecer bem",
+   "publicado": null
+  },
+  {
    "pasta": "2026-12-18",
    "slides": [
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-18/slide_01.jpg",
@@ -404,23 +416,9 @@
     "Vash"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
-  },
-  {
-   "pasta": "2026-12-16",
-   "slides": [
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_01.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_02.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_03.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_04.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_05.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-16/slide_06.jpg"
-   ],
-   "legenda": "Cansado de parecer bem.\n\nNão é cansaço de fazer as coisas. É o cansaço de sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nO rosto até sorri. O olho conta outra história. O corpo segue em frente, mas a cabeça ficou presa numa conversa de ontem.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem depois de descansar, vale conversar com alguém de confiança ou com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#attackontitan #chainsawman #asilentvoice #tokyoghoul #frieren #anime #animebrasil #reflexao #darkgoodvibes",
-   "tema": "Cansado de parecer bem",
-   "publicado": null
   },
   {
    "pasta": "2026-12-15",
@@ -814,6 +812,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -871,6 +870,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -931,6 +931,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -993,6 +994,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1022,6 +1024,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1052,6 +1055,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1084,6 +1088,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
