@@ -286,5 +286,11 @@
   "quando": "19/12/2026 20:30",
   "status": "rascunho",
   "mensagem": "Cansado de parecer bem (refeito no estilo tinta chapada verde; o da retícula foi reprovado), aguardando aprovação"
+ },
+ {
+  "data": "2026-12-19",
+  "quando": "19/12/2026 20:59",
+  "status": "pulado",
+  "mensagem": "Robô do GitHub: não havia rascunho pronto para hoje. Nenhum post foi feito."
  }
 ]
