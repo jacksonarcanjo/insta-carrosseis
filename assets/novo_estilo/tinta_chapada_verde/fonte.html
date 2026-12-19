@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:DMS;src:url(../fonts/fontsource-dm-serif-display-5.3.1/files/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:DMS;font-style:italic;src:url(../fonts/fontsource-dm-serif-display-5.3.1/files/dm-serif-display-latin-400-italic.woff2)}
+@font-face{font-family:Arc;font-weight:500;src:url(../fonts/fontsource-archivo-5.3.1/files/archivo-latin-500-normal.woff2)}
+@font-face{font-family:Arc;font-weight:900;src:url(../fonts/fontsource-archivo-5.3.1/files/archivo-latin-900-normal.woff2)}
+body{margin:0;background:#222}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;margin:0 0 20px;background:var(--bg)}
+.l{position:absolute;left:0;top:0;width:1080px;height:1350px}
+.tt,.bt{position:absolute;left:0;width:1080px;text-align:center;color:#fbfbf7;white-space:nowrap;line-height:1}
+.tt{top:18px;font:400 300px/1 DMS;letter-spacing:-.025em}
+.bt{bottom:-18px;font:900 300px/1 Arc;letter-spacing:-.055em}
+.lab{position:absolute;font:500 25px/1.22 Arc;color:#111;letter-spacing:-.005em}
+.frase{position:absolute;font:400 46px/1.08 DMS;color:#111;letter-spacing:-.01em}
+.frase i{font-style:italic}
+.tag{position:absolute;left:40px;bottom:46px;font:400 italic 34px/1 DMS;color:#111}
+.siga{position:absolute;font:900 34px/1 Arc;color:#111;letter-spacing:-.02em}
+</style></head><body>
+<script>
+const BG='#1fd68c';
+const D=[
+ {t:'CANSADO',b:'TÔ BEM.',nm:'Denji',ob:'Chainsaw Man',f:'cansado de<br>parecer bem<br>o tempo todo.',fp:'left:40px;top:470px'},
+ {t:'O ROSTO',b:'SORRI',nm:'Kaneki',ob:'Tokyo Ghoul',f:'e o olho<br>conta outra<br>história.',fp:'right:40px;top:600px;text-align:right'},
+ {t:'O CORPO',b:'SEGUE',nm:'Mob',ob:'Mob Psycho 100',f:'a cabeça<br>ficou presa<br>numa conversa<br>de ontem.',fp:'right:40px;top:560px;text-align:right'},
+ {t:'E SENDO',b:'HONESTO',nm:'Kaneki',ob:'Tokyo Ghoul',f:'nem todo dia<br>dá pra disfarçar.<br><i>e não precisa dar.</i>',fp:'left:40px;top:330px'},
+ {t:'PAUSA',b:'NÃO É FIM',nm:'Frieren',ob:'Frieren',f:'descansar<br>não é desistir.<br>é o que te faz<br><i>continuar.</i>',fp:'right:40px;top:620px;text-align:right'},
+ {t:'CALMA',b:'CONTIGO',nm:'Shoya',ob:'A Silent Voice',f:'olha pra você<br>com a mesma calma<br>que você olha<br>pros outros.',fp:'left:40px;top:470px',siga:1},
+];
+D.forEach((d,i)=>{const k=i+1;document.write(`<div class="s" id="s${k}" style="--bg:${BG}">
+<div class="tt">${d.t}</div>
+<img class="l" src="l/i${k}.png">
+<div class="bt">${d.b}</div>
+<div class="lab" style="left:40px;top:36px">${d.nm}<br>${d.ob}</div>
+<div class="lab" style="right:40px;top:36px;text-align:right">darkgoodvibes<br>0${k} / 06</div>
+<div class="frase" style="${d.fp}">${d.f}</div>
+${d.siga?'<div class="siga" style="left:40px;top:745px">siga @darkgoodvibes</div>':''}
+</div>`)});
+document.fonts.ready.then(()=>{document.querySelectorAll('.tt,.bt').forEach(t=>{
+ const r=document.createRange();r.selectNodeContents(t);const w=r.getBoundingClientRect().width;
+ const fs=parseFloat(getComputedStyle(t).fontSize);t.style.fontSize=Math.min(fs*1010/w, t.classList.contains('tt')?330:310)+'px'});
+ document.body.dataset.ready=1});
+</script></body></html>

@@ -3,18 +3,18 @@
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "estilo retícula rosa e roxo (ref 7 do quadro do Pinterest, escolhida pelo dono): papel lilás dobrado; dois personagens por slide em retícula de uma cor só (o da frente rosa com contorno azul-marinho anguloso, o de trás roxo sangrando pela borda); título com inicial em script (Ephesis) + Instrument Sans, 2ª linha rosa em faixa azul-marinho com marcação de seleção (linha contínua, sem tracejado) e pílula rosa embaixo; nuance honesta no slide 4; último slide frase de fechamento + siga, sem pergunta",
- "fontes": "ephesis (inicial), instrument sans 400",
+ "tema": "estilo tinta chapada verde (ref do Pinterest: pôster 'PLUS ULTRA'): fundo verde-menta chapado, mangá em tinta preta pura (branco do desenho vira o próprio fundo), meios-tons em linhas horizontais, falhas de impressão e deslocamentos de glitch; palavra gigante branca em serifa (DM Serif Display) no alto, atrás do personagem, e palavra gigante em sans pesada (Archivo 900) embaixo, na frente dele; rótulos pequenos nos cantos e frase em serifa preta no espaço livre; sem caixas, sem japonês; nuance honesta no slide 4; último slide frase + siga, sem pergunta",
+ "fontes": "dm serif display (títulos de cima, frases), archivo 900 (títulos de baixo), archivo 500 (rótulos)",
  "refs": [
-  "Pinterest: carrossel 'Você não dá conta de tudo e tá tudo bem' (assets/novo_estilo/reticula_rosa_roxo/referencia.jpg)"
+  "Pinterest: pôster 'PLUS ULTRA' (assets/novo_estilo/tinta_chapada_verde/referencia.jpg)"
  ],
  "personagens": [
-  "Eren",
   "Denji",
-  "Shoya",
+  "Kaneki",
+  "Mob",
   "Kaneki",
   "Frieren",
-  "Mikasa"
+  "Shoya"
  ],
- "obra": "Attack on Titan, Chainsaw Man, A Silent Voice, Tokyo Ghoul, Frieren"
+ "obra": "Chainsaw Man, Tokyo Ghoul, Mob Psycho 100, Frieren, A Silent Voice"
 }
