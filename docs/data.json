@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T00:59:00+00:00",
+ "gerado_em": "2026-12-20T21:38:52+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 39,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFg3guG&_nc_oc=AdpL3gyUVepz1cqTICCKIB8cV3Upy38nu6Qoq55jBPqM-Qsb-JSyln8d7XDoL9eonpk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=Mjo6yjbwmUkbSfOXPC2-yg&oh=00_AQWlLWAn9lnVO_PtmbnzuZnSbP3051J9dhD4ZAHjwUeCrg&oe=6B2CE89E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_8zdkwae94EQ7kNvwEppe1Q&_nc_oc=Adq2t2QeaPihf_L_ugPhc-jK7OOMZHTtInjMUsbfK-lwDZUDy1_feNIJoMTlaaM75I4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=EwK4PDXAfPYyTPZEKkpZhA&oh=00_AQWTs7G9dFjFyMZSgSiQVuGjxbV8pO6agQ080TfeCGdFRg&oe=6B2E01DE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -130,6 +130,12 @@
  "erro_api": null,
  "execucoes": [
   {
+   "data": "2026-12-20",
+   "quando": "20/12/2026 18:38",
+   "status": "pulado",
+   "mensagem": "Sem post aprovado para 20/12 (4ª versão de 'Cansado de parecer bem' aguardando o dono; movida para 21/12)"
+  },
+  {
    "data": "2026-12-19",
    "quando": "19/12/2026 21:11",
    "status": "pulado",
@@ -142,10 +148,10 @@
    "mensagem": "Robô do GitHub: não havia rascunho pronto para hoje. Nenhum post foi feito."
   },
   {
-   "data": "2026-12-20",
+   "data": "2026-12-21",
    "quando": "19/12/2026 22:40",
    "status": "rascunho",
-   "mensagem": "Cansado de parecer bem (3ª versão: carrossel panorâmico com fio que desembola), aguardando aprovação"
+   "mensagem": "Cansado de parecer bem (4ª versão: frase corrigida à mão em vermelho), aguardando aprovação; movido de 20/12"
   },
   {
    "data": "2026-12-19",
@@ -320,13 +326,6 @@
    "status": "ok",
    "mensagem": "Autoestima (Naruto), nova direção de arte",
    "link": "https://www.instagram.com/p/Dga-AaKjqH5/"
-  },
-  {
-   "data": "2026-11-30",
-   "quando": "30/11/2026 20:55",
-   "status": "ok",
-   "mensagem": "Pensamentos intrusivos (post extra, nova direção de arte)",
-   "link": "https://www.instagram.com/p/DgYog4fEX1G/"
   }
  ],
  "fila": [
@@ -374,16 +373,16 @@
  ],
  "posts": [
   {
-   "pasta": "2026-12-20",
+   "pasta": "2026-12-21",
    "slides": [
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_01.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_02.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_03.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_04.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_05.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-20/slide_06.jpg"
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_06.jpg"
    ],
-   "legenda": "Cansado de parecer bem.\n\nDe sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nO rosto até sorri. O olho conta outra história. O corpo segue em frente, mas a cabeça ficou presa numa conversa de ontem.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem com descanso, vale conversar com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#chainsawman #tokyoghoul #mobpsycho100 #frieren #asilentvoice #anime #animebrasil #reflexao #darkgoodvibes",
+   "legenda": "Cansado de parecer bem.\n\nDe sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nA gente manda a versão editada: \"tô bem\", \"foi só um dia corrido\", \"não foi nada\". A verdade fica rabiscada por baixo, esperando alguém ler.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem com descanso, vale conversar com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#chainsawman #jujutsukaisen #evangelion #asilentvoice #frieren #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Cansado de parecer bem",
    "publicado": null
   },
