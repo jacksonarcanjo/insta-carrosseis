@@ -3,18 +3,18 @@
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "carrossel PANORÂMICO (fora da caixa): os 6 slides são uma imagem contínua de 6480px; fundo em degradê do laranja-quente (cansaço) ao azul-claro (calma) com grão; um fio desenhado à mão começa embolado em volta da cabeça dos personagens e vai se desenrolando até virar uma linha reta que termina num ponto ao lado do 'siga'; palavra gigante em Fraunces 900 itálico creme (alternando em cima, atrás do personagem, e embaixo, na frente); mangá em tinta preta sem fundo; frases em Fraunces itálico; rótulos 0X/06 · deslize →; nuance honesta no slide 4; último slide frase + siga, sem pergunta",
- "fontes": "fraunces 900 itálico (palavras gigantes), fraunces 400 itálico/700 (frases), archivo (rótulos)",
+ "tema": "'A VERSÃO QUE EU MANDO × A VERDADE': cenas coloridas de anime em tela cheia; cada slide é uma frase digitada (Instrument Serif, creme) que a gente fala pra parecer bem, corrigida à mão com caneta vermelha (palavra riscada + a verdade escrita em cima em Nanum Pen Script; círculo no 'honesto'; sublinhado duplo); nuance honesta no slide 4; último slide limpo, sem correção, frase + siga, sem pergunta",
+ "fontes": "instrument serif (frases digitadas), nanum pen script (correções à mão)",
  "refs": [
-  "conceito próprio: panorama contínuo + fio que desembola (assets/novo_estilo/panorama_fio/)"
+  "conceito próprio: revisão com caneta vermelha (assets/novo_estilo/versao_corrigida/)"
  ],
  "personagens": [
   "Denji",
-  "Kaneki",
-  "Mob",
-  "Kaneki",
+  "Nanami",
+  "Shinji",
+  "Shoya",
   "Frieren",
-  "Shoya"
+  "céu noturno"
  ],
- "obra": "Chainsaw Man, Tokyo Ghoul, Mob Psycho 100, Frieren, A Silent Voice"
+ "obra": "Chainsaw Man, Jujutsu Kaisen, Evangelion, A Silent Voice, Frieren"
 }
