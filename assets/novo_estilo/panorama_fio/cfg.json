@@ -1,0 +1,59 @@
+{
+ "W": 6480,
+ "ink": [
+  16,
+  14,
+  22
+ ],
+ "slides": {
+  "1": {
+   "src": "scratchpad/d20/cut/s1.png",
+   "w": 800,
+   "x": 440,
+   "y": 360,
+   "glitch": 0
+  },
+  "2": {
+   "src": "scratchpad/d20/cut/s2.png",
+   "w": 800,
+   "x": 1460,
+   "y": 302,
+   "glitch": 0
+  },
+  "3": {
+   "src": "scratchpad/d20/cut/s3.png",
+   "crop": [
+    449,
+    372,
+    1454,
+    1880
+   ],
+   "nobbox": true,
+   "w": 560,
+   "x": 2680,
+   "y": 640,
+   "glitch": 0
+  },
+  "4": {
+   "src": "scratchpad/d20/cut/s4.png",
+   "w": 1000,
+   "x": 3300,
+   "y": 470,
+   "glitch": 0
+  },
+  "5": {
+   "src": "scratchpad/d20/cut/s5.png",
+   "w": 660,
+   "x": 4800,
+   "y": 250,
+   "glitch": 0
+  },
+  "6": {
+   "src": "scratchpad/d20/cut/s6.png",
+   "w": 640,
+   "x": 5800,
+   "y": 390,
+   "glitch": 0
+  }
+ }
+}

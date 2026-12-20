@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T00:11:30+00:00",
+ "gerado_em": "2026-12-20T00:59:00+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 39,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFT0J7k&_nc_oc=Adp0XH5utu5rVuK-ElB8A3hXXPKwWM6MYAypYm1pjX8SiYR3L_zSwZ36S9Qir5TcIYk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=eE9inU28T0bB80dh_8k4Zg&oh=00_AQVGS12NZr5pcGgltgjEa4IuMOb5MXQD8T953zxPD7em8A&oe=6B2CE89E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_uwpGv-laa0Q7kNvwFg3guG&_nc_oc=AdpL3gyUVepz1cqTICCKIB8cV3Upy38nu6Qoq55jBPqM-Qsb-JSyln8d7XDoL9eonpk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=Mjo6yjbwmUkbSfOXPC2-yg&oh=00_AQWlLWAn9lnVO_PtmbnzuZnSbP3051J9dhD4ZAHjwUeCrg&oe=6B2CE89E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -127,7 +127,7 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
   {
    "data": "2026-12-19",
@@ -143,9 +143,9 @@
   },
   {
    "data": "2026-12-20",
-   "quando": "19/12/2026 20:30",
+   "quando": "19/12/2026 22:40",
    "status": "rascunho",
-   "mensagem": "Cansado de parecer bem (refeito no estilo tinta chapada verde; o da retícula foi reprovado), aguardando aprovação"
+   "mensagem": "Cansado de parecer bem (3ª versão: carrossel panorâmico com fio que desembola), aguardando aprovação"
   },
   {
    "data": "2026-12-19",
@@ -810,6 +810,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -867,6 +868,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -927,6 +929,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -989,6 +992,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1018,6 +1022,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1048,6 +1053,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1080,6 +1086,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0

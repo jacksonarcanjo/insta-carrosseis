@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Fr;font-weight:900;font-style:italic;src:url(../fonts/fontsource-fraunces-5.3.1/files/fraunces-latin-900-italic.woff2)}
+@font-face{font-family:Fr;font-weight:400;font-style:italic;src:url(../fonts/fontsource-fraunces-5.3.1/files/fraunces-latin-400-italic.woff2)}
+@font-face{font-family:Fr;font-weight:700;font-style:normal;src:url(../fonts/fontsource-fraunces-5.3.1/files/fraunces-latin-700-normal.woff2)}
+@font-face{font-family:Arc;font-weight:500;src:url(../fonts/fontsource-archivo-5.3.1/files/archivo-latin-500-normal.woff2)}
+@font-face{font-family:Arc;font-weight:900;src:url(../fonts/fontsource-archivo-5.3.1/files/archivo-latin-900-normal.woff2)}
+body{margin:0;background:#222}
+#p{position:relative;width:6480px;height:1350px;overflow:hidden;
+ background:linear-gradient(90deg,#ff5a2c 0%,#ff4a5e 18%,#ff4f9a 34%,#c25cff 52%,#6f6dff 70%,#4d8dff 86%,#62c6ff 100%)}
+.l{position:absolute;left:0;top:0;width:6480px;height:1350px}
+.grain{mix-blend-mode:soft-light;opacity:.55}
+.w{position:absolute;font:900 italic 330px/1 Fr;color:#fffaf2;letter-spacing:-.035em;white-space:nowrap;font-variation-settings:"SOFT" 100}
+.f{position:absolute;font:400 italic 46px/1.12 Fr;color:#140f1c;letter-spacing:-.01em}
+.f b{font-weight:700;font-style:normal}
+.lab{position:absolute;font:500 25px/1.2 Arc;color:#140f1c}
+.siga{position:absolute;font:900 36px/1 Arc;color:#140f1c;letter-spacing:-.02em}
+svg{position:absolute;left:0;top:0}
+</style></head><body>
+<div id="p">
+ <img class="l grain" src="l/grain.png">
+ <div class="w" style="left:40px;top:78px;font-size:296px">cansado</div>
+ <div class="w" style="left:2200px;top:62px">segue</div>
+ <div class="w" style="left:4370px;top:62px">pausa</div>
+ <img class="l" src="l/i1.png"><img class="l" src="l/i2.png"><img class="l" src="l/i3.png">
+ <img class="l" src="l/i4.png"><img class="l" src="l/i5.png"><img class="l" src="l/i6.png">
+ <div class="w" style="left:1120px;top:1010px">sorri,</div>
+ <div class="w" style="left:3290px;top:1010px">honesto</div>
+ <div class="w" style="left:5450px;top:1010px">calma.</div>
+ <svg id="ln" width="6480" height="1350"></svg>
+ <div class="f" style="left:60px;top:430px">de parecer bem<br>o tempo todo.</div>
+ <div class="f" style="left:1140px;top:120px">o rosto sorri.<br>o olho conta<br>outra história.</div>
+ <div class="f" style="left:2220px;top:390px">o corpo segue.<br>a cabeça ficou presa<br>numa conversa de ontem.</div>
+ <div class="f" style="left:3300px;top:110px"><b>e sendo honesto:</b><br>nem todo dia dá<br>pra disfarçar.<br>e não precisa dar.</div>
+ <div class="f" style="left:4380px;top:440px">descansar<br>não é desistir.<br>é o que te faz<br>continuar.</div>
+ <div class="f" style="left:5500px;top:120px">olha pra você<br>com a mesma calma<br>que você olha<br>pros outros.</div>
+ <div class="siga" style="left:5500px;top:865px">siga @darkgoodvibes</div>
+ <!-- rótulos por slide -->
+ <div id="labs"></div>
+</div>
+<script>
+const names=[['Denji','Chainsaw Man'],['Kaneki','Tokyo Ghoul'],['Mob','Mob Psycho 100'],['Kaneki','Tokyo Ghoul'],['Frieren','Frieren'],['Shoya','A Silent Voice']];
+let h='';names.forEach((n,i)=>{const x=1080*i;
+ h+=`<div class="lab" style="left:${x+1080-40}px;top:28px;transform:translateX(-100%);text-align:right;white-space:nowrap">${n[0]} · ${n[1]}</div>`;
+ h+=`<div class="lab" style="left:${x+40}px;top:28px">0${i+1}/06${i<5?' &nbsp;deslize →':''}</div>`});
+document.getElementById('labs').innerHTML=h;
+// fio: embolado no começo, desenrola até virar reta
+function rnd(s){return()=>{s=(s*16807)%2147483647;return s/2147483647}}
+const R=rnd(42);let pts=[];const N=2600,xEnd=5440,y0=830;
+let nx=[0,0,0],ph=0;
+for(let i=0;i<=N;i++){const t=i/N;const x=-40+t*(xEnd+40);
+ const k=Math.pow(Math.max(0,1-t*1.12),1.6);           // força do emaranhado
+ ph+=0.20+0.10*k;                                         // laços
+ const r=180*k+6*(1-t);
+ for(let j=0;j<3;j++)nx[j]=nx[j]*0.985+(R()-.5)*1.2;
+ const px=x+r*Math.cos(ph)*0.9+nx[0]*20*k, py=y0+r*Math.sin(ph*1.07)+nx[1]*30*k+Math.sin(t*9)*40*(1-t)*(t>0.85?0:1);
+ pts.push([px,py])}
+let d='M'+pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L');
+const svg=document.getElementById('ln');
+svg.innerHTML=`<path d="${d}" fill="none" stroke="#140f1c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="${xEnd}" y1="${y0}" x2="5800" y2="${y0}" stroke="#140f1c" stroke-width="6" stroke-linecap="round"/>
+<circle cx="5800" cy="${y0}" r="14" fill="#140f1c"/>`;
+document.fonts.ready.then(()=>{document.body.dataset.ready=1});
+</script></body></html>
