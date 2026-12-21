@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-21T00:47:34+00:00",
+ "gerado_em": "2026-12-21T21:38:43+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 39,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_8zdkwae94EQ7kNvwEppe1Q&_nc_oc=Adq2t2QeaPihf_L_ugPhc-jK7OOMZHTtInjMUsbfK-lwDZUDy1_feNIJoMTlaaM75I4&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=EwK4PDXAfPYyTPZEKkpZhA&oh=00_AQWTs7G9dFjFyMZSgSiQVuGjxbV8pO6agQ080TfeCGdFRg&oe=6B2E01DE",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_8zdkwae94EQ7kNvwEcvCtf&_nc_oc=AdospxEZYrd92ec-6KYAwRKo7bAP1hI_8eOSZEK-66i1gJc7HGCi5svhyKonLLyDyhU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=O79lsmYbasWs2Ojc8nEAxg&oh=00_AQV3XpGXPQW_GiTfARRCGyq46Q5j9hTslwFGae_h-bUH3w&oe=6B2F535E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -127,8 +127,14 @@
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-21",
+   "quando": "21/12/2026 18:38",
+   "status": "pulado",
+   "mensagem": "Sem post aprovado para 21/12 (4ª versão de 'Cansado de parecer bem' aguardando o dono; movida para 22/12)"
+  },
   {
    "data": "2026-12-20",
    "quando": "20/12/2026 21:47",
@@ -160,10 +166,10 @@
    "mensagem": "Robô do GitHub: não havia rascunho pronto para hoje. Nenhum post foi feito."
   },
   {
-   "data": "2026-12-21",
+   "data": "2026-12-22",
    "quando": "19/12/2026 22:40",
    "status": "rascunho",
-   "mensagem": "Cansado de parecer bem (4ª versão: frase corrigida à mão em vermelho), aguardando aprovação; movido de 20/12"
+   "mensagem": "Cansado de parecer bem (4ª versão: frase corrigida à mão em vermelho), aguardando aprovação; movido de 21/12"
   },
   {
    "data": "2026-12-19",
@@ -317,13 +323,6 @@
    "status": "ok",
    "mensagem": "Coragem de pedir ajuda (publicado pelo Claude às 19:14; o agendamento do GitHub não disparou às 18:40)",
    "link": "https://www.instagram.com/p/DgiwHz5DfMT/"
-  },
-  {
-   "data": "2026-12-03",
-   "quando": "03/12/2026 18:41",
-   "status": "ok",
-   "mensagem": "Gratidão pelas pequenas coisas (tela cheia, sem caixas)",
-   "link": "https://www.instagram.com/p/DggHoxOD-S7/"
   }
  ],
  "fila": [
@@ -371,14 +370,14 @@
  ],
  "posts": [
   {
-   "pasta": "2026-12-21",
+   "pasta": "2026-12-22",
    "slides": [
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_01.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_02.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_03.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_04.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_05.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-21/slide_06.jpg"
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_06.jpg"
    ],
    "legenda": "Cansado de parecer bem.\n\nDe sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nA gente manda a versão editada: \"tô bem\", \"foi só um dia corrido\", \"não foi nada\". A verdade fica rabiscada por baixo, esperando alguém ler.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem com descanso, vale conversar com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#chainsawman #jujutsukaisen #evangelion #asilentvoice #frieren #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Cansado de parecer bem",
@@ -807,6 +806,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -864,6 +864,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -924,6 +925,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -986,6 +988,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1015,6 +1018,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1045,6 +1049,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1077,6 +1082,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
