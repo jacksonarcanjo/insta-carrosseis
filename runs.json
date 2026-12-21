@@ -304,5 +304,11 @@
   "quando": "20/12/2026 18:38",
   "status": "pulado",
   "mensagem": "Sem post aprovado para 20/12 (4ª versão de 'Cansado de parecer bem' aguardando o dono; movida para 21/12)"
+ },
+ {
+  "data": "2026-12-20",
+  "quando": "20/12/2026 21:41",
+  "status": "pulado",
+  "mensagem": "Robô do GitHub: não havia rascunho pronto para hoje. Nenhum post foi feito."
  }
 ]

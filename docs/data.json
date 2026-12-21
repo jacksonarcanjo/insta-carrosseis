@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-20T21:38:52+00:00",
+ "gerado_em": "2026-12-21T00:41:51+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -127,8 +127,14 @@
    "comentarios": 0
   }
  },
- "erro_api": null,
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
+  {
+   "data": "2026-12-20",
+   "quando": "20/12/2026 21:41",
+   "status": "pulado",
+   "mensagem": "Robô do GitHub: não havia rascunho pronto para hoje. Nenhum post foi feito."
+  },
   {
    "data": "2026-12-20",
    "quando": "20/12/2026 18:38",
@@ -319,13 +325,6 @@
    "status": "ok",
    "mensagem": "Solidão (estilo pin #29), nova direção de arte",
    "link": "https://www.instagram.com/p/Dgdix6gj98U/"
-  },
-  {
-   "data": "2026-12-01",
-   "quando": "01/12/2026 18:41",
-   "status": "ok",
-   "mensagem": "Autoestima (Naruto), nova direção de arte",
-   "link": "https://www.instagram.com/p/Dga-AaKjqH5/"
   }
  ],
  "fila": [
@@ -809,7 +808,6 @@
     "Hinata",
     "Usopp"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -867,7 +865,6 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -928,7 +925,6 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -991,7 +987,6 @@
     "Sakura",
     "Deku"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1021,7 +1016,6 @@
     "Mob",
     "Kaori"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1052,7 +1046,6 @@
     "Anya",
     "Nagi"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1085,7 +1078,6 @@
     "Reigen",
     "Shoya"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
