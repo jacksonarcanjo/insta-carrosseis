@@ -328,5 +328,12 @@
   "quando": "22/12/2026 18:38",
   "status": "pulado",
   "mensagem": "Sem post aprovado para 22/12 (4ª versão de 'Cansado de parecer bem' aguardando o dono; movida para 23/12)"
+ },
+ {
+  "data": "2026-12-22",
+  "quando": "22/12/2026 20:29",
+  "status": "ok",
+  "mensagem": "Dá pra ir devagar (publicado pelo Claude, aprovado pelo dono)",
+  "link": "https://www.instagram.com/p/DhRPBPuDc9h/"
  }
 ]

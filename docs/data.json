@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-22T21:38:54+00:00",
+ "gerado_em": "2026-12-22T23:29:23+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 39,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_8zdkwae94EQ7kNvwEywouY&_nc_oc=AdrMrBCob_deb3rJB5p_NGN3onYzH8bkA4nZMkPqpMzyRAPmI4NC6_HjV9U1xHaRkvM&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=K3gRb6Vqy9ALbJxve2T83g&oh=00_AQVtQ0PIb0tBUb6nlbr_OcfoFZUB2NrySk9kYhZxnFukMg&oe=6B30A4DE",
+  "media_count": 40,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_8zdkwae94EQ7kNvwEZ4Sq_&_nc_oc=AdraeBhpEsRYfAlMjQgt71dYazms9d1ViahE2xcuy93SaRbK3j0KUTofTf6UDC89Fjs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=pz20DlbL6PG-gSpN0jL8Lg&oh=00_AQUgz3D-kBdJoAfc82frugZwK7CqT7AtLTRGC3JKryuhwQ&oe=6B30DD1E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -125,10 +125,21 @@
   "18022525418745719": {
    "curtidas": 1,
    "comentarios": 0
+  },
+  "18382089490209817": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
  "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-22",
+   "quando": "22/12/2026 20:29",
+   "status": "ok",
+   "mensagem": "Dá pra ir devagar (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhRPBPuDc9h/"
+  },
   {
    "data": "2026-12-22",
    "quando": "22/12/2026 18:38",
@@ -316,12 +327,6 @@
    "status": "ok",
    "mensagem": "Quando você se sente insuficiente (publicado pelo Claude às 19:11; o token do GitHub tinha vencido)",
    "link": "https://www.instagram.com/p/DglUn-6Dsdg/"
-  },
-  {
-   "data": "2026-12-05",
-   "quando": "05/12/2026 00:02",
-   "status": "erro",
-   "mensagem": "Robô do GitHub (execução atrasada, rodou 00:02): token do segredo META_TOKEN vencido em 04/12 17:00. Nada foi publicado."
   }
  ],
  "fila": [
@@ -369,18 +374,87 @@
  ],
  "posts": [
   {
-   "pasta": "2026-12-23",
+   "pasta": "2026-12-27",
    "slides": [
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-23/slide_01.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-23/slide_02.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-23/slide_03.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-23/slide_04.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-23/slide_05.jpg",
-    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-23/slide_06.jpg"
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_06.jpg"
    ],
    "legenda": "Cansado de parecer bem.\n\nDe sorrir no trabalho, responder \"tô bem\" no automático e segurar tudo até chegar em casa.\n\nA gente manda a versão editada: \"tô bem\", \"foi só um dia corrido\", \"não foi nada\". A verdade fica rabiscada por baixo, esperando alguém ler.\n\nE sendo honesto: nem todo dia dá pra disfarçar, e não precisa. Se esse cansaço não passa nem com descanso, vale conversar com um profissional.\n\nDescansar não é desistir. É o que deixa você continuar.\n\nOlha pra você com a mesma calma que você olha pros outros.\n\nSalva esse post pra um dia pesado e segue @darkgoodvibes pra mais.\n\n#chainsawman #jujutsukaisen #evangelion #asilentvoice #frieren #anime #animebrasil #reflexao #darkgoodvibes",
    "tema": "Cansado de parecer bem",
    "publicado": null
+  },
+  {
+   "pasta": "2026-12-26",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-26/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-26/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-26/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-26/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-26/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-26/slide_06.jpg"
+   ],
+   "legenda": "Amanhã eu começo. Dessa vez é sério.\n\nSó mais cinco minutinhos.\nDepois eu respondo (faz três semanas).\nNunca mais compro nada esse mês.\n\nE sendo honesto: hoje eu fiz metade. Metade já conta.\n\nAno que vem a meta é prometer menos e rir mais.\n\nSalva esse post pra janeiro e segue @darkgoodvibes pra mais.\n\n#haikyuu #umaruchan #bocchitherock #demonslayer #zenitsu #spyxfamily #anya #anime #animebrasil #humoranime #darkgoodvibes",
+   "tema": "Promessas que ninguém cumpre",
+   "publicado": null
+  },
+  {
+   "pasta": "2026-12-25",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-25/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-25/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-25/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-25/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-25/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-25/slide_06.jpg"
+   ],
+   "legenda": "O que eu quero de 2027:\n\nLeveza, a que couber na mala.\nCalma, antes das 8h.\nTempo, pra gastar com quem eu gosto.\nCoragem, pra falar não sem pedir desculpa.\n\nE sendo honesto: um pouco de sorte também.\n\nO resto é tentar de novo.\n\nSalva esse post pra reler em dezembro que vem e segue @darkgoodvibes pra mais.\n\n#violetevergarden #frieren #onepiece #luffy #anime #animebrasil #anonovo #2027 #darkgoodvibes",
+   "tema": "O que eu quero de 2027",
+   "publicado": null
+  },
+  {
+   "pasta": "2026-12-24",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-24/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-24/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-24/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-24/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-24/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-24/slide_06.jpg"
+   ],
+   "legenda": "Saudade de quem ainda tá vivo.\n\nNão teve briga, não teve motivo. Só foi ficando pra depois, até o depois virar ano.\n\nHoje eu sei que você tá bem pelos stories. E sendo honesto: eu também parei de ligar.\n\nMas ainda guardo a piada que só a gente entende.\n\nFim de ano é uma boa desculpa. Manda um oi.\n\nSalva esse post pra lembrar dessa pessoa e segue @darkgoodvibes pra mais.\n\n#jujutsukaisen #gojo #geto #horimiya #manga #anime #animebrasil #amizade #saudade #darkgoodvibes",
+   "tema": "Saudade de quem ainda tá vivo",
+   "publicado": null
+  },
+  {
+   "pasta": "2026-12-22",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-22/slide_06.jpg"
+   ],
+   "legenda": "Dá pra ir devagar.\n\nTem gente que saiu antes, tem gente que saiu com ajuda, e tem gente que ainda tá procurando o caminho. Não é a mesma corrida.\n\nE sendo honesto: eu também me comparo. Abro o celular, vejo todo mundo chegando em algum lugar e acho que fiquei pra trás.\n\nAí olho pra cima e lembro que o céu é grande demais pra ter pressa.\n\nQuem chega depois também chega.\n\nSalva esse post pra um dia corrido e segue @darkgoodvibes pra mais.\n\n#mushokutensei #anime #animebrasil #animeaesthetic #ceu #reflexao #calma #darkgoodvibes",
+   "tema": "Dá pra ir devagar",
+   "publicado": {
+    "id": "18382089490209817",
+    "permalink": "https://www.instagram.com/p/DhRPBPuDc9h/",
+    "timestamp": "2026-12-22T23:29:10+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Roxy e Rudeus",
+    "personagens de costas, sem obra definida"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-18",
