@@ -3,18 +3,18 @@
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "Natal: frases escritas em pisca-pisca (letra manuscrita de um fio só com lâmpadas acesas) sobre cenas natalinas de anime, varal de luzes que continua de um slide pro outro, letras atrás das cabeças, luz fria no slide triste; mesa cheia, lugar vazio, alguém puxa uma cadeira; nuance honesta no slide 4; fecha com 'sempre cabe mais um' + feliz natal + siga",
- "fontes": "sacramento (em lâmpadas), figtree 700 (siga)",
+ "tema": "Natal: bloco de cor (vermelho, verde, creme) com frase em serifa alta ocupando a largura toda, cena conhecida de anime embaixo e personagem saindo da cena por cima do título; barulho, quem faz falta, Naruto sozinho no balanço, Iruka puxa uma cadeira, balcão cheio; nuance honesta no slide 4; fecha com 'Sempre cabe mais um.' + feliz natal + siga",
+ "fontes": "playfair 600 esticada (frases), figtree 700 (siga)",
  "refs": [
-  "conceito próprio: assets/novo_estilo/pisca_pisca/"
+  "Pinterest: cartaz 'Waiting for Christmas' (serifa alta, pessoa na frente da letra)"
  ],
  "personagens": [
-  "Yuji, Nobara, Gojo e Megumi",
-  "Denji, Power e Aki",
-  "Frieren",
-  "rapaz de costas",
-  "Hana, Miyuki e Gin",
-  "Anya e Franky"
+  "Luffy e o bando",
+  "Yuji, Megumi e Nobara",
+  "Tanjiro e família",
+  "Naruto",
+  "Iruka e Naruto",
+  "Naruto e Iruka no Ichiraku"
  ],
- "obra": "Jujutsu Kaisen, Chainsaw Man, Frieren, Tokyo Godfathers, Spy x Family"
+ "obra": "One Piece, Jujutsu Kaisen, Demon Slayer, Naruto"
 }
