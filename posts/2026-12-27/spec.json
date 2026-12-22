@@ -1,0 +1,20 @@
+{
+ "theme": "Cansado de parecer bem",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "'A VERSÃO QUE EU MANDO × A VERDADE': cenas coloridas de anime em tela cheia; cada slide é uma frase digitada (Instrument Serif, creme) que a gente fala pra parecer bem, corrigida à mão com caneta vermelha (palavra riscada + a verdade escrita em cima em Nanum Pen Script; círculo no 'honesto'; sublinhado duplo); nuance honesta no slide 4; último slide limpo, sem correção, frase + siga, sem pergunta",
+ "fontes": "instrument serif (frases digitadas), nanum pen script (correções à mão)",
+ "refs": [
+  "conceito próprio: revisão com caneta vermelha (assets/novo_estilo/versao_corrigida/)"
+ ],
+ "personagens": [
+  "Denji",
+  "Nanami",
+  "Shinji",
+  "Shoya",
+  "Frieren",
+  "céu noturno"
+ ],
+ "obra": "Chainsaw Man, Jujutsu Kaisen, Evangelion, A Silent Voice, Frieren"
+}

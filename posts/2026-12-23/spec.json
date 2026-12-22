@@ -1,20 +1,16 @@
 {
- "theme": "Cansado de parecer bem",
+ "theme": "Dá pra ir devagar",
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "'A VERSÃO QUE EU MANDO × A VERDADE': cenas coloridas de anime em tela cheia; cada slide é uma frase digitada (Instrument Serif, creme) que a gente fala pra parecer bem, corrigida à mão com caneta vermelha (palavra riscada + a verdade escrita em cima em Nanum Pen Script; círculo no 'honesto'; sublinhado duplo); nuance honesta no slide 4; último slide limpo, sem correção, frase + siga, sem pergunta",
- "fontes": "instrument serif (frases digitadas), nanum pen script (correções à mão)",
+ "tema": "céu gigante de anime com personagem pequeno e a frase dentro da nuvem; ir no próprio ritmo; nuance honesta no slide 4; fecha com 'quem chega depois também chega.' + siga",
+ "fontes": "figtree (tudo; frase dentro da nuvem em tom de céu)",
  "refs": [
-  "conceito próprio: revisão com caneta vermelha (assets/novo_estilo/versao_corrigida/)"
+  "opção 1 do quadro assets/novo_estilo/opcoes_2212/quadro.jpg"
  ],
  "personagens": [
-  "Denji",
-  "Nanami",
-  "Shinji",
-  "Shoya",
-  "Frieren",
-  "céu noturno"
+  "Roxy e Rudeus",
+  "personagens de costas, sem obra definida"
  ],
- "obra": "Chainsaw Man, Jujutsu Kaisen, Evangelion, A Silent Voice, Frieren"
+ "obra": "Mushoku Tensei e ilustrações"
 }

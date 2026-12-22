@@ -1,0 +1,17 @@
+{
+ "theme": "Saudade de quem ainda tá vivo",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "mangá impresso em duas tintas, vermelho e azul, no papel branco: cada pessoa é uma cor; amizade que esfriou sem briga; nuance honesta no slide 4; fecha com 'Manda um oi.' + siga",
+ "fontes": "stint ultra condensed (títulos), dm sans (siga)",
+ "refs": [
+  "opção 2 do quadro assets/novo_estilo/opcoes_2212/quadro.jpg"
+ ],
+ "personagens": [
+  "Geto e Gojo",
+  "Hori e Miyamura",
+  "Yuji"
+ ],
+ "obra": "Jujutsu Kaisen, Horimiya"
+}

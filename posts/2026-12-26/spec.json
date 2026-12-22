@@ -1,0 +1,19 @@
+{
+ "theme": "Promessas que ninguém cumpre",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "humor: promessa que todo mundo faz; cor saturada por slide, palavra gigante atrás do personagem, traços verticais no cabelo, letras fantasmas no fundo; nuance honesta no slide 5; fecha com 'BORA prometer menos e rir mais.' + siga",
+ "fontes": "anton esticada (palavra), figtree 800 (frase)",
+ "refs": [
+  "opção 11 do quadro assets/novo_estilo/opcoes_2212/quadro.jpg"
+ ],
+ "personagens": [
+  "Hinata",
+  "Umaru",
+  "Bocchi",
+  "Zenitsu",
+  "Anya"
+ ],
+ "obra": "Haikyuu, Himouto! Umaru-chan, Bocchi the Rock, Demon Slayer, Spy x Family"
+}
