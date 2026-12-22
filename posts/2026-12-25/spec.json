@@ -1,16 +1,20 @@
 {
- "theme": "O que eu quero de 2027",
+ "theme": "Sempre cabe mais um",
  "formato": "personagem",
  "manual": true,
- "tema": "papel cinza com metade vazia, ficha curta em rótulo e resposta, cena colorida embaixo com a palavra na cor do papel sumindo no céu; pedidos pro ano novo; nuance honesta no slide 5; fecha com 'DE NOVO / meta: tentar' + siga",
- "fontes": "montserrat 700 (palavra), figtree (fichas)",
+ "segurar": true,
+ "tema": "Natal: frases escritas em pisca-pisca (letra manuscrita de um fio só com lâmpadas acesas) sobre cenas natalinas de anime, varal de luzes que continua de um slide pro outro, letras atrás das cabeças, luz fria no slide triste; mesa cheia, lugar vazio, alguém puxa uma cadeira; nuance honesta no slide 4; fecha com 'sempre cabe mais um' + feliz natal + siga",
+ "fontes": "sacramento (em lâmpadas), figtree 700 (siga)",
  "refs": [
-  "opção 4 do quadro assets/novo_estilo/opcoes_2212/quadro.jpg"
+  "conceito próprio: assets/novo_estilo/pisca_pisca/"
  ],
  "personagens": [
-  "Violet",
-  "Frieren e o grupo de costas",
-  "Luffy"
+  "Yuji, Nobara, Gojo e Megumi",
+  "Denji, Power e Aki",
+  "Frieren",
+  "rapaz de costas",
+  "Hana, Miyuki e Gin",
+  "Anya e Franky"
  ],
- "obra": "Violet Evergarden, Frieren, One Piece"
+ "obra": "Jujutsu Kaisen, Chainsaw Man, Frieren, Tokyo Godfathers, Spy x Family"
 }
