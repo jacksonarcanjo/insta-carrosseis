@@ -282,12 +282,6 @@
   "mensagem": "Sem post aprovado para 19/12"
  },
  {
-  "data": "2026-12-23",
-  "quando": "19/12/2026 22:40",
-  "status": "rascunho",
-  "mensagem": "Cansado de parecer bem (4ª versão: frase corrigida à mão em vermelho), aguardando aprovação; movido de 22/12"
- },
- {
   "data": "2026-12-19",
   "quando": "19/12/2026 20:59",
   "status": "pulado",
@@ -335,5 +329,11 @@
   "status": "ok",
   "mensagem": "Dá pra ir devagar (publicado pelo Claude, aprovado pelo dono)",
   "link": "https://www.instagram.com/p/DhRPBPuDc9h/"
+ },
+ {
+  "data": "2026-12-23",
+  "quando": "23/12/2026 18:38",
+  "status": "pulado",
+  "mensagem": "Sem post no calendário pra 23/12 (o que era desse dia foi adiantado pro 22/12)"
  }
 ]

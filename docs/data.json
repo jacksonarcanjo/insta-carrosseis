@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-23T01:49:46+00:00",
+ "gerado_em": "2026-12-23T21:39:13+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -10,7 +10,7 @@
   "id": "17841467782877912",
   "followers_count": 27,
   "media_count": 40,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=_8zdkwae94EQ7kNvwEZ4Sq_&_nc_oc=AdraeBhpEsRYfAlMjQgt71dYazms9d1ViahE2xcuy93SaRbK3j0KUTofTf6UDC89Fjs&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=pz20DlbL6PG-gSpN0jL8Lg&oh=00_AQUgz3D-kBdJoAfc82frugZwK7CqT7AtLTRGC3JKryuhwQ&oe=6B30DD1E",
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=sanVV4m56WoQ7kNvwFYccxZ&_nc_oc=AdpDfKTlbH1CDrEX1_MKKVfL_Z237aD8I7EPlJ1rOUUk0H7Nv5JdqwtARjU3tHlBxdc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=yDDztFKCZ7ynPAoOBbF8mg&oh=00_AQV2hkYH1ElQ7jY9LL5yyvgUQAMO7nLz5yLvgztChLJ6kA&oe=6B31F65E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -127,12 +127,18 @@
    "comentarios": 0
   },
   "18382089490209817": {
-   "curtidas": 0,
+   "curtidas": 1,
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-23",
+   "quando": "23/12/2026 18:38",
+   "status": "pulado",
+   "mensagem": "Sem post no calendário pra 23/12 (o que era desse dia foi adiantado pro 22/12)"
+  },
   {
    "data": "2026-12-22",
    "quando": "22/12/2026 20:29",
@@ -181,12 +187,6 @@
    "quando": "19/12/2026 20:59",
    "status": "pulado",
    "mensagem": "Robô do GitHub: não havia rascunho pronto para hoje. Nenhum post foi feito."
-  },
-  {
-   "data": "2026-12-23",
-   "quando": "19/12/2026 22:40",
-   "status": "rascunho",
-   "mensagem": "Cansado de parecer bem (4ª versão: frase corrigida à mão em vermelho), aguardando aprovação; movido de 22/12"
   },
   {
    "data": "2026-12-19",
@@ -466,7 +466,7 @@
     "personagens de costas, sem obra definida"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
   },
@@ -893,6 +893,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -950,6 +951,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1010,6 +1012,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1072,6 +1075,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1101,6 +1105,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1131,6 +1136,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1163,6 +1169,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
