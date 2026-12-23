@@ -1,20 +1,14 @@
 {
- "theme": "O melhor presente nunca veio embrulhado",
+ "theme": "Mais um Natal",
  "formato": "personagem",
  "manual": true,
- "segurar": true,
- "tema": "Fundo claro, forma de cor atrás, dupla grande com sombra preta, linha simples + linha em serifa itálica; o presente é gente",
- "fontes": "figtree, gelasio 700 itálico",
+ "tema": "Título gigante com inicial cheia de curvas no céu azul, cena de neve embaixo; passagem do tempo no Natal",
+ "fontes": "imperial script (iniciais), instrument serif, figtree",
  "refs": [
-  "Pinterest: carrossel Naruto de design (opção 8)"
+  "Pinterest: cartaz Slight Snow (opção 1)"
  ],
  "personagens": [
-  "Shanks e Luffy",
-  "Itachi e Sasuke",
-  "Jiraiya e Naruto",
-  "Gojo e Megumi",
-  "Loid e Anya",
-  "Time 7"
+  "Frieren, Fern e Stark"
  ],
- "obra": "One Piece, Naruto, Jujutsu Kaisen, Spy x Family"
+ "obra": "Frieren"
 }
