@@ -3,18 +3,18 @@
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "CARTA DE BARALHO: cada slide é dividido na diagonal pelo meio; em cima o personagem sorrindo, embaixo o MESMO personagem de cabeça pra baixo na versão real/cansada; virando o celular lê a outra metade. Mesma palavra nas duas pontas (como índice de carta), com frase diferente em cada lado: BEM, SONO, NADA, REAL, LEVE, SER. Nuance honesta no slide 4; no último as duas metades são iguais + siga, sem pergunta",
- "fontes": "bricolage grotesque (600, 700, 800)",
+ "tema": "A SOMBRA CONTA A VERDADE: personagem de pé e sorrindo num facho de luz, visto de cima; a sombra dele no chão mostra outra cena (Naruto no balanço, Gojo encolhido, Luffy depois do Ace); frase curta pintada no chão em perspectiva, seguindo o facho. Nuance honesta no slide 4 (sombra pulando de alegria), 5 = sombra abraçada, 6 = sombra igual à pessoa + siga, sem pergunta",
+ "fontes": "big shoulders display 800 (frases), jost 600 (siga)",
  "refs": [
-  "pôster do Coringa espelhado como carta de baralho (Pinterest) em assets/novo_estilo/carta_de_baralho/"
+  "pôster de Perfect Blue com a sombra diferente da pessoa (Pinterest) em assets/novo_estilo/sombra_no_chao/referencia.jpg"
  ],
  "personagens": [
   "Naruto",
-  "Kaneki",
-  "Itadori",
+  "Gojo",
   "Luffy",
-  "Tanjiro",
+  "Hinata",
+  "Tanjiro e Nezuko",
   "Frieren"
  ],
- "obra": "Naruto, Tokyo Ghoul, Jujutsu Kaisen, One Piece, Demon Slayer, Frieren"
+ "obra": "Naruto, Jujutsu Kaisen, One Piece, Haikyuu, Demon Slayer, Frieren"
 }
