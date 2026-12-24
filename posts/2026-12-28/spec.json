@@ -1,0 +1,19 @@
+{
+ "theme": "Pensar demais",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "cartaz impresso em uma tinta só no papel amassado: olho gigante em retícula dentro da cápsula, título itálico pesado, hora da madrugada avançando de 03:00 a 06:00; nuance no slide 4 (às vezes salva); fecha 'Já passou' + siga",
+ "fontes": "hanken grotesk 300 a 900",
+ "refs": [
+  "nº 10 do quadro assets/novo_estilo/sombra_no_chao/quadro_refs.jpg"
+ ],
+ "personagens": [
+  "Light",
+  "Komi",
+  "Shinji",
+  "Shirogane e Kaguya",
+  "Mob"
+ ],
+ "obra": "Death Note, Komi-san, Evangelion, Kaguya-sama, Mob Psycho 100"
+}

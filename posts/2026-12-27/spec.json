@@ -1,20 +1,20 @@
 {
- "theme": "Cansado de parecer bem",
+ "theme": "Ficar em paz sozinho",
  "formato": "personagem",
  "manual": true,
  "segurar": true,
- "tema": "A SOMBRA CONTA A VERDADE: personagem de pé e sorrindo num facho de luz, visto de cima; a sombra dele no chão mostra outra cena (Naruto no balanço, Gojo encolhido, Luffy depois do Ace); frase curta pintada no chão em perspectiva, seguindo o facho. Nuance honesta no slide 4 (sombra pulando de alegria), 5 = sombra abraçada, 6 = sombra igual à pessoa + siga, sem pergunta",
- "fontes": "big shoulders display 800 (frases), jost 600 (siga)",
+ "tema": "personagem andando sozinho num lago de cor única, com anéis de onda e reflexo de verdade (superfície calculada), título Didone alto misturando reto e itálico; nuance no slide 3 (tem dia que faz falta); fecha 'você também é companhia' + siga",
+ "fontes": "bodoni moda 600 (título), instrument sans itálico (frase)",
  "refs": [
-  "pôster de Perfect Blue com a sombra diferente da pessoa (Pinterest) em assets/novo_estilo/sombra_no_chao/referencia.jpg"
+  "nº 2 do quadro assets/novo_estilo/sombra_no_chao/quadro_refs.jpg"
  ],
  "personagens": [
-  "Naruto",
-  "Gojo",
-  "Luffy",
-  "Hinata",
-  "Tanjiro e Nezuko",
-  "Frieren"
+  "Violet",
+  "Chihiro",
+  "Edward",
+  "Spike",
+  "Mob",
+  "Killua"
  ],
- "obra": "Naruto, Jujutsu Kaisen, One Piece, Haikyuu, Demon Slayer, Frieren"
+ "obra": "Violet Evergarden, A Viagem de Chihiro, Fullmetal Alchemist, Cowboy Bebop, Mob Psycho 100, Hunter x Hunter"
 }
