@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-25T01:56:31+00:00",
+ "gerado_em": "2026-12-25T03:01:43+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 27,
-  "media_count": 41,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=sanVV4m56WoQ7kNvwGxp0XC&_nc_oc=Adp-cz5wAduR6RWrfNkbDR0tqnVUDs_ss-v17nytp8qApgKwIbwStIH6ck5qnek8IUw&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=wKnvAz5oAqm8sRpHnWClWg&oh=00_AQWJ6CZDK6QMv3JOArYqC7vtuaoQzGX7lkwydhc_srml3w&oe=6B3347DE",
+  "media_count": 42,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=sanVV4m56WoQ7kNvwG42HWA&_nc_oc=Adox7jqUwwZnycx9YZkeh0Jjvd8pahKQTsMbYsR_m0juTCYKBa4B9vt8Chw0mK60C_0&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=1vWWort2uPCJSbD8n0BSow&oh=00_AQVQ25ZdkxqFAECb4PIwvSZ_443IoX4-tUpujH0Mv8Bzqg&oe=6B33B85E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -133,10 +133,21 @@
   "18005009271030169": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18143180839732939": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-25",
+   "quando": "25/12/2026 00:01",
+   "status": "ok",
+   "mensagem": "Mais um Natal (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhWw56vFg3i/"
+  },
   {
    "data": "2026-12-24",
    "quando": "24/12/2026 18:39",
@@ -323,13 +334,6 @@
    "status": "excluido",
    "mensagem": "Quando você sente falta de quem você era — publicado e excluído pelo dono (já tinha sido excluído antes); pasta em arquivo/2026-12-07b_saudade_excluido",
    "link": "https://www.instagram.com/p/DgqiQ-5mJM1/"
-  },
-  {
-   "data": "2026-12-07 (excluído)",
-   "quando": "07/12/2026 18:39",
-   "status": "excluido",
-   "mensagem": "A culpa de descansar — publicado e depois excluído pelo dono (estilo cinema antigo); pasta em arquivo/2026-12-07_excluido",
-   "link": "https://www.instagram.com/p/Dgqag6QnCkn/"
   }
  ],
  "fila": [
@@ -486,7 +490,19 @@
    ],
    "legenda": "Mais um Natal.\n\nA Frieren viveu mais de mil anos e só foi entender o tamanho de dez quando já tinha perdido alguém.\n\nCom a gente é parecido. O ano voa, a mesa muda, e tem nome que ninguém fala mas todo mundo lembra.\n\nE sendo honesto: dá saudade. Só que nesse mesmo ano teve gente nova chegando também.\n\nOlha pra quem tá do teu lado hoje. Feliz Natal.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#natal #feliznatal #frieren #sousounofrieren #fern #stark #anime #animebrasil #saudade #reflexao #darkgoodvibes",
    "tema": "Mais um Natal",
-   "publicado": null
+   "publicado": {
+    "id": "18143180839732939",
+    "permalink": "https://www.instagram.com/p/DhWw56vFg3i/",
+    "timestamp": "2026-12-25T03:01:23+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Frieren, Fern e Stark"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-24",
@@ -966,6 +982,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1023,6 +1040,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1083,6 +1101,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1145,6 +1164,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1174,6 +1194,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1204,6 +1225,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1236,6 +1258,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
