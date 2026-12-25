@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-24T21:40:03+00:00",
+ "gerado_em": "2026-12-25T01:44:44+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -135,7 +135,7 @@
    "comentarios": 0
   }
  },
- "erro_api": null,
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-24",
@@ -377,6 +377,20 @@
  ],
  "posts": [
   {
+   "pasta": "2027-01-01",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_06.jpg"
+   ],
+   "legenda": "Obrigado a todas as versões que te trouxeram até aqui.\n\nA que só queria ser escolhida. A que viveu com raiva porque não sabia dizer que doía. A que perdeu e tentou de novo.\n\nE sendo honesto: teve uma que errou feio. Ela também te ensinou.\n\nAno novo não pede uma pessoa nova. Pede só que você siga com todas elas.\n\nA próxima versão já tá vindo, e vai te agradecer por não ter parado.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#naruto #sakura #vinlandsaga #attackontitan #onepiece #zoro #luffy #anime #animebrasil #anonovo #darkgoodvibes",
+   "tema": "Todas as versões de você",
+   "publicado": null
+  },
+  {
    "pasta": "2026-12-31",
    "slides": [
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-31/slide_01.jpg",
@@ -391,6 +405,48 @@
    "publicado": null
   },
   {
+   "pasta": "2026-12-30",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-30/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-30/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-30/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-30/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-30/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-30/slide_06.jpg"
+   ],
+   "legenda": "Ninguém levou fé na gente. A gente levou.\n\nTeve quem riu do plano, e teve quem só perguntou que horas saía.\n\nE sendo honesto: nem todo mundo fica até o fim. Tem gente que ajudou num pedaço do caminho, e tá tudo bem ter sido só um pedaço.\n\nMas quem ficou no seu pior dia, você não esquece. Chegar foi bom. Chegar junto foi melhor.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#haikyuu #onepiece #hunterxhunter #attackontitan #demonslayer #naruto #anime #animebrasil #amizade #darkgoodvibes",
+   "tema": "Quem acreditou junto",
+   "publicado": null
+  },
+  {
+   "pasta": "2026-12-29",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-29/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-29/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-29/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-29/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-29/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-29/slide_06.jpg"
+   ],
+   "legenda": "Engole o choro.\n\nTe disseram isso quando você era criança, e você aprendeu direitinho. Só que ele não some. Com os anos, vira silêncio.\n\nE sendo honesto: chorar nem sempre resolve. O problema continua ali no dia seguinte.\n\nMas com alguém do lado, alivia. E se estiver pesado demais pra carregar, conversar com um profissional também é ter alguém do lado.\n\nHoje você pode deixar cair.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#chainsawman #avozdosilencio #koenokatachi #tokyoghoul #anime #animebrasil #saudemental #reflexao #darkgoodvibes",
+   "tema": "Engole o choro",
+   "publicado": null
+  },
+  {
+   "pasta": "2026-12-28",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-28/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-28/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-28/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-28/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-28/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-28/slide_06.jpg"
+   ],
+   "legenda": "Pensar demais, três da manhã.\n\nA conversa já acabou faz horas, mas a cabeça continua lá, repassando cada frase, criando trinta finais ruins pra uma coisa que nem aconteceu.\n\nE sendo honesto: pensar antes já te salvou de muita besteira. O problema é quando o freio vira a viagem inteira.\n\nAquilo que você repete faz três dias, os outros esqueceram em três minutos.\n\nPode soltar. Já passou.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#deathnote #komisan #evangelion #kaguyasama #mobpsycho100 #anime #animebrasil #ansiedade #reflexao #darkgoodvibes",
+   "tema": "Pensar demais",
+   "publicado": null
+  },
+  {
    "pasta": "2026-12-27",
    "slides": [
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_01.jpg",
@@ -400,8 +456,8 @@
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_05.jpg",
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2026-12-27/slide_06.jpg"
    ],
-   "legenda": "Cansado de parecer bem.\n\nTem gente que chega sorrindo, faz todo mundo rir e diz que é só sono. Só a sombra sabe o resto.\n\nE sendo honesto: nem todo sorriso é disfarce. Tem dia que é de verdade, e esses também contam.\n\nMas nos outros, você não precisa segurar sozinho. Quem te ama não quer só a parte iluminada, abraça a sombra também. E se o peso não passa, vale conversar com um profissional.\n\nHoje não precisa parecer nada.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#naruto #jujutsukaisen #onepiece #haikyuu #demonslayer #frieren #anime #animebrasil #reflexao #darkgoodvibes",
-   "tema": "Cansado de parecer bem",
+   "legenda": "Aprendendo a ficar sozinho.\n\nNo começo o silêncio assusta. Você pega o celular, abre qualquer coisa, só pra não ficar com a própria cabeça.\n\nE sendo honesto: tem dia que faz falta alguém ali do lado, e sentir isso não te faz fraco.\n\nMas tem coisa sobre você que só dá pra ouvir quando o barulho para. Estar sozinho não é estar vazio.\n\nVocê também é companhia.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#violetevergarden #chihiro #fullmetalalchemist #cowboybebop #hunterxhunter #anime #animebrasil #solitude #reflexao #darkgoodvibes",
+   "tema": "Ficar em paz sozinho",
    "publicado": null
   },
   {
@@ -910,7 +966,6 @@
     "Hinata",
     "Usopp"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -968,7 +1023,6 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1029,7 +1083,6 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1092,7 +1145,6 @@
     "Sakura",
     "Deku"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1122,7 +1174,6 @@
     "Mob",
     "Kaori"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1153,7 +1204,6 @@
     "Anya",
     "Nagi"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1186,7 +1236,6 @@
     "Reigen",
     "Shoya"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
