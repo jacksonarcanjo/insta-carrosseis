@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-26T21:39:52+00:00",
+ "gerado_em": "2026-12-27T01:00:27+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -143,7 +143,7 @@
    "comentarios": 0
   }
  },
- "erro_api": null,
+ "erro_api": "HTTP Error 401: Unauthorized",
  "execucoes": [
   {
    "data": "2026-12-26",
@@ -1002,7 +1002,6 @@
     "Hinata",
     "Usopp"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1060,7 +1059,6 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1121,7 +1119,6 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1184,7 +1181,6 @@
     "Sakura",
     "Deku"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1214,7 +1210,6 @@
     "Mob",
     "Kaori"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1245,7 +1240,6 @@
     "Anya",
     "Nagi"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1278,7 +1272,6 @@
     "Reigen",
     "Shoya"
    ],
-   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
