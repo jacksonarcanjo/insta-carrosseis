@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T01:03:29+00:00",
+ "gerado_em": "2026-12-27T21:39:55+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -8,9 +8,9 @@
  },
  "conta": {
   "id": "17841467782877912",
-  "followers_count": 25,
-  "media_count": 43,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6TgHm1tcoX8Q7kNvwG4J9FC&_nc_oc=AdoZ8LayAfmt2RB2Gu99LDuhccklm6ovGiq2nE6PH_4bxNVv4VRYjurBzp3WmTCrKIk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=-9tgQUAslqzArsENlz91jg&oh=00_AQbddVKzZZwCblFXARL0hQ8bt1Kipaofy5Bikv6hevEepw&oe=6B35EADE",
+  "followers_count": 26,
+  "media_count": 44,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6TgHm1tcoX8Q7kNvwGbAKnw&_nc_oc=Adq3glx4XEEjQrzdE8lFGFgWCpAGG_eqzPtl7DKsrDurOu6A2ZsesYoq-koLa6oKpCk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=GE_EshvZcsOTLg-xJKXEZA&oh=00_AQax0AYQJKd4WkxwoSB51j3ysjMWXqwKMTNp7lrOBF2tOg&oe=6B373C5E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -141,10 +141,21 @@
   "18022864442979791": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17988015924136073": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-27",
+   "quando": "27/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Ficar em paz sozinho (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/Dhd6cjFmE8s/"
+  },
   {
    "data": "2026-12-26",
    "quando": "26/12/2026 18:39",
@@ -331,13 +342,6 @@
    "status": "ok",
    "mensagem": "Procrastinar não é preguiça (publicado pelo Claude, aprovado pelo dono)",
    "link": "https://www.instagram.com/p/DgqxLZMDG2L/"
-  },
-  {
-   "data": "2026-12-08",
-   "quando": "08/12/2026 18:39",
-   "status": "ok",
-   "mensagem": "Dizer não não é maldade (publicado pelo Claude)",
-   "link": "https://www.instagram.com/p/Dgs_V85DDJU/"
   }
  ],
  "fila": [
@@ -466,7 +470,24 @@
    ],
    "legenda": "Aprendendo a ficar sozinho.\n\nNo começo o silêncio assusta. Você pega o celular, abre qualquer coisa, só pra não ficar com a própria cabeça.\n\nE sendo honesto: tem dia que faz falta alguém ali do lado, e sentir isso não te faz fraco.\n\nMas tem coisa sobre você que só dá pra ouvir quando o barulho para. Estar sozinho não é estar vazio.\n\nVocê também é companhia.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#violetevergarden #chihiro #fullmetalalchemist #cowboybebop #hunterxhunter #anime #animebrasil #solitude #reflexao #darkgoodvibes",
    "tema": "Ficar em paz sozinho",
-   "publicado": null
+   "publicado": {
+    "id": "17988015924136073",
+    "permalink": "https://www.instagram.com/p/Dhd6cjFmE8s/",
+    "timestamp": "2026-12-27T21:39:33+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Violet",
+    "Chihiro",
+    "Edward",
+    "Spike",
+    "Mob",
+    "Killua"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-26",
@@ -1002,6 +1023,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1059,6 +1081,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1119,6 +1142,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1181,6 +1205,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1210,6 +1235,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1240,6 +1266,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1272,6 +1299,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
