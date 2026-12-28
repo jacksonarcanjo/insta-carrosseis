@@ -374,3 +374,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - 25/12 (madrugada): o dono APROVOU os cinco ("aprovo"): 27/12 "Ficar em paz sozinho", 28/12 "Pensar demais", 29/12 "Engole o choro", 30/12 "Quem acreditou junto", 01/01 "Todas as versões de você". Estilos aprovados: `andando_na_agua`, `impressao_uma_tinta`, `cinema_letra_a_mao`, `frase_no_ceu`, `tres_versoes`. Os cinco vieram de números que ele mesmo escolheu no quadro de refs: esse caminho segue sendo o que funciona.
 - 26/12 18:39: publicado "Promessas que ninguém cumpre" (https://www.instagram.com/p/DhbVpfejazx/). Amanhã 27/12 sai "Ficar em paz sozinho" (aprovado).
 - 27/12 18:39: publicado "Ficar em paz sozinho" (https://www.instagram.com/p/Dhd6cjFmE8s/). Amanhã 28/12 sai "Pensar demais" (aprovado).
+- 28/12 18:39: publicado "Pensar demais" (https://www.instagram.com/p/DhgfNlKBxVf/). Amanhã 29/12 sai "Engole o choro" (aprovado).

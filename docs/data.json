@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-28T01:44:38+00:00",
+ "gerado_em": "2026-12-28T21:39:31+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 44,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6TgHm1tcoX8Q7kNvwGbAKnw&_nc_oc=Adq3glx4XEEjQrzdE8lFGFgWCpAGG_eqzPtl7DKsrDurOu6A2ZsesYoq-koLa6oKpCk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=GE_EshvZcsOTLg-xJKXEZA&oh=00_AQax0AYQJKd4WkxwoSB51j3ysjMWXqwKMTNp7lrOBF2tOg&oe=6B373C5E",
+  "media_count": 45,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6TgHm1tcoX8Q7kNvwEa_2Ci&_nc_oc=AdrZQN46zTv3-YjjhMcQiZoIF6hGCu41i0F-Gi02VbLTaLC5w1r_hin7Nt5d56xpAWg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=cJYS6wzFcJXUJFKjffsMDA&oh=00_AQYFZV4WNGqjI1SzA3egFWdc2UkikcWHbnwpNJ2GbUjOiA&oe=6B388DDE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -145,10 +145,21 @@
   "17988015924136073": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17883250371566004": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-28",
+   "quando": "28/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Pensar demais (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhgfNlKBxVf/"
+  },
   {
    "data": "2026-12-27",
    "quando": "27/12/2026 18:39",
@@ -335,13 +346,6 @@
    "status": "ok",
    "mensagem": "Quando a amizade acaba sem briga (publicado pelo Claude, aprovado pelo dono)",
    "link": "https://www.instagram.com/p/DgvkHPID3Nl/"
-  },
-  {
-   "data": "2026-12-07",
-   "quando": "07/12/2026 21:57",
-   "status": "ok",
-   "mensagem": "Procrastinar não é preguiça (publicado pelo Claude, aprovado pelo dono)",
-   "link": "https://www.instagram.com/p/DgqxLZMDG2L/"
   }
  ],
  "fila": [
@@ -456,7 +460,23 @@
    ],
    "legenda": "Pensar demais, três da manhã.\n\nA conversa já acabou faz horas, mas a cabeça continua lá, repassando cada frase, criando trinta finais ruins pra uma coisa que nem aconteceu.\n\nE sendo honesto: pensar antes já te salvou de muita besteira. O problema é quando o freio vira a viagem inteira.\n\nAquilo que você repete faz três dias, os outros esqueceram em três minutos.\n\nPode soltar. Já passou.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#deathnote #komisan #evangelion #kaguyasama #mobpsycho100 #anime #animebrasil #ansiedade #reflexao #darkgoodvibes",
    "tema": "Pensar demais",
-   "publicado": null
+   "publicado": {
+    "id": "17883250371566004",
+    "permalink": "https://www.instagram.com/p/DhgfNlKBxVf/",
+    "timestamp": "2026-12-28T21:39:12+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Light",
+    "Komi",
+    "Shinji",
+    "Shirogane e Kaguya",
+    "Mob"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-27",
@@ -1023,6 +1043,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1080,6 +1101,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1140,6 +1162,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1202,6 +1225,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1231,6 +1255,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1261,6 +1286,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1293,6 +1319,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
