@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T04:03:00+00:00",
+ "gerado_em": "2026-12-29T21:39:23+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 45,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=6TgHm1tcoX8Q7kNvwEa_2Ci&_nc_oc=AdrZQN46zTv3-YjjhMcQiZoIF6hGCu41i0F-Gi02VbLTaLC5w1r_hin7Nt5d56xpAWg&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=cJYS6wzFcJXUJFKjffsMDA&oh=00_AQYFZV4WNGqjI1SzA3egFWdc2UkikcWHbnwpNJ2GbUjOiA&oe=6B388DDE",
+  "media_count": 46,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1fMR9WL5bzQQ7kNvwENkdGf&_nc_oc=AdomTBO4F4QoOgnT5TauabRdGr0XE3W-sznJa6SkQ9kaX8YnCMtOcBi7cSOWNex2xWc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=BYc8r9gDoF8Zds2kJNDJFA&oh=00_AQbiL-OOXbsfYp81_W_50DEwNPceDdtvwF7_szo11_kDtg&oe=6B39DF5E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -149,10 +149,21 @@
   "17883250371566004": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17907151020682074": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-29",
+   "quando": "29/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Engole o choro (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhjEACDNxts/"
+  },
   {
    "data": "2026-12-28",
    "quando": "28/12/2026 18:39",
@@ -339,13 +350,6 @@
    "status": "pulado",
    "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
    "link": ""
-  },
-  {
-   "data": "2026-12-09",
-   "quando": "09/12/2026 18:39",
-   "status": "ok",
-   "mensagem": "Quando a amizade acaba sem briga (publicado pelo Claude, aprovado pelo dono)",
-   "link": "https://www.instagram.com/p/DgvkHPID3Nl/"
   }
  ],
  "fila": [
@@ -446,7 +450,23 @@
    ],
    "legenda": "Engole o choro.\n\nTe disseram isso quando você era criança, e você aprendeu direitinho. Só que ele não some. Com os anos, vira silêncio.\n\nE sendo honesto: chorar nem sempre resolve. O problema continua ali no dia seguinte.\n\nMas com alguém do lado, alivia. E se estiver pesado demais pra carregar, conversar com um profissional também é ter alguém do lado.\n\nHoje você pode deixar cair.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#chainsawman #avozdosilencio #koenokatachi #tokyoghoul #anime #animebrasil #saudemental #reflexao #darkgoodvibes",
    "tema": "Engole o choro",
-   "publicado": null
+   "publicado": {
+    "id": "17907151020682074",
+    "permalink": "https://www.instagram.com/p/DhjEACDNxts/",
+    "timestamp": "2026-12-29T21:39:07+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Aki",
+    "Shoya",
+    "Kaneki",
+    "Denji",
+    "Shoko"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-28",
@@ -1043,6 +1063,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1100,6 +1121,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1160,6 +1182,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1222,6 +1245,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1251,6 +1275,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1281,6 +1306,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1313,6 +1339,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0

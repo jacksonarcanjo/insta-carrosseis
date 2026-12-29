@@ -375,3 +375,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - 26/12 18:39: publicado "Promessas que ninguém cumpre" (https://www.instagram.com/p/DhbVpfejazx/). Amanhã 27/12 sai "Ficar em paz sozinho" (aprovado).
 - 27/12 18:39: publicado "Ficar em paz sozinho" (https://www.instagram.com/p/Dhd6cjFmE8s/). Amanhã 28/12 sai "Pensar demais" (aprovado).
 - 28/12 18:39: publicado "Pensar demais" (https://www.instagram.com/p/DhgfNlKBxVf/). Amanhã 29/12 sai "Engole o choro" (aprovado).
+- 29/12 18:39: publicado "Engole o choro" (https://www.instagram.com/p/DhjEACDNxts/). Amanhã 30/12 sai "Quem acreditou junto" (aprovado).
