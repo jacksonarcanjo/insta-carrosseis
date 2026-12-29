@@ -376,3 +376,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - 27/12 18:39: publicado "Ficar em paz sozinho" (https://www.instagram.com/p/Dhd6cjFmE8s/). Amanhã 28/12 sai "Pensar demais" (aprovado).
 - 28/12 18:39: publicado "Pensar demais" (https://www.instagram.com/p/DhgfNlKBxVf/). Amanhã 29/12 sai "Engole o choro" (aprovado).
 - 29/12 18:39: publicado "Engole o choro" (https://www.instagram.com/p/DhjEACDNxts/). Amanhã 30/12 sai "Quem acreditou junto" (aprovado).
+- 29/12 (noite): o dono pediu refs novas pra janeiro. Quadro com 12 opções do Pinterest em `assets/novo_estilo/opcoes_0201/quadro.jpg` (cada uma com sugestão de tema; links em refs.json). AGUARDANDO ELE ESCOLHER os números; nada montado ainda. Primeiro dia vazio: 02/01.
