@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T02:18:09+00:00",
+ "gerado_em": "2026-12-30T21:39:24+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 46,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1fMR9WL5bzQQ7kNvwENkdGf&_nc_oc=AdomTBO4F4QoOgnT5TauabRdGr0XE3W-sznJa6SkQ9kaX8YnCMtOcBi7cSOWNex2xWc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=BYc8r9gDoF8Zds2kJNDJFA&oh=00_AQbiL-OOXbsfYp81_W_50DEwNPceDdtvwF7_szo11_kDtg&oe=6B39DF5E",
+  "media_count": 47,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1fMR9WL5bzQQ7kNvwGKe2WT&_nc_oc=AdowxnM-X-LY-90C3Iqi8kRb8PRB4hc5KCqr1eITJyHN9KoKN5k2hEKEvrZKxWHfprk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=qG69sHcMKP4lxewICszgNA&oh=00_AQaDJg0Z0Vw8rdHXN5zYho7ZgVp1guOFjPWhjHygY2kJ4w&oe=6B3B30DE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -153,10 +153,21 @@
   "17907151020682074": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "18273393847307444": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-30",
+   "quando": "30/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "Quem acreditou junto (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhloynZNI8w/"
+  },
   {
    "data": "2026-12-29",
    "quando": "29/12/2026 18:39",
@@ -343,13 +354,6 @@
    "status": "pulado",
    "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
    "link": ""
-  },
-  {
-   "data": "2026-12-10",
-   "quando": "10/12/2026 18:38",
-   "status": "pulado",
-   "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
-   "link": ""
   }
  ],
  "fila": [
@@ -436,7 +440,24 @@
    ],
    "legenda": "Ninguém levou fé na gente. A gente levou.\n\nTeve quem riu do plano, e teve quem só perguntou que horas saía.\n\nE sendo honesto: nem todo mundo fica até o fim. Tem gente que ajudou num pedaço do caminho, e tá tudo bem ter sido só um pedaço.\n\nMas quem ficou no seu pior dia, você não esquece. Chegar foi bom. Chegar junto foi melhor.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#haikyuu #onepiece #hunterxhunter #attackontitan #demonslayer #naruto #anime #animebrasil #amizade #darkgoodvibes",
    "tema": "Quem acreditou junto",
-   "publicado": null
+   "publicado": {
+    "id": "18273393847307444",
+    "permalink": "https://www.instagram.com/p/DhloynZNI8w/",
+    "timestamp": "2026-12-30T21:39:05+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Hinata e Kageyama",
+    "Chapéus de Palha",
+    "Gon e Killua",
+    "Eren, Mikasa e Armin",
+    "Tanjiro e Nezuko",
+    "Naruto e Sasuke"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-29",
@@ -1063,6 +1084,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1120,6 +1142,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1180,6 +1203,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1242,6 +1266,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1271,6 +1296,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1301,6 +1327,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1333,6 +1360,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
