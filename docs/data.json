@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-31T01:59:50+00:00",
+ "gerado_em": "2026-12-31T21:39:29+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 47,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1fMR9WL5bzQQ7kNvwGKe2WT&_nc_oc=AdowxnM-X-LY-90C3Iqi8kRb8PRB4hc5KCqr1eITJyHN9KoKN5k2hEKEvrZKxWHfprk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=qG69sHcMKP4lxewICszgNA&oh=00_AQaDJg0Z0Vw8rdHXN5zYho7ZgVp1guOFjPWhjHygY2kJ4w&oe=6B3B30DE",
+  "media_count": 48,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1fMR9WL5bzQQ7kNvwHkzaQU&_nc_oc=AdqgUS7rhSxzDzsX5LIHMKZmo6CHEDkk-X2wuzTjoaZ-XJB4tqKZ527AxnV0Fzvx7Qo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=gaWmiPAozPaLxeH4icd_mA&oh=00_AQZtaca4fPcuX5zP49kxJKrXayfsJ30EniF9P0Rz8UC6pw&oe=6B3C825E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -155,12 +155,23 @@
    "comentarios": 0
   },
   "18273393847307444": {
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  "17987756886153395": {
    "curtidas": 0,
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2026-12-31",
+   "quando": "31/12/2026 18:39",
+   "status": "ok",
+   "mensagem": "O que eu quero de 2027 (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhoNluMFuiV/"
+  },
   {
    "data": "2026-12-30",
    "quando": "30/12/2026 18:39",
@@ -347,13 +358,6 @@
    "status": "ok",
    "mensagem": "O forte também cansa (publicado pelo Claude, aprovado pelo dono)",
    "link": "https://www.instagram.com/p/Dg1wK-VDWpd/"
-  },
-  {
-   "data": "2026-12-11",
-   "quando": "11/12/2026 18:38",
-   "status": "pulado",
-   "mensagem": "sem post: rascunho \"Você não precisa fechar o ano com tudo resolvido\" aguardando aprovação do dono (movido para 12/12)",
-   "link": ""
   }
  ],
  "fila": [
@@ -401,6 +405,48 @@
  ],
  "posts": [
   {
+   "pasta": "2027-01-04",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-04/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-04/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-04/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-04/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-04/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-04/slide_06.jpg"
+   ],
+   "legenda": "O que eu queria ter ouvido antes:\n\nNão foi culpa sua, você era só uma criança. Tudo bem sair de onde te faz mal.\n\nE sendo honesto: talvez eu nem fosse acreditar. Tem coisa que a gente só consegue escutar depois.\n\nMas ainda dá tempo de ouvir. Eu tô orgulhoso de você.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#yourlieinapril #naruto #iruka #mobpsycho100 #avozdosilencio #koenokatachi #rankingofkings #bojji #myheroacademia #deku #manga #animebrasil #darkgoodvibes",
+   "tema": "O que eu queria ter ouvido antes",
+   "publicado": null
+  },
+  {
+   "pasta": "2027-01-03",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-03/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-03/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-03/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-03/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-03/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-03/slide_06.jpg"
+   ],
+   "legenda": "Se perder também é caminho.\n\nA gente sai com um plano e ele acaba no meio da ponte. Aí você vai andando sem saber direito pra onde.\n\nE sendo honesto: dá medo não enxergar o fim. Quem diz que não dá tá mentindo.\n\nSó que foi num desvio desses que você achou o que nem procurava. E uma hora você olha pra trás e vê que andou.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#studioghibli #ghibli #totoro #aviagemdechihiro #chihiro #ocasteloanimado #kiki #vidasaovento #anime #animebrasil #reflexao #darkgoodvibes",
+   "tema": "Se perder também é caminho",
+   "publicado": null
+  },
+  {
+   "pasta": "2027-01-02",
+   "slides": [
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-02/slide_01.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-02/slide_02.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-02/slide_03.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-02/slide_04.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-02/slide_05.jpg",
+    "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-02/slide_06.jpg"
+   ],
+   "legenda": "Tem gente que mudou a sua vida inteira e nem ficou sabendo.\n\nQuem acreditou quando nem você acreditava. Quem ficou pouco tempo e mesmo assim mudou o caminho. Quem foi embora e deixou um sonho com você.\n\nE sendo honesto: quem te machucou também te mudou. Não precisa agradecer por isso, só reconhecer que você não é mais o mesmo.\n\nE em algum lugar tem alguém que é diferente hoje por sua causa. Você só não ficou sabendo.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#frieren #naruto #jiraiya #demonslayer #rengoku #vinlandsaga #onepiece #jujutsukaisen #nanami #anime #animebrasil #darkgoodvibes",
+   "tema": "Gente que te mudou",
+   "publicado": null
+  },
+  {
    "pasta": "2027-01-01",
    "slides": [
     "https://raw.githubusercontent.com/jacksonarcanjo/insta-carrosseis/main/posts/2027-01-01/slide_01.jpg",
@@ -426,7 +472,21 @@
    ],
    "legenda": "O que eu quero de 2027:\n\nLeveza, a que couber na mala.\nCalma, antes das 8h.\nTempo, pra gastar com quem eu gosto.\nCoragem, pra falar não sem pedir desculpa.\n\nE sendo honesto: um pouco de sorte também.\n\nO resto é tentar de novo.\n\nSalva esse post pra reler em dezembro que vem e segue @darkgoodvibes pra mais.\n\n#violetevergarden #frieren #onepiece #luffy #anime #animebrasil #anonovo #2027 #darkgoodvibes",
    "tema": "O que eu quero de 2027",
-   "publicado": null
+   "publicado": {
+    "id": "17987756886153395",
+    "permalink": "https://www.instagram.com/p/DhoNluMFuiV/",
+    "timestamp": "2026-12-31T21:39:06+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Violet",
+    "Frieren e o grupo de costas",
+    "Luffy"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-30",
@@ -455,7 +515,7 @@
     "Naruto e Sasuke"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
   },
@@ -1084,6 +1144,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1141,6 +1202,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1201,6 +1263,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1263,6 +1326,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1292,6 +1356,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1322,6 +1387,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1354,6 +1420,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
