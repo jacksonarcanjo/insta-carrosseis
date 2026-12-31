@@ -1,0 +1,20 @@
+{
+ "theme": "Gente que te mudou",
+ "formato": "personagem",
+ "manual": true,
+ "segurar": true,
+ "tema": "personagem em pé no cenário e, no reflexo da água, aparece quem mudou ele; título serifado claro com brilho, fio com estrelinha e subtítulo itálico; nuance no slide 4 (quem machucou também te mudou); fecha \"e você também já mudou alguém\" + siga",
+ "fontes": "eb garamond 500 (título) e 600 itálico (subtítulo)",
+ "refs": [
+  "nº 1 do quadro assets/novo_estilo/opcoes_0201/quadro.jpg"
+ ],
+ "personagens": [
+  "Frieren, Fern e Stark / grupo do herói",
+  "Naruto / Jiraiya",
+  "Tanjiro / Rengoku",
+  "Thorfinn / Askeladd",
+  "Luffy / Shanks",
+  "Nanami / Yuji"
+ ],
+ "obra": "Frieren, Naruto, Demon Slayer, Vinland Saga, One Piece, Jujutsu Kaisen"
+}
