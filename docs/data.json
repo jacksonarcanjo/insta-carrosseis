@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-01T02:15:35+00:00",
+ "gerado_em": "2027-01-01T21:39:43+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 48,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=1fMR9WL5bzQQ7kNvwHkzaQU&_nc_oc=AdqgUS7rhSxzDzsX5LIHMKZmo6CHEDkk-X2wuzTjoaZ-XJB4tqKZ527AxnV0Fzvx7Qo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=gaWmiPAozPaLxeH4icd_mA&oh=00_AQZtaca4fPcuX5zP49kxJKrXayfsJ30EniF9P0Rz8UC6pw&oe=6B3C825E",
+  "media_count": 49,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Cvm03nT1hd8Q7kNvwGH1eHP&_nc_oc=AdpUycIjygSM42RRELM1UgZMq5SU_Evoeiox0kqERN-wTCSVUyCQag1B9OXGucYmqPU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=smX_zUrYZJn1gk_8arE9tQ&oh=00_AQa_FBABvKHiE96-eIM_J0qvE0ekx_hxFNOyBKwXrUKhTQ&oe=6B3DD3DE",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -161,10 +161,21 @@
   "17987756886153395": {
    "curtidas": 0,
    "comentarios": 0
+  },
+  "17954638734361326": {
+   "curtidas": 0,
+   "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2027-01-01",
+   "quando": "01/01/2027 18:39",
+   "status": "ok",
+   "mensagem": "Todas as versões de você (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/Dhqya5ot7B0/"
+  },
   {
    "data": "2026-12-31",
    "quando": "31/12/2026 18:39",
@@ -351,13 +362,6 @@
    "status": "ok",
    "mensagem": "As vitórias que ninguém vê (publicado pelo Claude, aprovado pelo dono)",
    "link": "https://www.instagram.com/p/Dg53V0iERVR/"
-  },
-  {
-   "data": "2026-12-12",
-   "quando": "12/12/2026 04:20",
-   "status": "ok",
-   "mensagem": "O forte também cansa (publicado pelo Claude, aprovado pelo dono)",
-   "link": "https://www.instagram.com/p/Dg1wK-VDWpd/"
   }
  ],
  "fila": [
@@ -458,7 +462,24 @@
    ],
    "legenda": "Obrigado a todas as versões que te trouxeram até aqui.\n\nA que só queria ser escolhida. A que viveu com raiva porque não sabia dizer que doía. A que perdeu e tentou de novo.\n\nE sendo honesto: teve uma que errou feio. Ela também te ensinou.\n\nAno novo não pede uma pessoa nova. Pede só que você siga com todas elas.\n\nA próxima versão já tá vindo, e vai te agradecer por não ter parado.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#naruto #sakura #vinlandsaga #attackontitan #onepiece #zoro #luffy #anime #animebrasil #anonovo #darkgoodvibes",
    "tema": "Todas as versões de você",
-   "publicado": null
+   "publicado": {
+    "id": "17954638734361326",
+    "permalink": "https://www.instagram.com/p/Dhqya5ot7B0/",
+    "timestamp": "2027-01-01T21:39:26+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Naruto",
+    "Sakura",
+    "Thorfinn",
+    "Eren",
+    "Zoro",
+    "Luffy"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2026-12-31",
@@ -1144,6 +1165,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1201,6 +1223,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1261,6 +1284,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1323,6 +1347,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1352,6 +1377,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1382,6 +1408,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1414,6 +1441,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0

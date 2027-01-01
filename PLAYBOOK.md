@@ -382,3 +382,4 @@ rode `python3 tools/dashboard.py`, faça commit e push. O dono acompanha tudo pe
 - Técnica: pra estender céu com nuvem, usar nuvem de outra cena do mesmo filme em vez de espelhar (espelho repete o personagem e nuvem desenhada fica falsa).
 - 31/12: dono APROVOU os três ("sim"): 02/01 "Gente que te mudou", 03/01 "Se perder também é caminho" e 04/01 "O que eu queria ter ouvido antes". Destravados. Primeiro dia vazio: 05/01.
 - 31/12 18:39: publicado "O que eu quero de 2027" (https://www.instagram.com/p/DhoNluMFuiV/). Amanhã 01/01 sai "Todas as versões de você" (aprovado). Agenda aprovada até 04/01; primeiro dia vazio: 05/01.
+- 01/01 18:39: publicado "Todas as versões de você" (https://www.instagram.com/p/Dhqya5ot7B0/). Amanhã 02/01 sai "Gente que te mudou" (aprovado). Agenda aprovada até 04/01; primeiro dia vazio: 05/01.
