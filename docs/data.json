@@ -1,5 +1,5 @@
 {
- "gerado_em": "2027-01-02T02:17:17+00:00",
+ "gerado_em": "2027-01-02T21:39:26+00:00",
  "config": {
   "handle": "@darkgoodvibes",
   "post_time": "19:00",
@@ -9,8 +9,8 @@
  "conta": {
   "id": "17841467782877912",
   "followers_count": 26,
-  "media_count": 49,
-  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Cvm03nT1hd8Q7kNvwGH1eHP&_nc_oc=AdpUycIjygSM42RRELM1UgZMq5SU_Evoeiox0kqERN-wTCSVUyCQag1B9OXGucYmqPU&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=smX_zUrYZJn1gk_8arE9tQ&oh=00_AQa_FBABvKHiE96-eIM_J0qvE0ekx_hxFNOyBKwXrUKhTQ&oe=6B3DD3DE",
+  "media_count": 50,
+  "profile_picture_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t51.82787-15/625763579_17916410853259430_5585289471691086198_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=Cvm03nT1hd8Q7kNvwGLHAsV&_nc_oc=Adr9VRu_R5US0ZF9JuEJuMylfFmrJCdOSNRdxYmrFOcrso35gNfKsx1dkj5iER3Y2Jk&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=pHqmi6G1EwijuYVBm0J_yQ&oh=00_AQZHnckBgvKSK8Zvg9YJ1XnpkIhA1uhOrcKlIK6vuPsUfA&oe=6B3F255E",
   "username": "darkgoodvibes"
  },
  "metricas": {
@@ -163,12 +163,23 @@
    "comentarios": 0
   },
   "17954638734361326": {
+   "curtidas": 1,
+   "comentarios": 0
+  },
+  "17909451075608627": {
    "curtidas": 0,
    "comentarios": 0
   }
  },
- "erro_api": "HTTP Error 401: Unauthorized",
+ "erro_api": null,
  "execucoes": [
+  {
+   "data": "2027-01-02",
+   "quando": "02/01/2027 18:39",
+   "status": "ok",
+   "mensagem": "Gente que te mudou (publicado pelo Claude, aprovado pelo dono)",
+   "link": "https://www.instagram.com/p/DhtXLtJN1c5/"
+  },
   {
    "data": "2027-01-01",
    "quando": "01/01/2027 18:39",
@@ -355,13 +366,6 @@
    "status": "ok",
    "mensagem": "Palavras japonesas pra quando a vida pesa (publicado pelo Claude, aprovado pelo dono)",
    "link": "https://www.instagram.com/p/Dg8cEOnm7y1/"
-  },
-  {
-   "data": "2026-12-13",
-   "quando": "13/12/2026 18:39",
-   "status": "ok",
-   "mensagem": "As vitórias que ninguém vê (publicado pelo Claude, aprovado pelo dono)",
-   "link": "https://www.instagram.com/p/Dg53V0iERVR/"
   }
  ],
  "fila": [
@@ -448,7 +452,24 @@
    ],
    "legenda": "Tem gente que mudou a sua vida inteira e nem ficou sabendo.\n\nQuem acreditou quando nem você acreditava. Quem ficou pouco tempo e mesmo assim mudou o caminho. Quem foi embora e deixou um sonho com você.\n\nE sendo honesto: quem te machucou também te mudou. Não precisa agradecer por isso, só reconhecer que você não é mais o mesmo.\n\nE em algum lugar tem alguém que é diferente hoje por sua causa. Você só não ficou sabendo.\n\nSalva esse post e segue @darkgoodvibes pra mais.\n\n#frieren #naruto #jiraiya #demonslayer #rengoku #vinlandsaga #onepiece #jujutsukaisen #nanami #anime #animebrasil #darkgoodvibes",
    "tema": "Gente que te mudou",
-   "publicado": null
+   "publicado": {
+    "id": "17909451075608627",
+    "permalink": "https://www.instagram.com/p/DhtXLtJN1c5/",
+    "timestamp": "2027-01-02T21:39:09+0000",
+    "username": "darkgoodvibes"
+   },
+   "personagens": [
+    "Frieren, Fern e Stark / grupo do herói",
+    "Naruto / Jiraiya",
+    "Tanjiro / Rengoku",
+    "Thorfinn / Askeladd",
+    "Luffy / Shanks",
+    "Nanami / Yuji"
+   ],
+   "metricas": {
+    "curtidas": 0,
+    "comentarios": 0
+   }
   },
   {
    "pasta": "2027-01-01",
@@ -477,7 +498,7 @@
     "Luffy"
    ],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 1,
     "comentarios": 0
    }
   },
@@ -1165,6 +1186,7 @@
     "Hinata",
     "Usopp"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1222,6 +1244,7 @@
     "Thorfinn",
     "Violet Evergarden"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1282,6 +1305,7 @@
     "Tanjiro",
     "Sung Jin-Woo"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 2,
     "comentarios": 0
@@ -1344,6 +1368,7 @@
     "Sakura",
     "Deku"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 0,
     "comentarios": 0
@@ -1373,6 +1398,7 @@
     "Mob",
     "Kaori"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1403,6 +1429,7 @@
     "Anya",
     "Nagi"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 1,
     "comentarios": 0
@@ -1435,6 +1462,7 @@
     "Reigen",
     "Shoya"
    ],
+   "removido": true,
    "metricas": {
     "curtidas": 3,
     "comentarios": 0
